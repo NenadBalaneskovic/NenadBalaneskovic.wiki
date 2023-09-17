@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[Quantum Darwinism](#quantum darwinism)  
+[Quantum Darwinism](#quantum Darwinism)  
 [Articles](#articles)  
 
 <p align="center" width="100%">
