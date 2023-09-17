@@ -1,5 +1,5 @@
-##### Table of Contents  
-[quantum Darwinism](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Academic-research#quantum-darwinism) 
+#### Table of Contents  
+[Quantum Darwinism](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Academic-research#quantum-darwinism)  
 [Articles](#articles)  
 
 <p align="center" width="100%">
