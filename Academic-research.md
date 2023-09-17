@@ -31,23 +31,29 @@ We conclude that quantum Darwinism depends on the specific form of initial _S_-_
 ----------
 # Articles
 
-## »_Random unitary evolution model of quantum Darwinismwith pure decoherence_«, Eur. Phys. J. __D 69__, 232 (2015)
+## Eur. Phys. J. __D 69__, 232 (2015)  
+  
+Title: »_Random unitary evolution model of quantum Darwinismwith pure decoherence_«  
+Author: Nenad Balaneskovic
 
 <p align="center" width="100%">
 <img width="33%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/a2e9d393b11cc53f415682c6cfb80a3627f7638b/vol69.png">
 </p>
 
- ### __Abstract__ (DOI: 10.1140/epjd/e2015-60319-9, link: https://link.springer.com/article/10.1140/epjd/e2015-60319-9) 
+__Abstract__ (DOI: 10.1140/epjd/e2015-60319-9, link: https://link.springer.com/article/10.1140/epjd/e2015-60319-9) 
 
 We study the behavior of Quantum Darwinism [W.H. Zurek, Nat. Phys. __5__, 181 (2009)] within the iterative, random unitary operations qubit-model of pure decoherence [J. Novotny, G. Alber, I. Jex, New J. Phys.__13__, 053052 (2011)]. We conclude that Quantum Darwinism, which describes the quantum mechanical
 evolution of an open system _S_ from the point of view of its environment _E_, is not a generic phenomenon, but depends on the specific form of input states and on the type of _S_-_E_-interactions. Furthermore, we show that within the random unitary model the concept of Quantum Darwinism enables one to explicitly construct and specify artificial input states of environment _E_ that allow to store information about an open system _S_ of interest with maximal efficiency.
 
-## »_Dissipation, dephasing and quantum Darwinism in qubit systems with random unitary interactions_«, Eur. Phys. J. __D 70__, 177 (2016)
+## Eur. Phys. J. __D 70__, 177 (2016)  
+
+Title: »_Dissipation, dephasing and quantum Darwinism in qubit systems with random unitary interactions_«  
+Authors: Nenad Balaneskovic, Marc Mendler
 
 <p align="center" width="100%">
 <img width="33%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/a2e9d393b11cc53f415682c6cfb80a3627f7638b/vol70_image.png">
 </p>
 
- ### __Abstract__ (DOI: 10.1140/epjd/e2016-70174-9, link: https://link.springer.com/article/10.1140/epjd/e2016-70174-9)  
+__Abstract__ (DOI: 10.1140/epjd/e2016-70174-9, link: https://link.springer.com/article/10.1140/epjd/e2016-70174-9)  
 
 We investigate the influence of dissipation and decoherence on quantum Darwinism by generalizing Zurek’s original qubit model of decoherence and the establishment of pointer states [W.H. Zurek, Nat. Phys. __5__, 181 (2009); see also arXiv: quant-ph/0707.2832v1, pp. 14-19.]. Our model allows for repeated multiple qubit-qubit couplings between system and environment which are described by randomly applied two-qubit quantum operations inducing entanglement, dissipation and dephasing. The resulting stationary qubit states of system and environment are investigated. They exhibit the intricate influence of entanglement generation, dissipation and dephasing on this characteristic quantum phenomenon.
