@@ -1,7 +1,12 @@
 #### Table of contents
+
+[Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#introduction)  
+[Projects](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#projects)  
+[Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#1-automation-of-the-camera-calibration-process)
 <!--
-[Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Academic-research#quantum-darwinism)  
+[Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1. automation-of-the-camera-calibration-process)  
 [Articles](#articles)  
+https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1-automation-of-the-camera-calibration-process
 -->
 
 # Introduction
@@ -20,3 +25,20 @@ In particular, such distance measurements need to take into account translationa
 
 In the following all research projects that I am currently working on will be presented. These research topics are directly or indirectly connected with a full automation of currently utilized calibration and validation procedures all nexonar IR hardware components (in particular cameras and trackers) have to undergo before being shipped to customers.
 
+***
+# Projects
+
+## 1. Automation of the camera calibration process
+
+In order to standardize the camera and tracker calibration processes their main procedural steps need to be fully automatized. This will in turn increase the output of calibrated cameras and trackers and ensure the reliability of their distance measurements and movement tracking capabilities. The main goal remains an automatized, robot-driven system capable of calibrating infra-red (IR) cameras and trackers, as well as validating their performance by means of standardized statistical inference methods. This project introduces new research topics outlined within the task list below:
+
+* Design an appropriate camera calibration procedure and conceptualize its robot-driven implementation;
+* Analyze the the ideal placement of electrical components within the robot's control cabinet from the point of view of temperature distribution and ventilation - Python (Qt5, Control), LabView, Simulink; 
+* Maintain regularly the robot's frontend web page (Go, HTML, PHP, Flutter/Dart); 
+* Parse robot's log files for specific error message types via Python's Natural Language Processing Toolkit (nltk) in order to improve the error response of the robot's frontend from the standpoint of its clarity;
+* Store all images of the calibration chess board into a data lake (PySpark, Hadoop, Java, Scala) and maintain a reference data base of all files (xml, licenses, etc) generated during camera and tracker calibration procedures (MySQL, MongoDB);
+* Optimize GML's image processing algorithms - Python (OpenCV, Keras, TensorFlow);
+* Implement MATLAB- and python-routines for statistical inference and time-series analysis that should aid an automatized validation of calibrated cameras and test them with Wolfram Mathematica and C\# (including performance comparisons with solutions implemented via  R, Excel VBA, SPSS, Google Apps Script, SAS);
+* Test the Arduino-code implementing robot's movement trajectories (C++) and time-optimize robot's trajectories by setting up the corresponding movement recipes within the robot's frontend (web page);
+* Compare the performance of C++ mathematical libraries with their corresponding Rust implementations (Rust);
+* Bug fixing, process documentation (FreeCAD, LaTeX).
