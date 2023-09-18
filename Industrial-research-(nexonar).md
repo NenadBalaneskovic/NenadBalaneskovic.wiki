@@ -118,7 +118,7 @@ This should also allow to assess whether a full-fledged FEM-modeling should be c
 * Visualization of all results with Python and MATLAB.
 * Bug fixing, process documentation (LaTeX, pytest, unittest).
 
-## V) PyQt5 Camera Pre-Calibration GUI (nCA - nexonar Calibration Analyzer)
+## V) nCA - nexonar Calibration Analyzer (PyQt5 GUI)
 
 <p align="center" width="100%">
 <img width="35%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/977d96a994a6854b86a5c017095f0f964561315c/nCA_mainGUI.PNG">
