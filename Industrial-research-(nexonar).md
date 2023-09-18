@@ -2,11 +2,11 @@
 
 [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#introduction)  
 [Projects](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#projects)  
-[Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#1-automation-of-the-camera-calibration-process)
+[Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#i-automation-of-the-camera-calibration-process)
 <!--
 [Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1. automation-of-the-camera-calibration-process)  
 [Articles](#articles)  
-https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1-automation-of-the-camera-calibration-process
+https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#i-automation-of-the-camera-calibration-process
 -->
 
 # Introduction
@@ -28,7 +28,7 @@ In the following all research projects that I am currently working on will be pr
 ***
 # Projects
 
-## 1. Automation of the camera calibration process
+## I) Automation of the camera calibration process
 
 In order to standardize the camera and tracker calibration processes their main procedural steps need to be fully automatized. This will in turn increase the output of calibrated cameras and trackers and ensure the reliability of their distance measurements and movement tracking capabilities. The main goal remains an automatized, robot-driven system capable of calibrating infra-red (IR) cameras and trackers, as well as validating their performance by means of standardized statistical inference methods. This project introduces new research topics outlined within the task list below:
 
