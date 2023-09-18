@@ -7,7 +7,7 @@
 1. [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Private-research#introduction) 
 2. [Projects](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Private-research#projects)
 3. [Time series forecasting](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Private-research#forecasting-of-time-series)
-4. [Fractional calculus and (quantum) optics](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Private-research#fractional-calculus-and-(quantum)-Optics)       
+4. [Fractional calculus and (quantum) optics](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Private-research#fractional-calculus-and-quantum-optics)
 
 # Introduction
 From the physical perspective my research interests focus on two types of processes: discrete time and continuous time evolution of physical systems. Mathematically one usually uses difference equations and differential equations when trying to model these kinds of changes within physical systems or interactions between them. If you additionally include randomness, machine-learning algorithms and principles of quantum mechanics into this mix, then you might imagine that many interesting questions and research ideas may arise...  
