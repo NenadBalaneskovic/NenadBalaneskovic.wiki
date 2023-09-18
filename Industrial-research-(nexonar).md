@@ -1,4 +1,8 @@
 #### Table of contents
+<!--
+[Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Academic-research#quantum-darwinism)  
+[Articles](#articles)  
+-->
 
 # Introduction
 
