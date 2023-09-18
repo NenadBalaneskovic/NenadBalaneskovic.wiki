@@ -1,19 +1,32 @@
+<p align="center" width="100%">
+<img width="50%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/3d866e10c9b7bf811f5c1091288d4432dea0134e/IndustrialResearchLogoNEX.png">
+</p>   
+
 #### Table of contents
 
-[Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#introduction)  
-[Projects](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#projects)  
-[Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#i-automation-of-the-camera-calibration-process)  
-[Error estimation of distance measurements](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#ii-error-estimation-of-distance-measurements)
-[GAS-automated camera validation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#iii-cloud-based-automation-of-camera-validation)  
-[FEM-modeling of tracker housings](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#iv-fem-modeling-of-external-stress-on-tracker-housings)  
-[nexonar Calibration Analyzer (nCA)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#v-pyqt5-camera-pre-calibration-gui-nca---nexonar-calibration-analyzer)  
-[Random iterated prime number generation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vi-iterized-randomized-prime-nuber-generation)  
-[Design of a new IR tracker form](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vii-design-of-a-new-infra-red-tracker-form)
+1. [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#introduction) 
+2. [Projects](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#projects)  
+3. [Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#i-automation-of-the-camera-calibration-process)  
+4. [Error estimation of distance measurements](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#ii-error-estimation-of-distance-measurements)  
+5. [GAS-automated camera validation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#iii-cloud-based-automation-of-camera-validation)  
+6. [FEM-modeling of tracker housings](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#iv-fem-modeling-of-external-stress-on-tracker-housings)  
+7. [nexonar Calibration Analyzer (nCA)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#v-pyqt5-camera-pre-calibration-gui-nca---nexonar-calibration-analyzer)  
+8. [Random iterated prime number generation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vi-iterized-randomized-prime-nuber-generation)  
+9. [Design of a new IR tracker form](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vii-design-of-a-new-infra-red-tracker-form)
 
 <!--
 [Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1. automation-of-the-camera-calibration-process)  
 [Articles](#articles)  
 https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vii-design-of-a-new-infra-red-tracker-form
+
+<p align="center" width="100%">
+<img width="33%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/a2e9d393b11cc53f415682c6cfb80a3627f7638b/vol70_image.png">
+</p>
+https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/56aa2d6dd722d6eb389637def1632f4219117b49/GAS_macro.png
+
+Solarized dark             |  Solarized Ocean
+:-------------------------:|:-------------------------:
+![](https://...Dark.png)  |  ![](https://...Ocean.png)
 -->
 
 # Introduction
@@ -37,6 +50,10 @@ In the following all research projects that I am currently working on will be pr
 
 ## I) Automation of the camera calibration process
 
+<p align="center" width="100%">
+<img width="50%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/da81bef0353077de65d176d4ff3b983512e95336/Robot_frontEnd.png">
+</p>   
+
 In order to standardize the camera and tracker calibration processes their main procedural steps need to be fully automatized. This will in turn increase the output of calibrated cameras and trackers and ensure the reliability of their distance measurements and movement tracking capabilities. The main goal remains an automatized, robot-driven system capable of calibrating infra-red (IR) cameras and trackers, as well as validating their performance by means of standardized statistical inference methods. This project introduces new research topics outlined within the task list below:
 
 * Design an appropriate camera calibration procedure and conceptualize its robot-driven implementation;
@@ -52,6 +69,12 @@ In order to standardize the camera and tracker calibration processes their main 
 
 ## II) Error Estimation of Distance Measurements  
 
+<p align="center" width="100%">
+<img width="50%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/266211fce76ecb6da5c1a5c2c7763a220aa9fe77/Z_Dist_Est.png">
+</p>   
+
+Each measurement is prone to errors. The same holds for estiamtes of distances between an infra-red (IR) camera and an IR-tracker, whose control and reliable prediction are of essential importance when tracking movements of numerous objects. In order to be tracked objects are usually equipped with an IR-tracker whose position can be calculated from one time instant to the next. The difference between two positions associated with two time-instants can then be regarded as an estimate of position-changes in certain directions. However, how reliable are these position estimates detected by the camera software? Or, to rephrase the question: What is the magnitude of errors associated with measurement's of tracker's position within the Cartesian coordinate system of an IR-camera?  
+
 When providing customer-related service it is of highest importance for soft2tec GmbH to supply each customer with infra-red cameras and trackers suitable for their specific projects. Therefore, an interactive GUI, which should provide reliable estimates of camera-tracker distances and their accuracy with respect to different camera parameters as inquiry inputs, would considerably improve the just-in-time support and interaction between nexonar and its collaborators. Thus, such an interactive GUI should act as an ML-driven advisory interface aiding its users in selecting appropriate camera-lens combinations that adhere to setup requirements (tracker type, desired camera-tracker distance, etc.) specified by customers.  
 
 Additionally, a thorough algorithmic design of data acquisition, preparation and pattern extraction methods should lead to new experimental setups and Gauge studies, especially with respect to dynamic measurements of camera-tracker distances. This project introduces new research topics outlined within the task list below:  
@@ -61,7 +84,11 @@ Additionally, a thorough algorithmic design of data acquisition, preparation and
 * Design algorithms for data acquisition with respect to enlarged camera's parameter spaces both within static and dynamic measurements of tracker-camera distances along the camera's z-axis.
 * Bug fixing, process documentation (pytest, LaTeX).
 
-## III) Cloud-based Automation of Camera Validation  
+## III) Cloud-based Automation of Camera Validation 
+
+<p align="center" width="100%">
+<img width="50%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/56aa2d6dd722d6eb389637def1632f4219117b49/GAS_macro.png">
+</p>   
 
 Soft2tec's infra-red (IR) cameras are used in numerous customer applications. Therefore, a stable GAS routine should be designed that would parse csv files of camera-tracker distance measurements captured by Motion Visualizer (MV) and calculate static as well as dynamic projections of error interval width with respect to each individual camera (as specified by its corresponding serial number, SN).  
 
@@ -74,7 +101,11 @@ Finally, one should also perform data analysis on xml-files (generated by the GM
 * Visualization of all results with Python and MATLAB.
 * Bug fixing, process documentation (LaTeX, pytest).
 
-## IV) FEM-Modeling of External Stress on Tracker Housings  
+## IV) FEM-Modeling of External Stress on Tracker Housings
+
+<p align="center" width="100%">
+<img width="30%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/0d41fbb231fe59a7ed4630f7e8fbc0064c62c697/TrackerSample2.PNG">
+</p>  
 
 Soft2tec's infra-red (IR) trackers are used in numerous customer applications and often have to endure high external forces. Therefore, a thorough FEM-analysis of stress-distribution throughout the entire tracker-housing should lead to valuable insights into robustness of materials currently used in the framework of the tracker manufacturing process. 
 
@@ -88,6 +119,10 @@ This should also allow to assess whether a full-fledged FEM-modeling should be c
 * Bug fixing, process documentation (LaTeX, pytest, unittest).
 
 ## V) PyQt5 Camera Pre-Calibration GUI (nCA - nexonar Calibration Analyzer)
+
+<p align="center" width="100%">
+<img width="35%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/977d96a994a6854b86a5c017095f0f964561315c/nCA_mainGUI.PNG">
+</p>
 
 Soft2tec's infra-red (IR) cameras are used in numerous customer applications. In order to operate they use license files generated via nexonar's Camera License Tool from an xml-file containing a list of estimated intrinsic camera parameters. These estimates of intrinsic camera parameters (such as its focal length or its principal axis) are generated by OpenCV calibration algorithms running over a set of chessboard images collected by a robotic agent with respect to a specific IR-camera.  
 
@@ -111,7 +146,11 @@ This project introduces new research topics outlined within the task list below:
 * Visualization of all results with Python, PowerBI and MATLAB. 
 * Bug fixing, process documentation (LaTeX, pytest, unittest, PowerBI).
 
-## VI) Iterated Randomized Prime Nuber Generation  
+## VI) Iterated Randomized Prime Nuber Generation
+
+<p align="center" width="100%">
+<img width="37%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/4c88c2f67f357fb2f0d3e3ec1c75bff5f84abb0e/Seal1.PNG">
+</p>  
 
 Numerous encryption algorithms require the user to provide a natural prime number or even a pair of prime numbers (the latter being the case when using the RSA-algorithm in order to commence codifying a given plain text. Certainly, the easiest solution in this context would simply implement a
 standard random number generator over a given interval [_a_; _b_] of natural numbers _a_ and _b_ twice.  
@@ -119,6 +158,10 @@ standard random number generator over a given interval [_a_; _b_] of natural num
 However, within this project we intend to design and investigate a more sophisticated method of prime number generation relying on a randomized _n_-fold application of elementary number theoretic functions to a given, randomly generated natural number _c_ within the interval [_a_; _b_] from a specific interval used as a starting point. This will allow us to specify an improved 3-step algorithm for prime number generation whose mathematical advantages and shortcomings should also be addressed.
 
 ## VII) Design of a new infra-red Tracker Form
+
+<p align="center" width="100%">
+<img width="28%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/4c88c2f67f357fb2f0d3e3ec1c75bff5f84abb0e/Seal2.PNG">
+</p>
 
 Nexonar's infra-red (IR) trackers are central hardware components of
 the nexonar motion tracking system and used in numerous customer applications. Their construction (design) therefore follows strictly regulated patterns and specifications associated with appropriate placement of IR diodes along the three Euclidean space axes spanning the rigid tracker body. In order to operate these IR-trackers rely on optimal geometrical placement of IR-diodes along their three rigid body axes.  
