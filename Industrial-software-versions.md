@@ -25,7 +25,7 @@ It is of paramount importance to export the GAS-macro functionality into the pyt
 <img width="35%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/977d96a994a6854b86a5c017095f0f964561315c/nCA_mainGUI.PNG">
 </p>
 
-### Requirements:
+### Requirements
 * Write a Python Qt5 script which should provide a GUI-driven characterization of chessboard images based on cumulative OpenCV-error reprojection prior to their final calibration. 
 * Perform histogram analysis of chessboard images by means of error reprojections with Python, ImageJ and R in order to acquire experimental estimates of a subset of collected chessboard images that may be ignored when performing OpenCV calibrations.
 * Visualization of all results with Python, PowerBI and MATLAB. 
