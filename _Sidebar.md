@@ -2,4 +2,6 @@ Pages:
 * [Home](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/#welcome-to-the-nenadbalaneskovic-wiki)
 * [Academic research](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Academic-research)
 * [Industrial research (nexonar)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar))
+* [Industrial software versions](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-software-versions)
 * [Private research](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Private-research)
+* [Private software versions](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Private-software-versions)
