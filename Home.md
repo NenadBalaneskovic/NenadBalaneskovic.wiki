@@ -1,4 +1,4 @@
-# Welcome to the NenadBalaneskovic wiki!
+# Welcome to the NenadBalaneskovic wiki! [![Static Badge](https://img.shields.io/badge/Main%20Profile%20-%20yellow?logo=github&labelColor=green&color=violet)](https://github.com/NenadBalaneskovic)
 
 ![MainImage](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/040a445cc13cb719e989c40bee82fac15bdad22f/FinalPic.png)
 
