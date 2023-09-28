@@ -39,7 +39,7 @@ We conclude that quantum Darwinism depends on the specific form of initial _S_-_
 
 ## Eur. Phys. J. __D 69__, 232 (2015)  
   
-Title: »_Random unitary evolution model of quantum Darwinismwith pure decoherence_«  
+Title: »_Random unitary evolution model of quantum Darwinism with pure decoherence_«  
 Author: Nenad Balaneskovic
 
 <p align="center" width="100%">
