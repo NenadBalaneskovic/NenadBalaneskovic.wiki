@@ -39,7 +39,7 @@ The current version 1.0 of nCA
   + accepted images, represented as a table with column headers "image number (nr)", "reprojection error (rerror)" (measured in pixels) and "image name (label)",
   + optimal images, represented as a table with column headers "image number (nr)", "reprojection error (r-error)" (measured in pixels) and "image name (label)",
   + images classified according to columns "optimal" (images which lead to the lowest values of the reprojection error), "ignored" (images which lead to suboptimal values of the reprojection error) and "rejected" (images within which python's open CV was not capable of locating a chessboard pattern designed for purposes of performing a proper camera calibration);
-+ stores a scatter plot of the reprojection error vs iamge number as a png file.
++ stores a scatter plot of the reprojection error vs image number as a png file.
 
 <p align="center" width="100%">
 <img width="70%" src="https://github.com/NenadBalaneskovic/nCA/blob/82e91f9caaba856c3ecb911594eae43769a236f9/DisplayedResults.PNG">
