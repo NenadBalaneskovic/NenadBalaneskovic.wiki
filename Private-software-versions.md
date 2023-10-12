@@ -4,7 +4,7 @@
 </p>
 
 ### Table of contents
-1. [Introduction]()
+1. [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Private-software-versions#introduction)
 
 ## Introduction
 
