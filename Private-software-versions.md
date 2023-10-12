@@ -8,13 +8,13 @@
 
 ## Introduction
 
-Since its inception the modern theory of stochastic processes has aimed at improving the extrapolation reliability of time series. The latest methods associated with physical studies of critical phenomena  
+Since its inception the modern theory of stochastic processes has aimed at improving the extrapolation reliability of time series. The latest mathematical methods designed as a result of physical studies of critical phenomena (occuring at specific environmental conditions leading to phase changes of substances under consideration) enable scientists to use a plethora of sophisticated numerical and analytic approaches within the realm of data forecasting, one application feald of which may be considered forecasting of time searies monitoring the evolution of stock prices.     
 
-The aim of this project is to design a PythonQt5-GUI (named ForInt - Forecast Integrator) which should perform .  
+The aim of this project is to design a PythonQt5-GUI (named ForInt - Forecast Integrator) which should perform a detailed analysis of time series, extract and weight each of their (relevant) forecasted evolution paths and store all findings as a pdf report.  
 
-The GUI should also offer functionality that would accompany the entire camera calibration and validation process - from the calibration of gathered IR chess board images up to the validation and report generation of approved camera-lens combinations.
+The GUI should also offer its users AI- and ML-driven guidance regarding possible and adequate responses with respect to forecasted evolution results (i.e. within the domain of stock price changes users would prefer appropriate advices regarding optimal portfolio-composition or buy-sell orders).
 
-It is of paramount importance to export the GAS-macro functionality into the pythonic nexonar Calibration Analyzer (nCA) GUI and ensure the availability of our camera validation procedures beyond the possible future shut-down of Google Drive services due to a planned migration to Microsoft Teams. In addition, functionality for forecasting camera accuracy from gathered camera calibration parameters needs to be implemented as well. 
+Each version of the ForInt-software will be thoroughly documented on this wiki page.  
 
 > __Literature__:  
 > [1] Shumway, R. H. / Stoffer, D.S.: »_Time Series Analysis and Its Applications_«, Springer (2011), 3rd Ed.  
