@@ -23,7 +23,7 @@ Each version of the ForInt-software will be thoroughly documented on this wiki p
 > [4] Meister, A. / Sonar, T.: »_Numerik_«, Springer-Spektrum (2019), 1. Auflage.  
 > [5] Johnston, J.: »_Econometric Methods_«, New York: McGraw-Hill (1997), 4th Ed., pp. 61–74.  
 > [6] Iske, A.: "_Approximation_", Springer (2018), 1st Ed.  
-> [7] Sidi, A.: "_Practical Extrapolation Methods Theory and Applications_", Cambridge University Press (2003), 1st Ed.  
+> [7] Sidi, A.: "_Practical Extrapolation Methods, Theory and Applications_", Cambridge University Press (2003), 1st Ed.  
 > [8] Kleinert, H.: "_Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets_", World Scientific Publishing Company (2009), 5th Ed.    
 > [9] Jacobs, K.: "_Stochastic Processes for Physicists - Understanding Noisy Systems_", Cambridge University Press (2010), 1st Ed.  
 > [10] Fong, B. / Spivak, D. I.: "_An Invitation to Applied Category Theory_", Cambridge University Press (2019), 1st Ed.  
