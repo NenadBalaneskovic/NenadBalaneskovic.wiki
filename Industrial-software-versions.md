@@ -18,8 +18,32 @@ It is of paramount importance to export the GAS-macro functionality into the pyt
 > 2) Romanczyk, P.: "_Validation methods for geometric camera calibration_", https://doi.org/10.2352/ISSN.2470-1173.2020.16.AVM-150, (2020), Society for Imaging Science and Technology;
 > 3) Semeniuta, O., "_Analysis of camera calibration with respect to measurement accuracy_", Procedia CIRP __41__ (2016) 765 – 770. 
 ***
+## Version 1.1 (latest - Oct 2023)
 
-## Version 1.0 (latest)
+<p align="center" width="100%">
+<img width="35%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/977d96a994a6854b86a5c017095f0f964561315c/nCA_mainGUI.PNG">
+</p>
+
+### Requirements
+* Refactor the code of the nCA version 1.0. 
+* Lint the code of the nCA version 1.0.
+* Add the "Abort" button to the reprojection dialog.
+* Bug fixing, process documentation (LaTeX, pytest, unittest).
+
+### Results
+
+The current version 1.1 of nCA
++ supports all functionalities of the nCA version 1.0;
++ equips the Reprojection dialog with an "Abort"-button which (if clicked) stops the execution of the dialog's "Reproject"-button;
++ offers a linted and well-documented source code, in accord with latest sphinx-standards.
+
+<p align="center" width="100%">
+<img width="70%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/5cbccad48fbe119790067fe93f8a1296545ba21b/nCA_v1_1_GUI.PNG">
+</p>
+
+***
+
+## Version 1.0 (Aug 2022)
 
 <p align="center" width="100%">
 <img width="35%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/977d96a994a6854b86a5c017095f0f964561315c/nCA_mainGUI.PNG">
