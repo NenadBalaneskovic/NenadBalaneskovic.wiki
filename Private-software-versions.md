@@ -30,3 +30,4 @@ Each version of the ForInt-software will be thoroughly documented on this wiki p
 > [11] Jaynes, E. T.: "_Probability Theory - The Logic of Science_", Cambridge University Press (2003), 1st Ed.  
 > [12] Moore, C. / Mertens, S.: "_The Nature of Computation_", Oxford University Press (2011), 1st Ed.  
 > [13] Stengel, B. v.: "_Game Theory Basics_", Cambridge University Press (2022), 1st Ed. 
+> [14] Cinlar, E.: "_Introduction to Stochastic Processes_", Dover Books (2013), 1st Ed.
