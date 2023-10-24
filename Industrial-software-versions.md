@@ -18,6 +18,34 @@ It is of paramount importance to export the GAS-macro functionality into the pyt
 > 2) Romanczyk, P.: "_Validation methods for geometric camera calibration_", https://doi.org/10.2352/ISSN.2470-1173.2020.16.AVM-150, (2020), Society for Imaging Science and Technology;
 > 3) Semeniuta, O., "_Analysis of camera calibration with respect to measurement accuracy_", Procedia CIRP __41__ (2016) 765 – 770. 
 ***
+## Version 2.0 (latest - Nov 2023)
+
+<p align="center" width="100%">
+<img width="35%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/977d96a994a6854b86a5c017095f0f964561315c/nCA_mainGUI.PNG">
+</p>
+
+### Requirements
+* Refactor the code of the nCA version 1.1. 
+* Lint the code of the nCA version 1.1.
+* Add a GML Calibration button and a QLineEdit-button widget combination for browsing to the appropriate GML executable.
+* The GML Calibration button should trigger the GML executable if provided with a correct exe-path via theQLineEdit-widget.
+* Bug fixing, process documentation (LaTeX, pytest, unittest).
+
+### Results
+
+The current version 2.0 of nCA
++ supports all functionalities of the nCA version 1.1;
++ equips the nCA front-end with a 
+1. QLineEdit widget combination for storing the appropriate GML executable (the exe-path provided by the user is stored into the QLineEdit widget for future nCA sessions)
+2. "GML Calibration" button which triggers the GML executable if provided with a correct exe-path via theQLineEdit-widget
+3. "Set GML path" button which opens a dialog allowing users to browse to GML's executable;
++ offers a linted and well-documented source code, in accord with latest sphinx-standards.
+
+<p align="center" width="100%">
+<img width="70%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/5cbccad48fbe119790067fe93f8a1296545ba21b/nCA_v1_1_GUI.PNG">
+</p>
+
+***
 ## Version 1.1 (latest - Oct 2023)
 
 <p align="center" width="100%">
