@@ -42,7 +42,7 @@ The current version 2.0 of nCA
 + offers a linted and well-documented source code, in accord with latest sphinx-standards.
 
 <p align="center" width="100%">
-<img width="70%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/5cbccad48fbe119790067fe93f8a1296545ba21b/nCA_v1_1_GUI.PNG">
+<img width="70%" src="https://github.com/NenadBalaneskovic/nCA/blob/08b85d70a5d0d52f493f5bfc30659ad16546b674/nCA_v2_0_GUI_total.png">
 </p>
 
 ***
