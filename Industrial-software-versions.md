@@ -46,7 +46,7 @@ The current version 2.0 of nCA
 </p>
 
 ***
-## Version 1.1 (latest - Oct 2023)
+## Version 1.1 (Oct 2023)
 
 <p align="center" width="100%">
 <img width="35%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/977d96a994a6854b86a5c017095f0f964561315c/nCA_mainGUI.PNG">
