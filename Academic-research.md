@@ -34,6 +34,13 @@ as a result of the asymptotic iterative dynamics, it also enables one to specify
 
 We conclude that quantum Darwinism depends on the specific form of initial _S_-_E_-states and on the type of system-environment interactions. Furthermore, we show that within the random unitary model the concept of quantum Darwinism enables one to explicitly construct and specify artificial initial states of an environment that can store information about an open system of interest and its pointer-basis with maximal efficiency.
 
+> ### Publication:
+> Nenad Balaneskovic, »_Random Unitary Operations and Quantum Darwinism_   
+> _- Environment as an efficient quantum memory_«,  
+> Scolar's Press (2017), ISBN **978-3-659-83733-3** </p> <p align="center" width="50%">
+<img width="13%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b1e2d15223d0fdd701dac1d3cdfa65604a098856/BookCover.PNG">
+</p>
+
 ----------
 # Articles
 
