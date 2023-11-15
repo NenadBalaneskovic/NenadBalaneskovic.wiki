@@ -67,7 +67,7 @@ This project will try to answer these questions thoroughly.
 > [2] Barber, D.: »_Bayesian Reasoning and Machine Learning_«, Cambridge University Press (2014), 5th Ed.  
 > [3] Richter, M.: »_Inverse Probleme_«, Springer (2015), 1st Ed.  
 > [4] Meister, A. / Sonar, T.: »_Numerik_«, Springer-Spektrum (2019), 1. Auflage.  
-> [5] Born, M. / Wolf, E.: »_Principles op Optics_«, Cambridge University Press (2019), 7th Ed.  
+> [5] Born, M. / Wolf, E.: »_Principles of Optics_«, Cambridge University Press (2019), 7th Ed.  
 > [6] Iske, A.: "_Approximation_", Springer (2018), 1. Auflage.  
 > [7] Gerrard, A. / Burch, J. M.: "_Introduction to Matrix Methods in Optics_", Dover Publications Inc. (1994), 2nd Ed.  
 > [8] Lemons, D.: "_Perfect Form - Variational Principles, Methods and Applications in Elmentary Physics_", Princeton University Press (1997), 1st Ed.  
