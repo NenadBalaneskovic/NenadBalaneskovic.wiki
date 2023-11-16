@@ -34,7 +34,8 @@ In order to answer this fundamental problem of stock evolution analysis we will 
 > [5] Johnston, J.: »_Econometric Methods_«, New York: McGraw-Hill (1997), 4th Ed., pp. 61–74.  
 > [6] Iske, A.: "_Approximation_", Springer (2018), 1st Ed.  
 > [7] Sidi, A.: "_Practical Extrapolation Methods - Theory and Applications_", Cambridge University Press (2003), 1st Ed.  
-> [8] Kleinert, H.: "_Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets_", World Scientific Publishing Company (2009), 5th Ed.
+> [8] Kleinert, H.: "_Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets_", World Scientific Publishing Company (2009), 5th Ed.  
+> [9] Cinlar, E.: "_Introduction to Stochastic Processes_", Dover Books (2013), 1st Ed.
 
 ## Fractional calculus and (quantum) Optics
 
