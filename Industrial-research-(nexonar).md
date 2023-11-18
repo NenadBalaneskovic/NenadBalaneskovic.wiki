@@ -138,7 +138,7 @@ The GUI should also offer functionality that would accompany the entire camera c
 It is of paramount importance to export the GAS-macro functionality into the pythonic nexonar Calibration Analyzer (nCA) GUI and ensure the availability of our camera validation procedures beyond the possible future shut-down of Google Drive services due to a planned migration to Microsoft Teams. In addition, functionality for forecasting camera accuracy from gathered camera calibration parameters needs to be implemented as well.  
 
  >  Articles:
-> 1) Hagemann, A, et al., "_Inferring bias and uncertainty in camera calibration_", arXiv:2107.13484v1,
+> 1) Hagemann, A, et al., "_Inferring bias and uncertainty in camera calibration_", arXiv:2107.13484v1;
 > 2) Romanczyk, P.: "_Validation methods for geometric camera calibration_", https://doi.org/10.2352/ISSN.2470-1173.2020.16.AVM-150, (2020), Society for Imaging Science and Technology;
 > 3) Semeniuta, O., "_Analysis of camera calibration with respect to measurement accuracy_", Procedia CIRP __41__ (2016) 765 – 770. 
 
@@ -175,3 +175,25 @@ Current nexonar IR trackers utilize the so called "cross-like" planar structure 
 3. selecting different spacings between subsets of planar IR diodes.
 
 The aim of this project is to design a new form of IR-trackers whose diode placement along its three rigid body axes guarantees robustness of distance measurements with respect to small tracker tilts.
+
+## VIII) Design of an R&R Gauge Study template in Google Apps Script
+
+<p align="center" width="100%">
+<img width="38%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/62ac025b6aaf61a19ca1b2f023ab96caea453562/GaugeStudy.PNG">
+</p>
+
+The purpose of a Gauge Study is to conduct a measurement system capability study that should, utilizing the **ANOVA** (**an**alysis **o**f **va**riance) techniques,  
+1. determine the amount of variability in the collected data that may be caused by the measurement system,  
+2. isolate the sources of variability in the measurement system and  
+3. assess whether the measurement system is suitable for use in the broader application.  
+
+A measurement system is regarded as suitable if it is repeatable and reproducible (R&R). Repeatability is variability of measurement data arising from the same unit (i.e. measurement device). Reproducibility is variability of measurement data arising from different operators (i.e. experimentalists) or devices.  
+
+The soft2tec’s R&R-template aims at providing a fully automated, macro-driven implementation of a balanced one-factor Gauge Study by means of a Google Apps Script (GAS) macro that should allow users to obtain clear conclusions on capability and reliability of a measurement system in question. We discuss the algorithmic structure of GAS-functions implemented within the template’s macro as well as their performance by means of a documented benchmark model.  
+
+>  Articles:
+> 1) Burdick R. K., Borror C. M., Montgomery D. C.: »_Design and Analysis of Gauge R&R Studies_«, SIAM (2005);
+> 2) Derakhshan S. H., Deutsch C. V.: »_Numerical Integration of Bivariate Gaussian Distribution_«, Paper 405, CCG Anual Report 13 (2011);
+> 3) Kockelkorn, U.: »_Statistik für Anwender_«, Springer-Spektrum (2012), s. chapters 7 - 8;
+> 4) Chapra S., Canale R.: »_Numerical Methods for Engineers_«, Mcgraw-Hill, 6th Edition (2010). 
+ 
