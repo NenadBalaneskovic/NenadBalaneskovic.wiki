@@ -13,7 +13,8 @@
 7. [nexonar Calibration Analyzer (nCA)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#v-pyqt5-camera-pre-calibration-gui-nca---nexonar-calibration-analyzer)  
 8. [Random iterated prime number generation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vi-iterized-randomized-prime-nuber-generation)  
 9. [Design of a new IR tracker form](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vii-design-of-a-new-infra-red-tracker-form)  
-10. [Design of an R&R Gauge Study template in Google Apps Script](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#viii-design-of-an-rr-gauge-study-template-in-google-apps-script)
+10. [Design of an R&R Gauge Study template in Google Apps Script](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#viii-design-of-an-rr-gauge-study-template-in-google-apps-script)  
+11. [The Sense Vojta project - the iterative self-improvement loop algorithm](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#ix-the-sense-vojta-project---the-iterative-self-improvement-loop-algorithm)
 
 <!--
 [Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1. automation-of-the-camera-calibration-process)  
@@ -192,9 +193,42 @@ A measurement system is regarded as suitable if it is repeatable and reproducibl
 
 Soft2tec’s R&R-template aims at providing a fully automated, macro-driven implementation of a balanced one-factor Gauge Study by means of a Google Apps Script (GAS) macro that should allow users to obtain clear conclusions on capability and reliability of a measurement system in question. We discuss the algorithmic structure of GAS-functions implemented within the template’s macro as well as their performance by means of a documented benchmark model.  
 
->  Articles:
+>  Literature:
 > 1) Burdick R. K., Borror C. M., Montgomery D. C.: »_Design and Analysis of Gauge R&R Studies_«, SIAM (2005);
 > 2) Derakhshan S. H., Deutsch C. V.: »_Numerical Integration of Bivariate Gaussian Distribution_«, Paper 405, CCG Anual Report 13 (2011);
 > 3) Kockelkorn, U.: »_Statistik für Anwender_«, Springer-Spektrum (2012), s. chapters 7 - 8;
-> 4) Chapra S., Canale R.: »_Numerical Methods for Engineers_«, Mcgraw-Hill, 6th Edition (2010). 
- 
+> 4) Chapra S., Canale R.: »_Numerical Methods for Engineers_«, Mcgraw-Hill, 6th Edition (2010).  
+
+## IX) The Sense Vojta project - the iterative self-improvement loop algorithm
+
+<p align="center" width="100%">
+<img width="98%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/6a5bf939df83d0d9f6146c995c674236de1a7cc9/sense_vojta_total.png">
+</p>
+
+Through the therapeutic use of reflex locomotion, attributed to Dr. Vaclav Vojta, elementary movement patterns of patients with damaged central nervous system and musculoskeletal system can be restored (at least regarding some body areas), i.e. these movement patterns may become "accessible" to the patient. Reflex movements are activated with the help of the SenseVojta (SV) therapy: during a therapy session, the therapist exerts targeted pressure on certain areas of patient's body.  
+
+A patient usually lies on his stomach, back or side. Pressure stimuli of therapists lead to the activation of spontaneous (unconsciously used) movements of muscles, especially within the spine region, however spontaneous movements of patient's arms, legs, hands and feet - regardless of his/her age - may also occur. Through the use of SV reflex locomotion, performing elementary components of human locomotion, such as  
+
+1. the balance of patient's body during movements ("postural control");
+2. maintenance of patient's upright body posture (opposed to the direction of the gravitational force) and
+3. targeted gripping and walking movements of the limbs ("phasic mobility")  
+
+becomes feasible again.  
+
+The SenseVojta (SV) project aims at aiding therapists with a software infrastructure that could reliably characterize six possible activity levels1 (0-5) of a particular patient. For details regarding the SV therapy, which we do not intend to address here, please refer to the web site  
+
+https://www.vojta.com/en/ (subsection "The Vojta principle").  
+
+Within this project we will mainly focus on mathematical principles of data analysis that is to be performed on sensoric signals recorded during measurements of SV therapy sessions.
+
+More specifically, we will implement and discuss a method of combining machine learning techniques with standard frequency analysis of measured signals that could offer reliable predictions of patient's activity levels during a regular SV therapy session.
+
+>  Literature:
+> 1) Tresilian, J.: »_Sensorimotor Control & Learning - An Introduction to the Behavioral Neuroscience of Action_«, palgrave macmillan (2012).
+> 2) v. Grünigen D. Ch.: »_Digitale Signalverarbeitung_«, Hanser-Verlag, 4th Ed. (2014).
+> 3) Luhmann, T.: »_Nahbereichsphotogrammetrie_«, Wichmann-Verlag, 3rd Ed. (2010).
+> 4) Cashbaugh J., Kitts C.: »_Automatic Calculation of a Transformation Matrix Between Two Frames_«, IEEE 6, 9614- 9622 (2018).  
+> 5) Scholz, D.: »_Numerik interaktiv_«, Springer-Spektrum (2016), Chapter 9, p. 221-246.
+> 6) Wilmott, P.: »_Machine Learning - an applied mathematics introduction_«, Panda Ohana Publishing (2019).
+> 7) Chapra S., Canale R.: »_Numerical Methods for Engineers_«, Mcgraw-Hill, 6th Edition (2010).
+> 8) Hartley, R., Zisserman, A.: »_Multiple View Geometry in computer vision_«, Cambridge University Press (2003).
