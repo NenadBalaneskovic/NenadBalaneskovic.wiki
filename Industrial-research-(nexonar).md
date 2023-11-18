@@ -190,7 +190,7 @@ The purpose of a Gauge Study is to conduct a measurement system capability study
 
 A measurement system is regarded as suitable if it is repeatable and reproducible (R&R). Repeatability is variability of measurement data arising from the same unit (i.e. measurement device). Reproducibility is variability of measurement data arising from different operators (i.e. experimentalists) or devices.  
 
-The soft2tec’s R&R-template aims at providing a fully automated, macro-driven implementation of a balanced one-factor Gauge Study by means of a Google Apps Script (GAS) macro that should allow users to obtain clear conclusions on capability and reliability of a measurement system in question. We discuss the algorithmic structure of GAS-functions implemented within the template’s macro as well as their performance by means of a documented benchmark model.  
+Soft2tec’s R&R-template aims at providing a fully automated, macro-driven implementation of a balanced one-factor Gauge Study by means of a Google Apps Script (GAS) macro that should allow users to obtain clear conclusions on capability and reliability of a measurement system in question. We discuss the algorithmic structure of GAS-functions implemented within the template’s macro as well as their performance by means of a documented benchmark model.  
 
 >  Articles:
 > 1) Burdick R. K., Borror C. M., Montgomery D. C.: »_Design and Analysis of Gauge R&R Studies_«, SIAM (2005);
