@@ -153,7 +153,7 @@ This project introduces new research topics outlined within the task list below:
 ## VI) Iterated Randomized Prime Nuber Generation
 
 <p align="center" width="100%">
-<img width="60%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/4c88c2f67f357fb2f0d3e3ec1c75bff5f84abb0e/Seal1.PNG">
+<img width="75%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/4c88c2f67f357fb2f0d3e3ec1c75bff5f84abb0e/Seal1.PNG">
 </p>  
 
 Numerous encryption algorithms require the user to provide a natural prime number or even a pair of prime numbers (the latter being the case when using the RSA-algorithm in order to commence codifying a given plain text. Certainly, the easiest solution in this context would simply implement a
