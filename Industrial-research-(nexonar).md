@@ -205,7 +205,7 @@ Soft2tec’s R&R-template aims at providing a fully automated, macro-driven impl
 <img width="98%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/6a5bf939df83d0d9f6146c995c674236de1a7cc9/sense_vojta_total.png">
 </p>
 
-Through the therapeutic use of reflex locomotion, attributed to Dr. Vaclav Vojta, elementary movement patterns of patients with damaged central nervous system and musculoskeletal system can be restored (at least regarding some body areas), i.e. these movement patterns may become "accessible" to the patient. Reflex movements are activated with the help of the SenseVojta (SV) therapy: during a therapy session, the therapist exerts targeted pressure on certain areas of patient's body.  
+Through the therapeutic use of reflex locomotion, attributed to Dr. Vaclav Vojta, elementary movement patterns of patients with damaged central nervous system and musculoskeletal system can be restored (at least regarding some body areas), i.e. these movement patterns may become "accessible" to the patient. Reflex movements are activated with the help of the SenseVojta (SV) therapy: during a therapy session the therapist exerts targeted pressure on certain areas of patient's body.  
 
 A patient usually lies on his stomach, back or side. Pressure stimuli of therapists lead to the activation of spontaneous (unconsciously used) movements of muscles, especially within the spine region, however spontaneous movements of patient's arms, legs, hands and feet - regardless of his/her age - may also occur. Through the use of SV reflex locomotion, performing elementary components of human locomotion, such as  
 
@@ -221,7 +221,7 @@ https://www.vojta.com/en/ (subsection "The Vojta principle").
 
 Within this project we will mainly focus on mathematical principles of data analysis that is to be performed on sensoric signals recorded during measurements of SV therapy sessions.
 
-More specifically, we will implement and discuss a method of combining machine learning techniques with standard frequency analysis of measured signals that could offer reliable predictions of patient's activity levels during a regular SV therapy session.
+More specifically, we will design, implement and discuss a method of combining (un-)supervised machine learning techniques with standard Fourier's frequency analysis of measured signals into an iterative algorithm capable of autonomously re-adjusting its predictions based on past data-streams, the »**H-L-loop-algorithm**«, that could offer reliable predictions of patient's activity levels during a regular SV therapy session.
 
 >  Literature:
 > 1) Tresilian, J.: »_Sensorimotor Control & Learning - An Introduction to the Behavioral Neuroscience of Action_«, palgrave macmillan (2012).
@@ -231,4 +231,4 @@ More specifically, we will implement and discuss a method of combining machine l
 > 5) Scholz, D.: »_Numerik interaktiv_«, Springer-Spektrum (2016), Chapter 9, p. 221-246.
 > 6) Wilmott, P.: »_Machine Learning - an applied mathematics introduction_«, Panda Ohana Publishing (2019).
 > 7) Chapra S., Canale R.: »_Numerical Methods for Engineers_«, Mcgraw-Hill, 6th Edition (2010).
-> 8) Hartley, R., Zisserman, A.: »_Multiple View Geometry in computer vision_«, Cambridge University Press (2003). 
+> 8) Hartley, R., Zisserman, A.: »_Multiple View Geometry in computer vision_«, Cambridge University Press (2003).
