@@ -231,4 +231,4 @@ More specifically, we will implement and discuss a method of combining machine l
 > 5) Scholz, D.: »_Numerik interaktiv_«, Springer-Spektrum (2016), Chapter 9, p. 221-246.
 > 6) Wilmott, P.: »_Machine Learning - an applied mathematics introduction_«, Panda Ohana Publishing (2019).
 > 7) Chapra S., Canale R.: »_Numerical Methods for Engineers_«, Mcgraw-Hill, 6th Edition (2010).
-> 8) Hartley, R., Zisserman, A.: »_Multiple View Geometry in computer vision_«, Cambridge University Press (2003).
+> 8) Hartley, R., Zisserman, A.: »_Multiple View Geometry in computer vision_«, Cambridge University Press (2003). 
