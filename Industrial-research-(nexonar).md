@@ -180,7 +180,7 @@ The aim of this project is to design a new form of IR-trackers whose diode place
 ## VIII) Design of an R&R Gauge Study template in Google Apps Script
 
 <p align="center" width="100%">
-<img width="68%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/62ac025b6aaf61a19ca1b2f023ab96caea453562/GaugeStudy.PNG">
+<img width="98%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/62ac025b6aaf61a19ca1b2f023ab96caea453562/GaugeStudy.PNG">
 </p>
 
 The purpose of a Gauge Study is to conduct a measurement system capability study that should, utilizing the **ANOVA** (**an**alysis **o**f **va**riance) techniques,  
