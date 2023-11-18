@@ -12,7 +12,8 @@
 6. [FEM-modeling of tracker housings](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#iv-fem-modeling-of-external-stress-on-tracker-housings)  
 7. [nexonar Calibration Analyzer (nCA)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#v-pyqt5-camera-pre-calibration-gui-nca---nexonar-calibration-analyzer)  
 8. [Random iterated prime number generation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vi-iterized-randomized-prime-nuber-generation)  
-9. [Design of a new IR tracker form](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vii-design-of-a-new-infra-red-tracker-form)
+9. [Design of a new IR tracker form](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vii-design-of-a-new-infra-red-tracker-form)  
+10. [Design of an R&R Gauge Study template in Google Apps Script](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#viii-design-of-an-R&R-Gauge-Study-Template-in-Google-Apps-Script)
 
 <!--
 [Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1. automation-of-the-camera-calibration-process)  
