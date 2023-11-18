@@ -14,7 +14,7 @@
 8. [Random iterated prime number generation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vi-iterized-randomized-prime-nuber-generation)  
 9. [Design of a new IR tracker form](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vii-design-of-a-new-infra-red-tracker-form)  
 10. [Design of an R&R Gauge Study template in Google Apps Script](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#viii-design-of-an-rr-gauge-study-template-in-google-apps-script)  
-11. [The Sense Vojta project - the iterative self-improvement loop algorithm](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#ix-the-sense-vojta-project---the-iterative-self-improvement-loop-algorithm)
+11. [The Sense Vojta project - the iterative self-improvement loop algorithm](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#ix-the-sense-vojta-project---the-iterative-self-improvement-loop-algorithm)
 
 <!--
 [Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1. automation-of-the-camera-calibration-process)  
