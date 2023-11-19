@@ -221,7 +221,7 @@ https://www.vojta.com/en/ (subsection "The Vojta principle").
 
 Within this project we will mainly focus on mathematical principles of data analysis that is to be performed on sensoric signals recorded during measurements of SV therapy sessions.
 
-More specifically, we will design, implement and discuss a method of combining (un-)supervised machine learning techniques with standard Fourier's frequency analysis of measured signals into an iterative algorithm capable of autonomously re-adjusting its predictions based on past data-streams, the »**H-L-loop-algorithm**«, that could offer reliable characterization of patient's activity levels during a regular SV therapy session.
+More specifically, we will design, implement and discuss a method of combining (un-)supervised machine learning techniques with standard Fourier's frequency analysis of measured signals into an iterative algorithm capable of autonomously re-adjusting its predictions based on past data-streams, the »**H-L-loop-algorithm**«, that could offer a reliable characterization of patient's activity levels during a regular SV therapy session.
 
 >  Literature:
 > 1) Tresilian, J.: »_Sensorimotor Control & Learning - An Introduction to the Behavioral Neuroscience of Action_«, palgrave macmillan (2012).
