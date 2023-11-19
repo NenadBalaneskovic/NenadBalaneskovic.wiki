@@ -215,7 +215,7 @@ A patient usually lies on his stomach, back or side. Pressure stimuli of therapi
 
 becomes feasible again.  
 
-The SenseVojta (SV) project aims at aiding therapists with a software infrastructure that could reliably characterize six possible activity levels1 (0-5) of a particular patient. For details regarding the SV therapy, which we do not intend to address here, please refer to the web site of the pediatric clinic (Kinderklinik) in Siegen  
+The SenseVojta (SV) project aims at aiding therapists with a software infrastructure that could reliably characterize six possible activity levels (0-5) of a particular patient (level 0 implies no activity, level 5 indicates the highest activity (response) of patient's body part to therapist's impact (pressure)). For details regarding the SV therapy, which we do not intend to address here, please refer to the web site of the pediatric clinic (Kinderklinik) in Siegen  
 
 https://www.vojta.com/en/ (subsection "The Vojta principle").  
 
