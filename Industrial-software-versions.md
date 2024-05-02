@@ -21,7 +21,7 @@ It is of paramount importance to export the GAS-macro functionality into the pyt
 ## Version 3.0 (latest - Jun 2024)
 
 <p align="center" width="100%">
-<img width="35%" src="https://github.com/NenadBalaneskovic/nCA/blob/08b85d70a5d0d52f493f5bfc30659ad16546b674/nCA_v2_0_GUI.PNG">
+<img width="35%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/037e9f7c26da2f7bfa11ec695c7ffdbb75451722/nCA_mainGUI_v3_0.PNG">
 </p>
 
 ### Requirements:
