@@ -43,7 +43,7 @@ The current version 3.0 of nCA
 + stores pdf-validation reports for all individual validated camera serial numbers
 
 <p align="center" width="100%">
-<img width="70%" src="https://github.com/NenadBalaneskovic/nCA/blob/08b85d70a5d0d52f493f5bfc30659ad16546b674/nCA_v2_0_GUI_total.png">
+<img width="70%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/2f8f249d263d0f288e6e350b7eb5a5a5553810ef/Results_nCAV3_0.PNG">
 </p>
 
 ***
