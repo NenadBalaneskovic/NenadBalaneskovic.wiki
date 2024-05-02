@@ -18,7 +18,36 @@ It is of paramount importance to export the GAS-macro functionality into the pyt
 > 2) Romanczyk, P.: "_Validation methods for geometric camera calibration_", https://doi.org/10.2352/ISSN.2470-1173.2020.16.AVM-150, (2020), Society for Imaging Science and Technology;
 > 3) Semeniuta, O., "_Analysis of camera calibration with respect to measurement accuracy_", Procedia CIRP __41__ (2016) 765 – 770. 
 ***
-## Version 2.0 (latest - Nov 2023)
+## Version 3.0 (latest - Jun 2024)
+
+<p align="center" width="100%">
+<img width="35%" src="https://github.com/NenadBalaneskovic/nCA/blob/08b85d70a5d0d52f493f5bfc30659ad16546b674/nCA_v2_0_GUI.PNG">
+</p>
+
+### Requirements:
+
+* Add a nexCal Calibration button and a Manual Validation button to the nCA GUI. 
+* Lint and refactor the code.
+* The "nexCal" Calibration button should remain inactive (for now).
+* The Manual Validation button should perform evaluation of manually accquired position measurement data and replace the current GAS-implementation. 
+* Bug fixing, process documentation (LaTeX, pytest, unittest).
+
+### Results
+
+The current version 3.0 of nCA
++ supports all functionalities of the nCA version 2.0;
++ equips the nCA front-end with
+  + a Manual Camera Validation dialog,
+  + an efficient evaluation of an arbitrary amount of manually accquired position measurement data;
++ replaces the current GAS-implementation of Manual Camera Validation;
++ stores pdf-validation reports for all individual validated camera serial numbers
+
+<p align="center" width="100%">
+<img width="70%" src="https://github.com/NenadBalaneskovic/nCA/blob/08b85d70a5d0d52f493f5bfc30659ad16546b674/nCA_v2_0_GUI_total.png">
+</p>
+
+***
+## Version 2.0 (Nov 2023)
 
 <p align="center" width="100%">
 <img width="35%" src="https://github.com/NenadBalaneskovic/nCA/blob/08b85d70a5d0d52f493f5bfc30659ad16546b674/nCA_v2_0_GUI.PNG">
