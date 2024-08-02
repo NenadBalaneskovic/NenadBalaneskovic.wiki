@@ -38,30 +38,9 @@ In order to answer this fundamental problem of stock evolution analysis we will 
 > [9] Cinlar, E.: "_Introduction to Stochastic Processes_", Dover Books (2013), 1st Ed.
 
 ## Fractional calculus and (quantum) Optics
-
-From the action
-$$S=\int L \\,d\xi$$
-and its Lagrangian
-$$L=\sqrt{\(\hat{n}\cdot\frac{d\overrightarrow{r}}{d\xi})^{2}}$$
-one can easily deduce the corresponding Euler-Lagrange equations (one chooses $\mu=1$ in the realm of the usual Lagrangian mechanics)
-$$\frac{d^{\mu}}{d\xi^{\mu}}\frac{dL}{d\left(\dot{\overrightarrow{r}}\right)}=\frac{dL}{d\overrightarrow{r}},$$
-which connect a refraction index $\left(3\\,\times\\,3\right)$-matrix
-$\hat{n}$, encompassing the geometry of the environment via its relation
-$$\left(\hat{n}\right)^{2}=\hat{g}$$
-to the metric $\left(3\\,\times\\,3\right)$-matrix $\hat{g}$ of the physical space, with a $\left(3\\,\times\\,3\right)$-vector $\overrightarrow{r}$ as the path that light rays move along. With $\dot{\overrightarrow{r}}\equiv\frac{d\overrightarrow{r}}{d\xi}$ denoting differentiation with respect to the arc-length parameter $\xi$, we notice that $\hat{n}$ itself depends on $\xi$ indirectly via its explicit dependence on $\overrightarrow{r}\equiv\overrightarrow{r}\left(\xi\right)$, i.e. $\hat{n}\equiv\hat{n}\left(\overrightarrow{r}\left(\xi\right)\right)$.
-
-In other words, the Euler-Lagrange equations connect the (given) geometry
-$\hat{g}$ of physical space with possible paths of light rays $\overrightarrow{r}\equiv\overrightarrow{r}\left(\xi\right)$
-moving within it. This connection can also be converted into an inverse
-problem when trying to reconstruct $\hat{g}$ from given light ray
-paths $\overrightarrow{r}\equiv\overrightarrow{r}\left(\xi\right)$.
-However, there are additional questions one might be inclined to ask: 
-
-1. What happens if we let the derivative order $\mu$ of the Euler-Lagrange equations attain fractional values instead of $\mu=1$, i.e. what happens to $\overrightarrow{r}$ and $\hat{g}$ for $\mu\in\mathbb{R}\backslash\\{ 1\\}$?
-2. Is there a $\mu$-value such that a light ray path $\overrightarrow{r_{1}}$ associated with a space metric $\hat{g_{1}}$ can be mapped to a light ray path $\overrightarrow{r_{2}}$ associated with another space metric $\hat{g_{2}}$?
-3. Which consequences are to be drawn from fractional Lagrange equations from the point of view of optical systems described by means of matrix optics?  
-
-This project will try to answer these questions thoroughly.
+<p align="center" width="100%">
+<img width="50%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/e5f3a1e328e952aa34503c1b180baa3410dd6091/FracCalcOptics.PNG">
+</p>
 
 > __Literature__:  
 > [1] Leonhardt, U. / Philbin, T.: »_Geometry and Light - The Science of Invisibility_«, Dover Publications Inc. (2010), 1st Ed.  
