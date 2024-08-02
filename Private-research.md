@@ -38,8 +38,9 @@ In order to answer this fundamental problem of stock evolution analysis we will 
 > [9] Cinlar, E.: "_Introduction to Stochastic Processes_", Dover Books (2013), 1st Ed.
 
 ## Fractional calculus and (quantum) Optics
+
 <p align="center" width="100%">
-<img width="60%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/e5f3a1e328e952aa34503c1b180baa3410dd6091/FracCalcOptics.PNG">
+<img width="60%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/0e10b79cb9127bc442623f9d23f08f2242cdae9c/FracCalcOptics.PNG">
 </p>
 
 > __Literature__:  
