@@ -14,7 +14,8 @@
 8. [Random iterated prime number generation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vi-iterized-randomized-prime-nuber-generation)  
 9. [Design of a new IR tracker form](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#vii-design-of-a-new-infra-red-tracker-form)  
 10. [Design of an R&R Gauge Study template in Google Apps Script](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29#viii-design-of-an-rr-gauge-study-template-in-google-apps-script)  
-11. [The Sense Vojta project - the iterative self-improvement loop algorithm](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#ix-the-sense-vojta-project---the-iterative-self-improvement-loop-algorithm)
+11. [The Sense Vojta project - the iterative self-improvement loop algorithm](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#ix-the-sense-vojta-project---the-iterative-self-improvement-loop-algorithm)  
+12. [An AI- and ML-Roadmap to a fully automated LAB-production]()
 
 <!--
 [Automation of Camera Calibration](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-%28nexonar%29/_edit#1. automation-of-the-camera-calibration-process)  
@@ -239,4 +240,14 @@ More specifically, we will design, implement and discuss a method of combining (
 > 5) Scholz, D.: »_Numerik interaktiv_«, Springer-Spektrum (2016), Chapter 9, p. 221-246.
 > 6) Wilmott, P.: »_Machine Learning - an applied mathematics introduction_«, Panda Ohana Publishing (2019).
 > 7) Chapra S., Canale R.: »_Numerical Methods for Engineers_«, Mcgraw-Hill, 6th Edition (2010).
-> 8) Hartley, R., Zisserman, A.: »_Multiple View Geometry in computer vision_«, Cambridge University Press (2003).
+> 8) Hartley, R., Zisserman, A.: »_Multiple View Geometry in computer vision_«, Cambridge University Press (2003). 
+ 
+## X) An AI- and ML-Roadmap to a fully automated LAB-production  
+
+Using ML- and AI-methods in combination with novel as well as standard algorithms of statistical inference, mathematical physics and (non-)linear optimization, has proven itself a crucial component of numerous tasks associated with automating diverse industrial processes. In this report we intend to design a roadmap to the fully automated certication of infra-red cameras calibrated and validated within the LAB-division of s2t GmbH.  
+
+Calibrated infra-red cameras represent one of the main items in s2t's nexonar suite of products used in a variety of motion tracking projects from the aerospace, automobile, medical and agricultural industries. Indeed, a camera, when interpreted and utilized as a visual sensor, may be regarded as an integral and essential part of several industrial domains such as robotics, surveillance, space exploration, social media, automation and, even, entertainment. Within numerous applications it appears essential to know the optimally adjusted (extrinsic and intrinsic) parameters of a camera because only if one knows these optimal sets of adjustment parameters could a camera be reliably used as a visual sensor and a distance measurement aid.  
+
+In this sense a robust, reliable and swift calibration and validation of infra-red cameras remains a paramount goal and, as we hope to convincingly argue in forthcoming chapters, may be regarded as a valuable utility in the process of completely modernizing s2t's production procedures in accord with standard ISO- and DIN-requirements (such as, for instance, the "ISO/IEC 17025"-norm). This overhauling modernization of s2t's production goes hand in hand with a fully automated camera validation within the LAB-division and should be implemented by means of the afore mentioned ML- and AI-driven algorithmic concepts designed to ensure a secure, explainable interface between software and hardware components of the entire LAB-pipeline for product certification, a pipeline that should be responsible for connecting robotic agents, infra-red trackers and cameras as actors of data acquisition with software-implementations of modern algorithms for data extraction, pre-processing, analysis, encryption and interpretation.  
+
+nexonarCalibrationAnalyzer (nCA) is a native software solution intended to act precisely as an appropriate interface between hardware and software components of s2t's product-certication and thereby allow its users (employees) to perform quality management and process control tasks such as performance monitoring of ensembles of ML-models, meta-modeling of robotsoftware feedback loops and Kalman-ltered dynamic steering of robotic-agents in a resource-efficient manner. This report will attempt at reconstructing the basic desired (planned) functionality of the nCA-interface, both from the point of view of its front-end as well as back-end capabilities.
