@@ -193,6 +193,10 @@ A measurement system is regarded as suitable if it is repeatable and reproducibl
 
 Soft2tec’s R&R-template aims at providing a fully automated, macro-driven implementation of a balanced one-factor Gauge Study by means of a Google Apps Script (GAS) macro that should allow users to obtain clear conclusions on capability and reliability of a measurement system in question. We discuss the algorithmic structure of GAS-functions implemented within the template’s macro as well as their performance by means of a documented benchmark model.  
 
+<p align="center" width="100%">
+<img width="50%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/7bb4e88bebaf5de1f2dc0de73744b7afc54f5118/GaugeStudyArticleFrontPage.PNG">
+</p>
+
 >  Literature:
 > 1) Burdick R. K., Borror C. M., Montgomery D. C.: »_Design and Analysis of Gauge R&R Studies_«, SIAM (2005);
 > 2) Derakhshan S. H., Deutsch C. V.: »_Numerical Integration of Bivariate Gaussian Distribution_«, Paper 405, CCG Anual Report 13 (2011);
