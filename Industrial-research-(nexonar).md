@@ -255,3 +255,17 @@ nexonarCalibrationAnalyzer (nCA) is a native software solution intended to act p
 <p align="center" width="100%">
 <img width="98%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b01e04d270da420fa4bcbe67bf26280de80f6501/AI_Report.png">
 </p>
+
+## XI) Automation of the robotic image acquisition (in collaboration with Lennard Schimmer)
+
+<p align="center" width="100%">
+<img width="98%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b01e04d270da420fa4bcbe67bf26280de80f6501/AI_Report.png">
+</p>
+
+### Article 1: "Linear Regression and Camera Calibration" (author Nenad Balaneskovic)
+
+In this article we will mainly focus on mathematical principles of data analysis of sensoric signals by means of linear regression algorithms recorded during soft2tec's camera calibration measurements sessions. More specifically, we will design, implement and discuss a method of combining supervised machine learning techniques centered around a Stochastic Gradient Descent (SGD) enhancement of (multiple) linear regression analysis with standard Fourier's frequency decomposition of measured signals into an iterative algorithm capable of autonomously predicting the measurement performance of calibrated cameras during a regular nexonar camera validation session.  
+
+### Article 2: "Automated Robot Control for Camera Calibration" (author Lennard Schimmer) 
+ 
+Abstract In this article we develop an automated control of a gantry robot for the calibration and validation of industrial cameras. The calibration procedure is to be controlled by algorithms in such a way that it fully automatically centers a calibration standard (chessboard pattern) and generates positions for recording images of this same calibration standard. In addition, the calibration results are to be validated automatically.
