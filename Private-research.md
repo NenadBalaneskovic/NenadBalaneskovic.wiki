@@ -40,7 +40,7 @@ In order to answer this fundamental problem of stock evolution analysis we will 
 ## Fractional calculus and (quantum) Optics
 
 <p align="center" width="100%">
-<img width="60%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/0e10b79cb9127bc442623f9d23f08f2242cdae9c/FracCalcOptics.PNG">
+<img width="60%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/f7be7d463ce0121235ae2cd4a9ad76d5f6a6a4d4/FracCalcOptics.PNG">
 </p>
 
 > __Literature__:  
