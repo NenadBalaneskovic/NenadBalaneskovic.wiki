@@ -260,7 +260,7 @@ nexonarCalibrationAnalyzer (nCA) is a native software solution intended to act p
 ## XI) Automation of the robotic image acquisition (in collaboration with Lennard Schimmer)
 
 <p align="center" width="100%">
-<img width="98%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b01e04d270da420fa4bcbe67bf26280de80f6501/AI_Report.png">
+<img width="58%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/69100c90ca9d4bf16e3d73780b41e84d22b5c9f0/LR_RoboGUI_Article.PNG">
 </p>
 
 ### Article 1: "Linear Regression and Camera Calibration" (author Nenad Balaneskovic)
