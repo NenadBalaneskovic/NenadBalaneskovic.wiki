@@ -56,7 +56,7 @@ In order to answer this fundamental problem of stock evolution analysis we will 
 > [10] LaPierre, R.: "_Getting Started in Quantum Optics_", Springer (2022), 1st Ed.  
 > [11] Rand, S. C.: "_Lectures on Light - Nonlinear and Quantum Optics using the Density Matrix_", Oxford University Press (2016), 1st Ed.  
 > [12] Oldham, K. B. / Spanier, J.: "_The Fractional Calculus - Theory and Applications of Differentiation and Integration to Arbitrary Order_", Dover Publications (2006).  
-> [13] Manuel Duarte Ortigueira, M. D.: "_Fractional calculus for scientists and engineers_", Springer (2011), 1st Ed.  
+> [13] Ortigueira, M. D.: "_Fractional calculus for scientists and engineers_", Springer (2011), 1st Ed.  
 > [14] Miller, K. S. / Ross, B.: "_An introduction to the fractional calculus and fractional differential equations_", Wiley (1993).  
 > [15] Sharma, D. C. / Goyal, M. C.: "_Integral Equations_", PHI Learning (2017), 1st Ed.  
 > [16] Hairer, E. / Norsett, S. P. / Wanner, G.: "_Solving ordinary differential equations - Nonstiff Problems_", Springer (1993), 2nd Ed.  
