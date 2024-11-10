@@ -37,9 +37,13 @@ We conclude that quantum Darwinism depends on the specific form of initial _S_-_
 > ### Publication:
 > Nenad Balaneskovic, »_Random Unitary Operations and Quantum Darwinism_   
 > _- Environment as an efficient quantum memory_«,  
-> Scolar's Press (2017), ISBN **978-3-659-83733-3** </p> <p align="center" width="50%">
+> Scolar's Press (2017), ISBN **978-3-659-83733-3** (link: https://www.amazon.de/Random-Unitary-Operations-Quantum-Darwinism/dp/3659837334) </p> <p align="center" width="50%">
 <img width="13%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b1e2d15223d0fdd701dac1d3cdfa65604a098856/BookCover.PNG">
-</p>
+</p>  
+
+__Abstract__  
+Quantum Darwinism is a physical phenomenon which describes the quantum mechanical evolution of an open system from the point of view of its environment. In this book we study the behavior of quantum Darwinism within the iterative, random unitary operations qubit-model of pure decoherence and test the robustness of system's pointer basis towards dissipative effects induced by environmental degrees of freedom. We conclude that quantum Darwinism depends on the specific form of initial states and on the type of system-environment interactions. Furthermore, we show that within the random unitary model the concept of quantum Darwinism enables one to explicitly construct and specify artificial initial states of environment that allow to store information about an open system of interest and its pointer-basis with maximal efficiency.
+
 
 ----------
 # Articles
