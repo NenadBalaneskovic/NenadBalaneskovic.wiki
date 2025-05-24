@@ -51,7 +51,7 @@ their pdf reports become available.
 
 ## Project list
 
-### Project 1
+### Project 1 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/0b628164a6e5e62fbfef9919acf1fb9cc307d7a8/Bank_MarketingDataSet_classification/README.md)
 
 ```plaintext
 1. "Bank Marketing Campaign - Predictive Modeling" 
