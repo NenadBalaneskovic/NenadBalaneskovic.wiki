@@ -311,7 +311,7 @@ This setup provides **a powerful NLP-driven sentiment analysis application**, co
 
 ---
  
-### Project 5
+### Project 5 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/LLM_GAN_ImageReconstruction/README.md)
 
 ```plaintext
 5. "GAN vs OpenCV Chessboard Reconstruction"  
