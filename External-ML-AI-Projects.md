@@ -245,7 +245,7 @@ This setup provides **robust time series forecasting, efficient stock price tren
 
 ---
 
-### Project 4
+### Project 4 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/5092e58e2599919c1bd9d909be27321b06f80375/SentimentAnalysis_NewsHeadlines/README.md)
 
 ```plaintext
 4. "Sentiment Analysis Project - News Sentiment Evaluation" 
