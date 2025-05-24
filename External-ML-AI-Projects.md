@@ -42,17 +42,19 @@ their pdf reports become available.
 
 ## Project list
 
+### Project 1
+
 ```plaintext
 1. "Bank Marketing Campaign - Predictive Modeling" 
 ``` 
 
-### Description  
+#### Description  
 This project analyzes customer responses to a bank's term deposit marketing campaign, 
 employing machine learning to optimize predictive accuracy and improve future campaign strategies.
 
 **Technologies and Python packages** used in the project:
 
-### **📌 Technologies Used**
+#### **📌 Technologies Used**
 - **Machine Learning Algorithms**  
   - Logistic Regression  
   - Decision Tree  
@@ -78,7 +80,7 @@ employing machine learning to optimize predictive accuracy and improve future ca
 - **Deployment Methods**  
   - Pickle Storage for Trained Models
 
-### **🐍 Python Packages Used**
+#### **🐍 Python Packages Used**
 - **Core Libraries**  
   - `pandas` – Data manipulation  
   - `numpy` – Numerical computations  
@@ -106,18 +108,20 @@ This setup ensures **efficient preprocessing, accurate ML modeling, proper evalu
 
 ---
 
+### Project 2
+
 ```plaintext
 2. "Boarder Crossing Forecasting - SARIMAX Modeling" 
 ``` 
 
-### Description  
+#### Description  
 This project attempts at forecasting the number of boarder crossings between USA and 
 Canada based on the corresponding kaggle data set of The Bureau of Transportation Statistics (BTS) containing entries from 1996 to 2024, 
 employing Python's SARIMAX forecasing scheme to optimize predictive accuracy and improve future security strategies.  
 
 **Technologies** and **Python packages** used in the project:
 
-### **📌 Technologies Used**
+#### **📌 Technologies Used**
 - **Time Series Forecasting**  
   - SARIMAX (Seasonal AutoRegressive Integrated Moving Average with eXogenous variables)  
   - Fast Fourier Transform (FFT) for periodicity estimation  
@@ -143,7 +147,7 @@ employing Python's SARIMAX forecasing scheme to optimize predictive accuracy and
   - Forecast plots for historical trends and predictions  
   - Performance comparison of different SARIMAX models  
 
-### **🐍 Python Packages Used**
+#### **🐍 Python Packages Used**
 - **Core Libraries for Data Handling**  
   - `pandas` → DataFrame operations & time-series manipulation  
   - `numpy` → Numerical computations  
@@ -167,18 +171,19 @@ This setup provides **strong predictive modeling capabilities, efficient data ha
  
 ---
 
+### Project 3
 ```plaintext
 3. "Stock Price Forecasting - SARIMAX Modeling with Akima Interpolation"
 ```  
 
-### Description 
+#### Description 
 This project attempts at forecasting the temporal stock prices 
 evolution based on a ficticious csv file containing daily stock prices by means of Akima interpolated stock price data subject to 
 SARIMAX and critical point modeling implemented via the physical theory of critical phenomena.  
 
 **Technologies** and **Python packages** used in the project:
 
-### **📌 Technologies Used**
+#### **📌 Technologies Used**
 ✔ **Time Series Forecasting**  
    - SARIMAX (Seasonal AutoRegressive Integrated Moving Average with eXogenous variables)  
    - Akima Interpolation for trend smoothing  
@@ -207,7 +212,7 @@ SARIMAX and critical point modeling implemented via the physical theory of criti
    - Model-generated forecasts stored in `critical_trends.csv`  
    - Markdown documentation with embedded references and research papers  
 
-### **🐍 Python Packages Used**
+#### **🐍 Python Packages Used**
 ✔ **Core Libraries for Data Handling**  
    - `pandas` → Data manipulation, CSV reading/writing  
    - `numpy` → Numerical computations  
@@ -231,16 +236,18 @@ This setup provides **robust time series forecasting, efficient stock price tren
 
 ---
 
+### Project 4
+
 ```plaintext
 4. "Sentiment Analysis Project - News Sentiment Evaluation" 
 ``` 
 
-### Description 
+#### Description 
 This project analyzes sentiments of news headlines contained within the Groundnews website by means of a customized Pythonic GUI.  
 
 **Technologies** and **Python packages** used in the project:
 
-### **📌 Technologies Used**
+#### **📌 Technologies Used**
 ✔ **Natural Language Processing (NLP)**  
    - Sentiment analysis using **NLTK VADER**  
    - Named Entity Recognition (NER) via **SpaCy**  
@@ -269,7 +276,7 @@ This project analyzes sentiments of news headlines contained within the Groundne
    - Asynchronous threading for news fetching  
    - UI interaction improvements for seamless experience  
 
-### **🐍 Python Packages Used**
+#### **🐍 Python Packages Used**
 ✔ **Core Libraries for Data Handling**  
    - `pandas` → Data manipulation, CSV exporting  
    - `numpy` → Numerical computations  
@@ -295,18 +302,20 @@ This setup provides **a powerful NLP-driven sentiment analysis application**, co
 
 ---
  
+### Project 5
+
 ```plaintext
 5. "GAN vs OpenCV Chessboard Reconstruction"  
 ```
 
-### Description 
+#### Description 
 This project aims to compare traditional OpenCV-based methods for chessboard image 
 reconstruction with Generative Adversarial Network (GAN)-driven approaches. The goal is to evaluate the effectiveness of deep 
 learning in reconstructing secluded or obscured chessboard sections more accurately than conventional techniques.  
 
 **Technologies** and **Python packages** used in the project:
 
-### **📌 Technologies Used**
+#### **📌 Technologies Used**
 ✔ **Computer Vision Techniques**  
    - Edge Detection (`cv2.Canny`)  
    - Contour Detection (`cv2.findContours`)  
@@ -332,7 +341,7 @@ learning in reconstructing secluded or obscured chessboard sections more accurat
    - Processing speed and computational efficiency  
    - Comparison between GAN-based and OpenCV-based methods  
 
-### **🐍 Python Packages Used**
+#### **🐍 Python Packages Used**
 ✔ **Core Libraries for Data Handling & Computation**  
    - `numpy` → Numerical operations  
    - `pandas` → Data handling  
@@ -359,11 +368,13 @@ This setup provides **a powerful AI-driven chessboard reconstruction system**, l
 
 ---
 
+### Project 6
+
 ```plaintext
 6. "Real Estate Data Set Analysis in Flower Hill"
 ```  
 
-### Description 
+#### Description 
 This project involves a large data set related to real estate sales for a 
 fictional town of Flower Hill. The aim is to combine the analysis of this data set with PyMongo, MLflow, Python 
 (SARIMAX times series forecasting, classification, Neural Networks, Kohonen Maps) and DAG-like process organization of ML-tasks. 
@@ -371,7 +382,7 @@ Thus, we are blending data engineering, machine learning, forecasting, and proce
 
 **Technologies** and **Python packages** used in the project:
 
-### **📌 Technologies Used**
+#### **📌 Technologies Used**
 ✔ **Database & Data Storage**  
    - **MongoDB (PyMongo)** → NoSQL database for storing real estate transactions.  
    - **Apache Airflow** → DAG-based automation for machine learning workflows.  
@@ -400,7 +411,7 @@ Thus, we are blending data engineering, machine learning, forecasting, and proce
    - **Cloud-Based Solution for Scaling** → Suggested AWS/GCP/Azure deployment options.  
    - **GPU Acceleration for Faster Computation** → Optimization for ML workloads.  
 
-### **🐍 Python Packages Used**
+#### **🐍 Python Packages Used**
 ✔ **Core Libraries for Data Handling & Computation**  
    - `pandas` → DataFrame operations for structured transactions.  
    - `numpy` → Numerical computations for forecasting models.  
