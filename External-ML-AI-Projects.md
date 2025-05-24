@@ -2,7 +2,7 @@
 
 #### Table of contents
 1. [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#introduction) 
-2. [Bank Marketing Campaign - Predictive Modeling](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-1)
+2. [Bank Marketing Campaign - Predictive Modeling](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-1---details)
 3. [Boarder Crossing Forecasting - SARIMAX Modeling](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-2)
 4. [Stock Price Forecasting - SARIMAX Modeling with Akima Interpolation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-3)
 5. [Sentiment Analysis Project - News Sentiment Evaluation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-4)
