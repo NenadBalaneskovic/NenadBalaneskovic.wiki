@@ -377,7 +377,7 @@ This setup provides **a powerful AI-driven chessboard reconstruction system**, l
 
 ---
 
-### Project 6
+### Project 6 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/561392eb414897e5ef3e3a6b36b148ac2fc42153/RealEstateAnalysis/README.md)
 
 ```plaintext
 6. "Real Estate Data Set Analysis in Flower Hill"
