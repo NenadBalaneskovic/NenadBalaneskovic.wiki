@@ -9,7 +9,7 @@
 6. [GAN vs OpenCV Chessboard Reconstruction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-5---details)
 7. [Real Estate Data Set Analysis in Flower Hill](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-6---details)
 
-# External Machine Learning and AI driven Data Analysis Projects
+# External Machine Learning and AI driven  <br> Data Analysis Projects
 
 ## Introduction
 
