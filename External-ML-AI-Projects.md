@@ -47,7 +47,6 @@ their pdf reports become available.
 ``` 
 
 ### Description  
-
 This project analyzes customer responses to a bank's term deposit marketing campaign, 
 employing machine learning to optimize predictive accuracy and improve future campaign strategies.
 
@@ -112,7 +111,6 @@ This setup ensures **efficient preprocessing, accurate ML modeling, proper evalu
 ``` 
 
 ### Description  
- 
 This project attempts at forecasting the number of boarder crossings between USA and 
 Canada based on the corresponding kaggle data set of The Bureau of Transportation Statistics (BTS) containing entries from 1996 to 2024, 
 employing Python's SARIMAX forecasing scheme to optimize predictive accuracy and improve future security strategies.  
@@ -173,6 +171,7 @@ This setup provides **strong predictive modeling capabilities, efficient data ha
 3. "Stock Price Forecasting - SARIMAX Modeling with Akima Interpolation"
 ```  
 
+### Description 
 This project attempts at forecasting the temporal stock prices 
 evolution based on a ficticious csv file containing daily stock prices by means of Akima interpolated stock price data subject to 
 SARIMAX and critical point modeling implemented via the physical theory of critical phenomena.  
