@@ -180,7 +180,7 @@ This setup provides **strong predictive modeling capabilities, efficient data ha
  
 ---
 
-### Project 3
+### Project 3 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/1d5b93d956f277d937ef2aa66841608f5b60ba7b/SARIMAX_Akima_Forecasting/README.md)
 ```plaintext
 3. "Stock Price Forecasting - SARIMAX Modeling with Akima Interpolation"
 ```  
