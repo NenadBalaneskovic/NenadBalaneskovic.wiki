@@ -75,9 +75,7 @@ employing machine learning to optimize predictive accuracy and improve future ca
   - Confusion Matrix  
 
 - **Deployment Methods**  
-  - Pickle Storage for Trained Models  
-
----
+  - Pickle Storage for Trained Models
 
 ### **🐍 Python Packages Used**
 - **Core Libraries**  
@@ -101,9 +99,11 @@ employing machine learning to optimize predictive accuracy and improve future ca
   - `seaborn` – Statistical visualizations  
 
 - **Deployment & Model Persistence**  
-  - `pickle` – Saving models  
+  - `pickle` – Saving models   
 
 This setup ensures **efficient preprocessing, accurate ML modeling, proper evaluation, and reproducibility**. 
+
+---
 
 ```plaintext
 2. "Boarder Crossing Forecasting - SARIMAX Modeling" 
@@ -116,8 +116,6 @@ Canada based on the corresponding kaggle data set of The Bureau of Transportatio
 employing Python's SARIMAX forecasing scheme to optimize predictive accuracy and improve future security strategies.  
 
 **Technologies** and **Python packages** used in the project:
-
----
 
 ### **📌 Technologies Used**
 - **Time Series Forecasting**  
@@ -145,8 +143,6 @@ employing Python's SARIMAX forecasing scheme to optimize predictive accuracy and
   - Forecast plots for historical trends and predictions  
   - Performance comparison of different SARIMAX models  
 
----
-
 ### **🐍 Python Packages Used**
 - **Core Libraries for Data Handling**  
   - `pandas` → DataFrame operations & time-series manipulation  
@@ -167,9 +163,9 @@ employing Python's SARIMAX forecasing scheme to optimize predictive accuracy and
   - `matplotlib` → Standard plotting for trends & comparisons  
   - `seaborn` → Advanced statistical visualizations  
 
+This setup provides **strong predictive modeling capabilities, efficient data handling, and optimized forecasting methods**. 
+ 
 ---
-
-This setup provides **strong predictive modeling capabilities, efficient data handling, and optimized forecasting methods**.
 
 ```plaintext
 3. "Stock Price Forecasting - SARIMAX Modeling with Akima Interpolation"
@@ -180,8 +176,6 @@ evolution based on a ficticious csv file containing daily stock prices by means 
 SARIMAX and critical point modeling implemented via the physical theory of critical phenomena.  
 
 **Technologies** and **Python packages** used in the project:
-
----
 
 ### **📌 Technologies Used**
 ✔ **Time Series Forecasting**  
@@ -212,8 +206,6 @@ SARIMAX and critical point modeling implemented via the physical theory of criti
    - Model-generated forecasts stored in `critical_trends.csv`  
    - Markdown documentation with embedded references and research papers  
 
----
-
 ### **🐍 Python Packages Used**
 ✔ **Core Libraries for Data Handling**  
    - `pandas` → Data manipulation, CSV reading/writing  
@@ -234,9 +226,9 @@ SARIMAX and critical point modeling implemented via the physical theory of criti
 ✔ **Storage & Model Persistence**  
    - `pickle` → Saving critical data trends for reproducibility  
 
----
-
 This setup provides **robust time series forecasting, efficient stock price trend analysis, and reliable volatility estimation** using **SARIMAX and Akima interpolation techniques**.
+
+---
 
 ```plaintext
 4. "Sentiment Analysis Project - News Sentiment Evaluation" 
@@ -246,8 +238,6 @@ This setup provides **robust time series forecasting, efficient stock price tren
 This project analyzes sentiments of news headlines contained within the Groundnews website by means of a customized Pythonic GUI.  
 
 **Technologies** and **Python packages** used in the project:
-
----
 
 ### **📌 Technologies Used**
 ✔ **Natural Language Processing (NLP)**  
@@ -278,8 +268,6 @@ This project analyzes sentiments of news headlines contained within the Groundne
    - Asynchronous threading for news fetching  
    - UI interaction improvements for seamless experience  
 
----
-
 ### **🐍 Python Packages Used**
 ✔ **Core Libraries for Data Handling**  
    - `pandas` → Data manipulation, CSV exporting  
@@ -301,10 +289,10 @@ This project analyzes sentiments of news headlines contained within the Groundne
    - `threading` → Multi-threaded news fetching  
    - `requests` → Asynchronous HTTP requests (suggested future enhancement)  
 
----
-
 This setup provides **a powerful NLP-driven sentiment analysis application**, combining **real-time news data**, **text processing**, 
-**interactive visualization**, and **efficient data storage** for valuable insights.
+**interactive visualization**, and **efficient data storage** for valuable insights.  
+
+---
  
 ```plaintext
 5. "GAN vs OpenCV Chessboard Reconstruction"  
@@ -316,8 +304,6 @@ reconstruction with Generative Adversarial Network (GAN)-driven approaches. The 
 learning in reconstructing secluded or obscured chessboard sections more accurately than conventional techniques.  
 
 **Technologies** and **Python packages** used in the project:
-
----
 
 ### **📌 Technologies Used**
 ✔ **Computer Vision Techniques**  
@@ -345,8 +331,6 @@ learning in reconstructing secluded or obscured chessboard sections more accurat
    - Processing speed and computational efficiency  
    - Comparison between GAN-based and OpenCV-based methods  
 
----
-
 ### **🐍 Python Packages Used**
 ✔ **Core Libraries for Data Handling & Computation**  
    - `numpy` → Numerical operations  
@@ -369,10 +353,10 @@ learning in reconstructing secluded or obscured chessboard sections more accurat
    - `Google Colab GPU Acceleration` → Faster training execution  
    - Interactive runtime configuration  
 
----
-
 This setup provides **a powerful AI-driven chessboard reconstruction system**, leveraging 
-**traditional computer vision (OpenCV)** and **deep learning-based GAN techniques** for superior image completion.
+**traditional computer vision (OpenCV)** and **deep learning-based GAN techniques** for superior image completion.  
+
+---
 
 ```plaintext
 6. "Real Estate Data Set Analysis in Flower Hill"
@@ -385,8 +369,6 @@ fictional town of Flower Hill. The aim is to combine the analysis of this data s
 Thus, we are blending data engineering, machine learning, forecasting, and process automation into a well-structured framework.  
 
 **Technologies** and **Python packages** used in the project:
-
----
 
 ### **📌 Technologies Used**
 ✔ **Database & Data Storage**  
@@ -417,8 +399,6 @@ Thus, we are blending data engineering, machine learning, forecasting, and proce
    - **Cloud-Based Solution for Scaling** → Suggested AWS/GCP/Azure deployment options.  
    - **GPU Acceleration for Faster Computation** → Optimization for ML workloads.  
 
----
-
 ### **🐍 Python Packages Used**
 ✔ **Core Libraries for Data Handling & Computation**  
    - `pandas` → DataFrame operations for structured transactions.  
@@ -441,9 +421,9 @@ Thus, we are blending data engineering, machine learning, forecasting, and proce
 
 ✔ **System & Deployment Tools**  
    - `pickle` → Model persistence & saving trained classifiers.  
-   - `shutil` → File management for structured dataset handling.  
-
----
+   - `shutil` → File management for structured dataset handling.
 
 This setup provides **a structured ML pipeline for analyzing real estate trends**, leveraging
 **MongoDB, Airflow, MLflow, and various machine learning models** for **forecasting, classification, clustering, and trend analysis**.
+
+---
