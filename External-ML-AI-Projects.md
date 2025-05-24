@@ -117,7 +117,7 @@ This setup ensures **efficient preprocessing, accurate ML modeling, proper evalu
 
 ---
 
-### Project 2
+### Project 2 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/SARIMAX_Forecasting/README.md)
 
 ```plaintext
 2. "Boarder Crossing Forecasting - SARIMAX Modeling" 
