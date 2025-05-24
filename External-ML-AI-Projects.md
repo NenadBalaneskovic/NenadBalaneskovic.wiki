@@ -1,5 +1,9 @@
 ![MainImage](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/f97eca92785681727a23060c0c3c6bc718c356d5/ExternalProjectsImage.png)
 
+#### Table of contents
+1. [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Industrial-research-(nexonar)#introduction) 
+2. [Project 1](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-1)
+
 # External Machine Learning and AI driven Data Analysis Projects
 
 ## Introduction
