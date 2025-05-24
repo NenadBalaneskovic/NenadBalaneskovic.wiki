@@ -1,3 +1,5 @@
+![MainImage](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/f97eca92785681727a23060c0c3c6bc718c356d5/ExternalProjectsImage.png)
+
 # External Machine Learning and AI driven Data Analysis Projects
 
 ## Introduction
