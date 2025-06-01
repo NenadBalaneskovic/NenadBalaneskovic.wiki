@@ -7,7 +7,8 @@
 4. [Stock Price Forecasting - SARIMAX Modeling with Akima Interpolation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-3---details)
 5. [Sentiment Analysis Project - News Sentiment Evaluation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-4---details)
 6. [GAN vs OpenCV Chessboard Reconstruction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-5---details)
-7. [Real Estate Data Set Analysis in Flower Hill](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-6---details)
+7. [Real Estate Data Set Analysis in Flower Hill](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-6---details)  
+8. [Advanced Signal Denoising Framework](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-7---details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
