@@ -448,3 +448,59 @@ This setup provides **a structured ML pipeline for analyzing real estate trends*
 **MongoDB, Airflow, MLflow, and various machine learning models** for **forecasting, classification, clustering, and trend analysis**.
 
 ---
+
+### Project 7 - Details   
+```plaintext 
+"Advanced Signal Denoising Framework"  
+```
+
+#### 📝 **Description**  
+This project focuses on **adaptive noise mitigation techniques** in signal processing, evaluating various approaches beyond deep learning models.  
+The goal is to establish an **ensemble-based noise suppression framework**, leveraging mathematical modeling, filtering strategies, and real-time adaptability.  
+Key methodologies include **variance estimation, correlation-based denoising, hybrid statistical filtering, and multi-stage noise suppression techniques**.  
+
+**Technologies** and **Python packages** used in the project:
+
+### 📌 **Technologies Used**  
+✔ **Signal Processing & Statistical Analysis**  
+- **Median Filter Variance Estimation** → Adaptive smoothing and noise variance estimation.  
+- **Autocorrelation-Based Noise Reduction** → Detects and mitigates periodic noise disturbances.  
+- **Beta-Sigma Adaptive Resampling** → Enhances signal fidelity using **dynamic resampling strategies**.  
+- **Hybrid Multi-Pass Filtering** → Integrates multiple filtering steps for improved robustness.  
+- **Flexible Dynamic Denoising** → Automated selection of optimal denoising techniques based on **real-time signal properties**.  
+
+✔ **Mathematical Modeling & Optimization**  
+- **Root Mean Square Error (RMSE) Analysis** → Performance benchmarking of denoising methods.  
+- **Variance Estimation Techniques** → Dynamic signal complexity adjustments.  
+- **Multi-Stage Fusion Frameworks** → Real-time adaptive optimization.  
+
+### 🐍 **Python Packages Used**  
+✔ **Core Libraries for Signal Processing**  
+- `numpy` → Efficient numerical computations.  
+- `scipy.signal` → Advanced filtering methods.  
+- `statsmodels.tsa.stattools` → Autocorrelation function (ACF) for noise estimation.  
+
+✔ **Machine Learning & Statistical Modeling**  
+- `sklearn.metrics` → RMSE computation for evaluating signal fidelity.  
+- `kohonen` → Self-organizing clustering for noise classification.  
+
+✔ **Visualization & Interpretation**  
+- `matplotlib` → Signal waveform analysis.  
+- `seaborn` → Statistical visualization of performance results.  
+
+### 📊 **Performance Evaluation & Optimization**  
+✔ **Comparative RMSE Analysis** → Tracks signal accuracy before and after noise reduction.  
+✔ **Multi-Stage Adaptive Filtering** → Combines variance estimation, autocorrelation-based denoising, and dynamic resampling techniques.  
+✔ **Fusion-Based Optimization** → Uses adaptive weighting for selecting **the best-performing denoising method** dynamically.  
+✔ **Real-Time Signal Adaptation** → Ensures flexibility across different noise environments without prior deep learning training.  
+
+### 🚀 **Deployment & System Considerations**  
+✔ **Windows 10 (Anaconda Environment)** → Structured ML dependencies for implementation.  
+✔ **Cloud-Based Computational Scaling** → Recommended deployment via **AWS, GCP, or Azure**.  
+✔ **Parallel Computation** → Optimized multi-threaded processing for real-time noise suppression tasks.
+ 
+This project provides a **structured exploration of adaptive signal denoising**, enhancing real-time processing with **flexible ensemble-based strategies**.  
+The final framework integrates **variance estimation, multi-stage filtering, and fusion-based optimization**, ensuring **robust noise reduction** while maintaining **signal integrity**.  
+
+---
+
