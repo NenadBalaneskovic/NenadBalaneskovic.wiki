@@ -450,7 +450,7 @@ This setup provides **a structured ML pipeline for analyzing real estate trends*
 
 ---
 
-### Project 7 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/40b38d081597f5d7577a79452216ea55fc7b1997/SignalNoiseMitigation/Signal_Denoising.md)   
+### Project 7 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/84ea2228867fc510cc93a5755170cdb1cf65da1e/SignalNoiseMitigation/Signal_Denoising.md)   
 ```plaintext 
 "Advanced Signal Denoising Framework"  
 ```
