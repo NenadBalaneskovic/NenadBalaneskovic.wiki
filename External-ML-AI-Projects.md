@@ -551,7 +551,7 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 ✔ **Parallel Execution Strategies** → Optimized batch processing for complex optimization tasks.  
 
 This project offers a structured approach to **quantum-enhanced optimization**, leveraging Qiskit for real-world problem-solving.  
-By integrating classical and quantum techniques, the framework **boosts computational efficiency**, demonstrating the potential of quantum algorithms in combinatorial optimization. 🚀✨  
+By integrating classical and quantum techniques, the framework **boosts computational efficiency**, demonstrating the potential of quantum algorithms in combinatorial optimization.  
 
 ---
 
