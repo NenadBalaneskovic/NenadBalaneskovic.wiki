@@ -532,6 +532,7 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 - `qiskit` → Quantum circuit design and execution.  
 - `qiskit-aer` → High-performance quantum simulations.  
 - `qiskit-optimization` → Specialized optimization functions.  
+  
 ✔ **Mathematical Modeling & Analysis**  
 - `numpy` → Efficient numerical computations for parameter tuning.  
 - `matplotlib` → Visualization of quantum optimization results.  
