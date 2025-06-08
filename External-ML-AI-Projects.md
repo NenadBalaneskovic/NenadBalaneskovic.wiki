@@ -506,8 +506,10 @@ The final framework integrates **variance estimation, multi-stage filtering, and
 
 ---  
 
-## 📌 Project 8 - Details  
-**Quantum Optimization with Qiskit**  
+## 📌 Project 8 - Details
+```plaintext 
+"Quantum Optimization with Qiskit"  
+```  
 
 ### 📝 Description  
 This project explores quantum optimization techniques for solving complex combinatorial problems efficiently using Qiskit. The goal is to leverage **quantum algorithms** to enhance optimization processes beyond classical methods, enabling faster and more scalable solutions.  
