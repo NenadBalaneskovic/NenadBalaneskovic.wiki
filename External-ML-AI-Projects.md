@@ -9,7 +9,7 @@
 6. [Project 5: GAN vs OpenCV Chessboard Reconstruction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-5---details)
 7. [Project 6: Real Estate Data Set Analysis in Flower Hill](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-6---details)  
 8. [Project 7: Advanced Signal Denoising Framework](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-7---details)  
-9. [Project 8: Quantum Optimization with Qiskit]()
+9. [Project 8: Quantum Optimization with Qiskit](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-8---details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
