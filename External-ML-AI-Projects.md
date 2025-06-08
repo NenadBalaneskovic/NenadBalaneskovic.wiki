@@ -508,7 +508,7 @@ The final framework integrates **variance estimation, multi-stage filtering, and
 
 ## 📌 Project 8 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/cbae0235b2f4a56a8a4c4afcd116ce3940c1b189/Quantum_Computing_Qiskit/QuantumComputingIntro.md)
 ```plaintext 
-"Quantum Optimization with Qiskit"  
+"Quantum Optimization with Qiskit (Kaggle introductory course)"  
 ```  
 
 ### 📝 Description  
