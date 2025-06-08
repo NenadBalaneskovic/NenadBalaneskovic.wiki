@@ -528,6 +528,7 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 - **Optimization Refinement** → Hybrid workflows combining classical solvers with quantum approaches.  
 
 🐍 **Python Packages Used**  
+  
 ✔ **Core Quantum Libraries**  
 - `qiskit` → Quantum circuit design and execution.  
 - `qiskit-aer` → High-performance quantum simulations.  
