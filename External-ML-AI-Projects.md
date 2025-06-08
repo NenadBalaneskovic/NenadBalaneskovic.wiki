@@ -8,7 +8,8 @@
 5. [Project 4: Sentiment Analysis Project - News Sentiment Evaluation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-4---details)
 6. [Project 5: GAN vs OpenCV Chessboard Reconstruction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-5---details)
 7. [Project 6: Real Estate Data Set Analysis in Flower Hill](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-6---details)  
-8. [Project 7: Advanced Signal Denoising Framework](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-7---details)
+8. [Project 7: Advanced Signal Denoising Framework](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-7---details)  
+9. [Project 8: Quantum Optimization with Qiskit]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -502,6 +503,57 @@ Key methodologies include **variance estimation, correlation-based denoising, hy
  
 This project provides a **structured exploration of adaptive signal denoising**, enhancing real-time processing with **flexible ensemble-based strategies**.  
 The final framework integrates **variance estimation, multi-stage filtering, and fusion-based optimization**, ensuring **robust noise reduction** while maintaining **signal integrity**.  
+
+---  
+
+## 📌 Project 8 - Details  
+**Quantum Optimization with Qiskit**  
+
+### 📝 Description  
+This project explores quantum optimization techniques for solving complex combinatorial problems efficiently using Qiskit. The goal is to leverage **quantum algorithms** to enhance optimization processes beyond classical methods, enabling faster and more scalable solutions.  
+Key methodologies include **variational quantum optimization**, Grover’s search-based decision-making, and hybrid quantum-classical workflows for real-world applications.
+
+---
+
+### 📌 Technologies Used  
+✔ **Quantum Computing & Optimization**  
+- **Variational Quantum Eigensolver (VQE)** → Solves optimization problems by estimating the lowest energy state.  
+- **Quantum Approximate Optimization Algorithm (QAOA)** → Provides near-optimal solutions for combinatorial problems.  
+- **Grover’s Search** → Accelerates decision-making by reducing search complexity.  
+- **Quantum Fourier Transform (QFT)** → Extracts periodicity for structured problem-solving.  
+
+✔ **Hybrid Classical-Quantum Integration**  
+- **Classical Preprocessing with NumPy** → Data preparation and matrix operations.  
+- **Quantum Execution with IBM Quantum** → Real-time execution on quantum hardware.  
+- **Optimization Refinement** → Hybrid workflows combining classical solvers with quantum approaches.  
+
+🐍 **Python Packages Used**  
+✔ **Core Quantum Libraries**  
+- `qiskit` → Quantum circuit design and execution.  
+- `qiskit-aer` → High-performance quantum simulations.  
+- `qiskit-optimization` → Specialized optimization functions.  
+✔ **Mathematical Modeling & Analysis**  
+- `numpy` → Efficient numerical computations for parameter tuning.  
+- `matplotlib` → Visualization of quantum optimization results.  
+
+---
+
+### 📊 Performance Evaluation & Optimization  
+✔ **Benchmarking Quantum vs. Classical Optimization** → Performance comparison for scalability and efficiency.  
+✔ **Quantum Error Mitigation** → Techniques for improving accuracy and reducing noise interference.  
+✔ **Hybrid Workflow Enhancement** → Integrating quantum algorithms with classical optimization methods.  
+✔ **Scalability Testing** → Evaluating the effectiveness of QAOA and VQE on real-world datasets.  
+
+---
+
+### 🚀 Deployment & System Considerations  
+✔ **IBM Quantum Platform** → Remote execution on quantum processors.  
+✔ **Local Quantum Simulation** → Running Qiskit circuits on `qiskit-aer`.  
+✔ **Cloud-Based Optimization Scaling** → Leveraging AWS, GCP, or Azure for quantum computing experiments.  
+✔ **Parallel Execution Strategies** → Optimized batch processing for complex optimization tasks.  
+
+This project offers a structured approach to **quantum-enhanced optimization**, leveraging Qiskit for real-world problem-solving.  
+By integrating classical and quantum techniques, the framework **boosts computational efficiency**, demonstrating the potential of quantum algorithms in combinatorial optimization. 🚀✨  
 
 ---
 
