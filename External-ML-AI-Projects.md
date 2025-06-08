@@ -513,8 +513,6 @@ The final framework integrates **variance estimation, multi-stage filtering, and
 This project explores quantum optimization techniques for solving complex combinatorial problems efficiently using Qiskit. The goal is to leverage **quantum algorithms** to enhance optimization processes beyond classical methods, enabling faster and more scalable solutions.  
 Key methodologies include **variational quantum optimization**, Grover’s search-based decision-making, and hybrid quantum-classical workflows for real-world applications.
 
----
-
 ### 📌 Technologies Used  
 ✔ **Quantum Computing & Optimization**  
 - **Variational Quantum Eigensolver (VQE)** → Solves optimization problems by estimating the lowest energy state.  
@@ -536,15 +534,11 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 - `numpy` → Efficient numerical computations for parameter tuning.  
 - `matplotlib` → Visualization of quantum optimization results.  
 
----
-
 ### 📊 Performance Evaluation & Optimization  
 ✔ **Benchmarking Quantum vs. Classical Optimization** → Performance comparison for scalability and efficiency.  
 ✔ **Quantum Error Mitigation** → Techniques for improving accuracy and reducing noise interference.  
 ✔ **Hybrid Workflow Enhancement** → Integrating quantum algorithms with classical optimization methods.  
 ✔ **Scalability Testing** → Evaluating the effectiveness of QAOA and VQE on real-world datasets.  
-
----
 
 ### 🚀 Deployment & System Considerations  
 ✔ **IBM Quantum Platform** → Remote execution on quantum processors.  
