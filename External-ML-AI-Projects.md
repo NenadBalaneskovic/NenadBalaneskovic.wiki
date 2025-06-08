@@ -527,7 +527,7 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 - **Quantum Execution with IBM Quantum** → Real-time execution on quantum hardware.  
 - **Optimization Refinement** → Hybrid workflows combining classical solvers with quantum approaches.  
 
-🐍 **Python Packages Used**  
+### 🐍 **Python Packages Used**  
   
 ✔ **Core Quantum Libraries**  
 - `qiskit` → Quantum circuit design and execution.  
