@@ -556,7 +556,7 @@ By integrating classical and quantum techniques, the framework **boosts computat
 
 ---
 
-### 📌 Project 9 - [Details]()  
+### 📌 Project 9 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/6206c214eb7dd8edf170f54ac63918c83bf68b81/GaugeStudeBalanced/GaugeStudy.md)  
 ```plaintext   
 Balanced Gauge Study Analysis  
 ```  
