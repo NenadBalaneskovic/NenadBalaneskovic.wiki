@@ -506,16 +506,16 @@ The final framework integrates **variance estimation, multi-stage filtering, and
 
 ---  
 
-## 📌 Project 8 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/cbae0235b2f4a56a8a4c4afcd116ce3940c1b189/Quantum_Computing_Qiskit/QuantumComputingIntro.md)
+### 📌 Project 8 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/cbae0235b2f4a56a8a4c4afcd116ce3940c1b189/Quantum_Computing_Qiskit/QuantumComputingIntro.md)
 ```plaintext 
 "Quantum Optimization with Qiskit (Kaggle introductory course)"  
 ```  
 
-### 📝 Description  
+#### 📝 Description  
 This project explores quantum optimization techniques for solving complex combinatorial problems efficiently using Qiskit. The goal is to leverage **quantum algorithms** to enhance optimization processes beyond classical methods, enabling faster and more scalable solutions.  
 Key methodologies include **variational quantum optimization**, Grover’s search-based decision-making, and hybrid quantum-classical workflows for real-world applications.
 
-### 📌 Technologies Used  
+#### 📌 Technologies Used  
 ✔ **Quantum Computing & Optimization**  
 - **Variational Quantum Eigensolver (VQE)** → Solves optimization problems by estimating the lowest energy state.  
 - **Quantum Approximate Optimization Algorithm (QAOA)** → Provides near-optimal solutions for combinatorial problems.  
@@ -527,7 +527,7 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 - **Quantum Execution with IBM Quantum** → Real-time execution on quantum hardware.  
 - **Optimization Refinement** → Hybrid workflows combining classical solvers with quantum approaches.  
 
-### 🐍 **Python Packages Used**  
+#### 🐍 **Python Packages Used**  
   
 ✔ **Core Quantum Libraries**  
 - `qiskit` → Quantum circuit design and execution.  
@@ -538,13 +538,13 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 - `numpy` → Efficient numerical computations for parameter tuning.  
 - `matplotlib` → Visualization of quantum optimization results.  
 
-### 📊 Performance Evaluation & Optimization  
+#### 📊 Performance Evaluation & Optimization  
 ✔ **Benchmarking Quantum vs. Classical Optimization** → Performance comparison for scalability and efficiency.  
 ✔ **Quantum Error Mitigation** → Techniques for improving accuracy and reducing noise interference.  
 ✔ **Hybrid Workflow Enhancement** → Integrating quantum algorithms with classical optimization methods.  
 ✔ **Scalability Testing** → Evaluating the effectiveness of QAOA and VQE on real-world datasets.  
 
-### 🚀 Deployment & System Considerations  
+#### 🚀 Deployment & System Considerations  
 ✔ **IBM Quantum Platform** → Remote execution on quantum processors.  
 ✔ **Local Quantum Simulation** → Running Qiskit circuits on `qiskit-aer`.  
 ✔ **Cloud-Based Optimization Scaling** → Leveraging AWS, GCP, or Azure for quantum computing experiments.  
@@ -552,6 +552,53 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 
 This project offers a structured approach to **quantum-enhanced optimization**, leveraging Qiskit for real-world problem-solving.  
 By integrating classical and quantum techniques, the framework **boosts computational efficiency**, demonstrating the potential of quantum algorithms in combinatorial optimization.  
+
+---
+
+### 📌 Project 9 - [Details]()  
+```plaintext   
+Balanced Gauge Study Analysis  
+```  
+
+#### 📝 **Description**  
+This project focuses on developing a **PyQt-GUI** for conducting **Balanced Gauge Studies**, assessing **measurement system capability** using **ANOVA (Analysis of Variance) techniques**. The objective is to evaluate **repeatability (same operator/device) and reproducibility (different operators/devices)**, ensuring **measurement accuracy** across trials. The project applies statistical methodologies to analyze **variance components**, optimize measurement consistency, and enhance **quality control** in experimental processes.  
+
+#### 📌 **Technologies Used**  
+✔ **Measurement System Analysis & Statistical Modeling**  
+- **One-Factor Gauge Study** → Evaluates repeatability (operator/device consistency).  
+- **Two-Factor Gauge Study** → Assesses reproducibility (operator and part variability).  
+- **ANOVA-Based Variance Decomposition** → Identifies sources of measurement error.  
+
+✔ **GUI-Based Data Processing & Visualization**  
+- **PyQt** → Interactive GUI for CSV input, Gauge Study generation, and results visualization.  
+- **pandas** → Efficient handling of structured measurement datasets.  
+- **Matplotlib** → Graphical representation of statistical metrics.  
+
+#### 🐍 **Python Packages Used**  
+✔ **Core Statistical & Data Science Libraries**  
+- **scipy.stats** → ANOVA calculations and hypothesis testing.  
+- **statsmodels** → Generalized linear models for variance analysis.  
+- **numpy** → Efficient numerical computations for variance decomposition.  
+- **matplotlib & seaborn** → Data visualization of Gauge Study results.  
+
+#### 📊 **Performance Evaluation & Optimization**  
+✔ **Gauge Precision Metrics**  
+- **PTR (Precision-to-Tolerance Ratio)** → Evaluates measurement precision reliability.  
+- **SNR (Signal-to-Noise Ratio)** → Determines stability of measurement accuracy.  
+- **Cp (Process Capability Index)** → Ensures measurement system meets industrial standards.  
+
+✔ **Graphical & XAI-Based Classification**  
+- **Variance Contribution Plots** → Breakdown of measurement variability sources.  
+- **Box Plots for Repeatability** → Identification of operator-specific inconsistencies.  
+- **Histogram for Measurement Distribution** → Evaluates bias and systematic errors.  
+
+#### 🚀 **Deployment & System Considerations**  
+✔ **Interactive GUI for Data Handling** → User-friendly interface for importing and analyzing CSV datasets.  
+✔ **Automated Report Generation** → PDF-based summaries with statistical conclusions.  
+✔ **Real-Time Statistical Evaluations** → Immediate Gauge R&R calculations based on user input.  
+✔ **Scalability & Industrial Application** → Optimized for measurement system validation across industries like **manufacturing, engineering, and quality control**.  
+
+This project provides a structured and automated approach to **Balanced Gauge Studies**, ensuring **measurement system validation** while leveraging statistical modeling for **repeatability and reproducibility assessments**.
 
 ---
 
