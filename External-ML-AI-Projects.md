@@ -603,7 +603,7 @@ This project provides a structured and automated approach to **Balanced Gauge St
 
 ---
 
-### 📌 Project 10 – [Details]()  
+### 📌 Project 10 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/e15817dc52f48e95bdbd149096c7f0186c3d423e/Dagster_Encryption_Pipeline/DagsterEncryptionPipeline.md)  
 
 ```plaintext  
 Encryption-Decryption Pipeline with Dagster
