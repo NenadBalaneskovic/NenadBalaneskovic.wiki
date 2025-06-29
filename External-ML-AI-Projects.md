@@ -557,7 +557,7 @@ This project offers a structured approach to **quantum-enhanced optimization**, 
 
 ### 📌 Project 9 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/effb0dc46f8337d1581acc7b31683be826d72ec6/GaugeStudeBalanced/GaugeStudy.md)  
 ```plaintext   
-9. Balanced Gauge Study Analysis  
+9. "Balanced Gauge Study Analysis"  
 ```  
 
 #### 📝 **Description**  
@@ -605,7 +605,7 @@ This project provides a structured and automated approach to **Balanced Gauge St
 ### 📌 Project 10 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/e15817dc52f48e95bdbd149096c7f0186c3d423e/Dagster_Encryption_Pipeline/DagsterEncryptionPipeline.md)  
 
 ```plaintext  
-10. Encryption-Decryption Pipeline with Dagster
+10. "Encryption-Decryption Pipeline with Dagster"
 ```
 
 #### 📝 **Description**  
