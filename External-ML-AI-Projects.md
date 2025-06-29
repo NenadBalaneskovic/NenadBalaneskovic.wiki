@@ -603,3 +603,66 @@ This project provides a structured and automated approach to **Balanced Gauge St
 
 ---
 
+### 📌 Project 10 – [Details]()  
+
+```plaintext  
+Encryption-Decryption Pipeline with Dagster
+```
+
+#### 📝 **Description**  
+This project centers on building a robust, layered encryption-decryption pipeline orchestrated using the Dagster framework. The objective is to demonstrate secure and testable data transformations by sequentially applying classical and modern cryptographic techniques within a Directed Acyclic Graph (DAG) execution environment. The pipeline encrypts user-defined plaintext using Vigenère cipher, AES-256 in CBC mode, and RSA-OAEP key encapsulation—then performs full decryption and validation. The solution integrates modular Python components with observable, retry-capable Dagster ops, creating a reproducible and CI-friendly system for secure data handling and education in applied cryptography.
+
+#### 📌 **Technologies Used**  
+✔ Hybrid Cryptography & Secure Key Management
+
+Vigenère Cipher → Classical obfuscation through polyalphabetic substitution.  
+AES-256 (CBC Mode) → Symmetric block encryption with random IV and PKCS7 padding.  
+RSA-OAEP → Public-key encryption of AES key using SHA-256-based MGF1 padding.  
+SHA-256 Signing (Optional) → Message hashing and digital signature generation.
+
+✔ Modular Orchestration & DAG Execution
+
+Dagster Framework → Op-based orchestration with real-time visual DAG representation.  
+Dagit Web UI → Run monitoring, job launching, and asset introspection.  
+@op and @job Decorators → Clear modularization of encrypt/decrypt phases.  
+Configurable CLI → Argument parsing and pipeline parameterization.
+
+#### 🐍 **Python Packages Used**  
+✔ Cryptography & Encoding Libraries
+
+cryptography → AES, RSA, OAEP, and signature primitives.  
+itertools → Efficient character cycling for keyword ciphers.  
+argparse → Secure CLI interface for encryption pipeline management.  
+base64 & os → Secure key/IV generation and ciphertext formatting.
+
+✔ Dagster & Orchestration Utilities
+
+dagster → Job/Op orchestration, context-based logging, and testing.  
+dagster-webserver → Real-time visualization and workflow execution in-browser.  
+pandas (optional) → Structured data input/output and CSV compatibility.  
+
+#### 📊 **Encryption Layering & Security Validation**  
+✔ Encryption Semantics & Composability
+
+Hybrid Layering → Vigenère + AES + RSA stacked for defense-in-depth.  
+Symmetric/Asymmetric Key Interplay → AES provides speed; RSA secures keys.  
+Byte-Level Traceability → Encrypted components handled as raw, logged artifacts.  
+Decoupled Decryption Logic → Reversible, testable `decrypt_main()` pipeline.
+
+✔ Observability & Failure Recovery
+
+Encrypted Key Inspection → Validation of RSA key size & ciphertext compatibility.  
+Step Logging → Dagster context used to trace encryption status and lengths.  
+Op-Based Isolation → Each transformation op testable in isolation.  
+Retriable Execution → Retry failed decryption without redoing encryption.
+
+#### 🚀 **Deployment & System Considerations**  
+✔ Interactive Workflow Execution → Real-time job configuration via Dagit Launchpad.  
+✔ Modular CLI Support → Encryption pipeline callable from Python CLI or script.  
+✔ Secure Key Generation Utility → RSA keypair script ensures key compatibility.  
+✔ Scalable Integration → Pluggable into data pipelines, ETL flows, and audit-ready systems.
+
+This project demonstrates layered, transparent cryptography with a declarative workflow engine. It showcases how classical and modern encryption techniques can coexist in a reliable, observable, and production-ready environment using Dagster.
+
+---
+
