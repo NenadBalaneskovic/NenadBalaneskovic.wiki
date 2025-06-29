@@ -503,8 +503,7 @@ Key methodologies include **variance estimation, correlation-based denoising, hy
 ✔ **Cloud-Based Computational Scaling** → Recommended deployment via **AWS, GCP, or Azure**.  
 ✔ **Parallel Computation** → Optimized multi-threaded processing for real-time noise suppression tasks.
  
-This project provides a **structured exploration of adaptive signal denoising**, enhancing real-time processing with **flexible ensemble-based strategies**.  
-The final framework integrates **variance estimation, multi-stage filtering, and fusion-based optimization**, ensuring **robust noise reduction** while maintaining **signal integrity**.  
+This project provides a **structured exploration of adaptive signal denoising**, enhancing real-time processing with **flexible ensemble-based strategies**. The final framework integrates **variance estimation, multi-stage filtering, and fusion-based optimization**, ensuring **robust noise reduction** while maintaining **signal integrity**.  
 
 ---  
 
