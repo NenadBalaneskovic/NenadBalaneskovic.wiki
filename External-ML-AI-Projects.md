@@ -455,7 +455,7 @@ This setup provides **a structured ML pipeline for analyzing real estate trends*
 
 ### Project 7 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/84ea2228867fc510cc93a5755170cdb1cf65da1e/SignalNoiseMitigation/Signal_Denoising.md)   
 ```plaintext 
-"Advanced Signal Denoising Framework"  
+7. "Advanced Signal Denoising Framework"  
 ```
 
 #### 📝 **Description**  
@@ -509,7 +509,7 @@ This project provides a **structured exploration of adaptive signal denoising**,
 
 ### 📌 Project 8 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/cbae0235b2f4a56a8a4c4afcd116ce3940c1b189/Quantum_Computing_Qiskit/QuantumComputingIntro.md)
 ```plaintext 
-"Quantum Optimization with Qiskit (Kaggle introductory course)"  
+8. "Quantum Optimization with Qiskit (Kaggle introductory course)"  
 ```  
 
 #### 📝 Description  
@@ -557,7 +557,7 @@ This project offers a structured approach to **quantum-enhanced optimization**, 
 
 ### 📌 Project 9 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/effb0dc46f8337d1581acc7b31683be826d72ec6/GaugeStudeBalanced/GaugeStudy.md)  
 ```plaintext   
-Balanced Gauge Study Analysis  
+9. Balanced Gauge Study Analysis  
 ```  
 
 #### 📝 **Description**  
@@ -605,7 +605,7 @@ This project provides a structured and automated approach to **Balanced Gauge St
 ### 📌 Project 10 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/e15817dc52f48e95bdbd149096c7f0186c3d423e/Dagster_Encryption_Pipeline/DagsterEncryptionPipeline.md)  
 
 ```plaintext  
-Encryption-Decryption Pipeline with Dagster
+10. Encryption-Decryption Pipeline with Dagster
 ```
 
 #### 📝 **Description**  
