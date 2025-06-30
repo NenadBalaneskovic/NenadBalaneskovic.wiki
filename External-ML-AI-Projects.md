@@ -665,3 +665,62 @@ This project demonstrates layered, transparent cryptography with a declarative w
 
 ---
 
+### 📌 Project 11 – [Details]() 
+```plaintext  
+11. "FOREX Arbitrage Seeker GUI"
+``` 
+
+#### 📝 Description  
+This project focuses on designing and building a modular, real-time graphical user interface (GUI) that empowers users—particularly physicists, engineers, and quants—to identify, simulate, and visualize arbitrage opportunities in cryptocurrency and foreign exchange (FOREX) markets. The interface supports both spatial (two-venue) and triangular (multi-leg) arbitrage strategies. It integrates live exchange data, trade simulation, graphical arbitrage mapping, and logging—all structured through a clean, interactive GUI built in PyQt5. The system blends financial insight, data engineering, and UI design into a seamless toolkit for modern arbitrage analysis.
+
+#### 📌 Technologies Used  
+  
+✔ Real-Time Market Data & Arbitrage Modeling  
+- **ccxt** → Unified cryptocurrency exchange library (Binance, Coinbase, Kraken).
+- **Triangular Arbitrage Engine** → Route simulation: USDT → BTC → ETH → USDT.
+- **Trade Simulation Dialog** → Profit estimation via bid/ask input and volume.
+- **Auto-Refresh Scheduler** → Periodic QTimer-based data polling and alerting.
+- **Fee-Aware Spread Analysis** → Inline spread % calculations and opportunity ranking.
+
+✔ Interactive GUI & Visualization Tools  
+- **PyQt5 Framework** → High-performance GUI with QWidgets, QComboBox, QTimer, and more.
+- **QGraphicsScene** → Visual arbitrage loop renderer with labeled directional edges.
+- **Matplotlib (FigureCanvas)** → Embedded chart for spread evolution over time.
+- **QMessageBox & QDialog** → Modular simulation popups and validation messages.
+- **QTextEdit Logger** → Timestamped event log with CSV export functionality.
+
+#### 🐍 Python Packages Used  
+✔ Core & GUI Frameworks  
+- `ccxt` → Real-time crypto exchange interface.  
+- `PyQt5` → GUI foundation: layout, graphics, interactivity.  
+- `matplotlib` → Embedded plotting with history tracking.  
+- `datetime`, `sys`, `QTimer` → Execution timing and scheduling.
+
+#### 📊 Arbitrage Engine & Simulation Logic  
+✔ Bid/Ask Spread Tracker  
+- Live bid/ask prices parsed from Binance API for major pairs like BTC/USDT, ETH/USDT.  
+- Spread % computed and highlighted based on profitability thresholds.  
+- Simulation engine prompts user for trade volume and outputs gross margin.
+
+✔ Triangle Arbitrage Loop Detection  
+- Executes theoretical cycle using selected pairs (e.g., BTC/USDT, ETH/BTC, ETH/USDT).  
+- Computes round-trip return and profit for starting capital (e.g., 1000 USDT).  
+- Profitable cycles visualized using labeled nodes and edges.
+
+✔ GUI-Based Features  
+- Pair Selector & Refresh Button → Manual control over asset pair queries.  
+- Toggle Button → Pause/resume auto-refresh in real time.  
+- CSV Exporter → Writes arbitrage logs to timestamped .csv files.  
+- Triangle Visualizer → Graphical depiction of arbitrage pathways with directional flows.
+
+#### 🚀 Deployment & Educational Value  
+✔ Hands-on Decision-Support Tool → Aimed at quantitative learners and traders.  
+✔ Fully Modular Architecture → GUI, simulation, visualization, and logic components are decoupled.  
+✔ Simulation-Friendly → No real trading APIs triggered—perfect for paper-trading and strategy prototyping.  
+✔ Expandable Infrastructure → Supports additional exchanges, more routes, and REST/WebSocket streams.  
+✔ Teaching Aid → Clarifies arbitrage theory through interactive trade flow diagrams.
+
+This project stands at the intersection of finance and engineering, offering a fast, intuitive environment for developing and testing arbitrage logic—making abstract market inefficiencies visible, tangible, and measurable.
+
+---
+
