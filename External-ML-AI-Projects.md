@@ -52,7 +52,7 @@ Its applications span experimental, theoretical, and computational domains, maki
 technology development.
 
 The context of the project list displayed below will grow continuously as new accomplished ML-driven data analytical studies and
-their pdf reports become available.
+their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ## Project list
 
