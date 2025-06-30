@@ -118,7 +118,7 @@ employing machine learning to optimize predictive accuracy and improve future ca
 - **Deployment & Model Persistence**  
   - `pickle` – Saving models   
 
-This setup ensures **efficient preprocessing, accurate ML modeling, proper evaluation, and reproducibility**. 
+This setup ensures **efficient preprocessing, accurate ML modeling, proper evaluation, and reproducibility**. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ---
 
@@ -181,7 +181,7 @@ employing Python's SARIMAX forecasing scheme to optimize predictive accuracy and
   - `matplotlib` → Standard plotting for trends & comparisons  
   - `seaborn` → Advanced statistical visualizations  
 
-This setup provides **strong predictive modeling capabilities, efficient data handling, and optimized forecasting methods**. 
+This setup provides **strong predictive modeling capabilities, efficient data handling, and optimized forecasting methods**. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)  
  
 ---
 
@@ -246,7 +246,7 @@ SARIMAX and critical point modeling implemented via the physical theory of criti
 ✔ **Storage & Model Persistence**  
    - `pickle` → Saving critical data trends for reproducibility  
 
-This setup provides **robust time series forecasting, efficient stock price trend analysis, and reliable volatility estimation** using **SARIMAX and Akima interpolation techniques**.
+This setup provides **robust time series forecasting, efficient stock price trend analysis, and reliable volatility estimation** using **SARIMAX and Akima interpolation techniques**. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ---
 
@@ -312,7 +312,7 @@ This project analyzes sentiments of news headlines contained within the Groundne
    - `requests` → Asynchronous HTTP requests (suggested future enhancement)  
 
 This setup provides **a powerful NLP-driven sentiment analysis application**, combining **real-time news data**, **text processing**, 
-**interactive visualization**, and **efficient data storage** for valuable insights.  
+**interactive visualization**, and **efficient data storage** for valuable insights. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)   
 
 ---
  
@@ -378,7 +378,7 @@ learning in reconstructing secluded or obscured chessboard sections more accurat
    - Interactive runtime configuration  
 
 This setup provides **a powerful AI-driven chessboard reconstruction system**, leveraging 
-**traditional computer vision (OpenCV)** and **deep learning-based GAN techniques** for superior image completion.  
+**traditional computer vision (OpenCV)** and **deep learning-based GAN techniques** for superior image completion. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)   
 
 ---
 
@@ -450,7 +450,7 @@ Thus, we are blending data engineering, machine learning, forecasting, and proce
    - `shutil` → File management for structured dataset handling.
 
 This setup provides **a structured ML pipeline for analyzing real estate trends**, leveraging
-**MongoDB, Airflow, MLflow, and various machine learning models** for **forecasting, classification, clustering, and trend analysis**.
+**MongoDB, Airflow, MLflow, and various machine learning models** for **forecasting, classification, clustering, and trend analysis**. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ---
 
@@ -504,7 +504,7 @@ Key methodologies include **variance estimation, correlation-based denoising, hy
 ✔ **Cloud-Based Computational Scaling** → Recommended deployment via **AWS, GCP, or Azure**.  
 ✔ **Parallel Computation** → Optimized multi-threaded processing for real-time noise suppression tasks.
  
-This project provides a **structured exploration of adaptive signal denoising**, enhancing real-time processing with **flexible ensemble-based strategies**. The final framework integrates **variance estimation, multi-stage filtering, and fusion-based optimization**, ensuring **robust noise reduction** while maintaining **signal integrity**.  
+This project provides a **structured exploration of adaptive signal denoising**, enhancing real-time processing with **flexible ensemble-based strategies**. The final framework integrates **variance estimation, multi-stage filtering, and fusion-based optimization**, ensuring **robust noise reduction** while maintaining **signal integrity**. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)   
 
 ---  
 
@@ -552,7 +552,7 @@ Key methodologies include **variational quantum optimization**, Grover’s searc
 ✔ **Cloud-Based Optimization Scaling** → Leveraging AWS, GCP, or Azure for quantum computing experiments.  
 ✔ **Parallel Execution Strategies** → Optimized batch processing for complex optimization tasks.  
 
-This project offers a structured approach to **quantum-enhanced optimization**, leveraging Qiskit for real-world problem-solving. By integrating classical and quantum techniques, the framework **boosts computational efficiency**, demonstrating the potential of quantum algorithms in combinatorial optimization.  
+This project offers a structured approach to **quantum-enhanced optimization**, leveraging Qiskit for real-world problem-solving. By integrating classical and quantum techniques, the framework **boosts computational efficiency**, demonstrating the potential of quantum algorithms in combinatorial optimization. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)   
 
 ---
 
@@ -599,7 +599,7 @@ This project focuses on developing a **PyQt-GUI** for conducting **Balanced Gaug
 ✔ **Real-Time Statistical Evaluations** → Immediate Gauge R&R calculations based on user input.  
 ✔ **Scalability & Industrial Application** → Optimized for measurement system validation across industries like **manufacturing, engineering, and quality control**.  
 
-This project provides a structured and automated approach to **Balanced Gauge Studies**, ensuring **measurement system validation** while leveraging statistical modeling for **repeatability and reproducibility assessments**.
+This project provides a structured and automated approach to **Balanced Gauge Studies**, ensuring **measurement system validation** while leveraging statistical modeling for **repeatability and reproducibility assessments**. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ---
 
@@ -662,7 +662,7 @@ Retriable Execution → Retry failed decryption without redoing encryption.
 ✔ Secure Key Generation Utility → RSA keypair script ensures key compatibility.  
 ✔ Scalable Integration → Pluggable into data pipelines, ETL flows, and audit-ready systems.
 
-This project demonstrates layered, transparent cryptography with a declarative workflow engine. It showcases how classical and modern encryption techniques can coexist in a reliable, observable, and production-ready environment using Dagster.
+This project demonstrates layered, transparent cryptography with a declarative workflow engine. It showcases how classical and modern encryption techniques can coexist in a reliable, observable, and production-ready environment using Dagster. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ---
 
@@ -721,7 +721,7 @@ This project focuses on designing and building a modular, real-time graphical us
 ✔ Expandable Infrastructure → Supports additional exchanges, more routes, and REST/WebSocket streams.  
 ✔ Teaching Aid → Clarifies arbitrage theory through interactive trade flow diagrams.
 
-This project stands at the intersection of finance and engineering, offering a fast, intuitive environment for developing and testing arbitrage logic—making abstract market inefficiencies visible, tangible, and measurable.
+This project stands at the intersection of finance and engineering, offering a fast, intuitive environment for developing and testing arbitrage logic—making abstract market inefficiencies visible, tangible, and measurable. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ---
 
