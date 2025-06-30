@@ -11,7 +11,8 @@
 8. [Project 7: Advanced Signal Denoising Framework](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-7---details)  
 9. [Project 8: Quantum Optimization with Qiskit](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-8---details)  
 10. [Project 9: Balanced Gauge Study Analysis](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-9---details)  
-11. [Project 10: Encryption-Decryption Pipeline with Dagster](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-10--details)
+11. [Project 10: Encryption-Decryption Pipeline with Dagster](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-10--details)  
+12. [Project 11: FOREX Arbitrage Seeker GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-11--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
