@@ -666,7 +666,7 @@ This project demonstrates layered, transparent cryptography with a declarative w
 
 ---
 
-### 📌 Project 11 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/5e5c6825e56eb55636e7f8e0690bf30df64dba99/ForexArbitrageSeeker/ArbitrageSeeker_GUI.md) 
+### 📌 Project 11 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/e2957fd3b70a8e1da30a3909e106253d4efc429c/ForexArbitrageSeeker/ArbitrageSeeker_GUI.md) 
 ```plaintext  
 11. "FOREX Arbitrage Seeker GUI"
 ``` 
