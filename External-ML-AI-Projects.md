@@ -786,7 +786,7 @@ This project delivers a modular, multipurpose graphical user interface (GUI) tai
 ✔ Simulation-Ready & Open-Ended → With synthetic demo data generation for immediate testing.  
 ✔ Expandable Toolkit → Future upgrades can support Western Electric rules, PDF reporting, or deployment via Streamlit.
 
-This project reimagines quality control as an intuitive, data-driven practice—providing clarity and structure to statistical uncertainty through a powerful, accessible GUI.
+This project reimagines quality control as an intuitive, data-driven practice—providing clarity and structure to statistical uncertainty through a powerful, accessible GUI. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
 
