@@ -725,3 +725,67 @@ This project stands at the intersection of finance and engineering, offering a f
 
 ---
 
+### 📌 Project 12 – [Details]()
+````plaintext  
+12. "Scorecard Evaluator GUI"
+````
+
+#### 📝 Description  
+This project delivers a modular, multipurpose graphical user interface (GUI) tailored for engineers, analysts, and quality control professionals. The Scorecard Evaluator GUI is designed to assess and monitor production process stability through established statistical process control (SPC) techniques. Users can visualize, evaluate, and filter real-world process data using five parallel control charting methods—all within a robust PyQt5-based interface. From raw measurements to outlier detection and rolling trend analysis, this GUI turns complex SPC theory into actionable insights for real-time shop floor decision-making.
+
+#### 📌 Technologies Used   
+ 
+✔ Statistical Quality Modeling & Analysis  
+
+- X̄–S Chart Engine → Monitors group means and standard deviations versus known or inferred μ and σ.  
+- Iterative Filtering Module → Recalculates process stats and excludes unstable groups until convergence.  
+- Defect Count (D-Chart) → Poisson-based limits to evaluate event rates in batch or per-unit data.  
+- Moving Average Engine → Rolling subgroup average tracking with user-defined window \( k \).  
+- EWMA (Exponentially Weighted Moving Average) → Detects subtle drifts with smoothing factor \( \alpha \).  
+
+✔ Interactive GUI & Data Visualization  
+
+- PyQt5 Framework → Rich GUI environment with tabbed layout, QSpinBox/QDoubleSpinBox inputs, and QFileDialog.  
+- Matplotlib Embedding → Dual-axis control charts with real-time rendering of limits and outliers.  
+- QTextEdit Logger → Dynamic output panel with interpretation, violations, and trace logs.  
+- CSV Input Loader → Reads and parses numeric data files, cleans headers, and reshapes into groups.  
+- Synthetic Data Generator → Produces custom `.csv` files with known anomalies to test GUI response.  
+
+#### 🐍 Python Packages Used  
+  
+✔ Core Libraries  
+
+- `numpy`, `scipy` → Statistical computation and array reshaping.  
+- `pandas` → File I/O and group-wise data generation for `.csv` export.  
+- `matplotlib` → Inline charts with interactive labeling and annotations.  
+- `PyQt5` → GUI construction and event handling across tabs.  
+
+#### 📊 Control Charting Logic & Interaction  
+  
+✔ Dynamic Evaluation Features  
+
+- Data segmentation into subgroups of user-defined size \( n \).  
+- Control limits calculated from user input or inferred from dataset.  
+- Highlighted out-of-control points in red for clear visual diagnostics.  
+- Multi-iteration feedback loop for outlier rejection in Tab 2.  
+- Adaptive windowing in MA chart and time-dependent bounds in EWMA chart.  
+
+✔ GUI-Based Features  
+
+- Load File Buttons → Open `.csv` or `.txt` files for all five chart tabs.  
+- Parameter Panels → Input or estimate control parameters such as μ, σ, \( k \), and \( \alpha \).  
+- Run & Reset Buttons → Execute analysis, re-calculate bounds, and log outcomes per tab.  
+- Matplotlib Charts → Real-time charts with red indicators for violations and smooth limit overlays.  
+
+#### 🚀 Deployment & Educational Value  
+  
+✔ Process Control Learning Platform → Ideal for QA engineers, Six Sigma practitioners, and students.  
+✔ Parameter-Free Options → Allows runtime estimation of μ and σ when user input is unavailable.  
+✔ Fully Integrated Tabs → All five methods coexist in a seamless, independent architecture.  
+✔ Simulation-Ready & Open-Ended → With synthetic demo data generation for immediate testing.  
+✔ Expandable Toolkit → Future upgrades can support Western Electric rules, PDF reporting, or deployment via Streamlit.
+
+This project reimagines quality control as an intuitive, data-driven practice—providing clarity and structure to statistical uncertainty through a powerful, accessible GUI.
+
+---
+
