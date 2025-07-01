@@ -726,7 +726,7 @@ This project stands at the intersection of finance and engineering, offering a f
 
 ---
 
-### 📌 Project 12 – [Details]()
+### 📌 Project 12 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/fbb8f52aa88320e0812c0346b7cb95b2393663e8/ScoreCardEvaluator_GUI/ScoreCardEvaluator_GUI.md)
 ````plaintext  
 12. "Scorecard Evaluator GUI"
 ````
