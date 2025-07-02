@@ -1,4 +1,5 @@
 ![MainImage](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/f97eca92785681727a23060c0c3c6bc718c356d5/ExternalProjectsImage.png)
+![MainImage2](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/709bce5943b193ec47ddc0fe923bea53b0ffa8a7/ExternalProjectsImage2.png)
 
 #### Table of contents
 1. [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#introduction) 
