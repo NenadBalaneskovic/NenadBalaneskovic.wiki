@@ -805,6 +805,7 @@ Absolutely, Nenad! Here's the full write-up for **📌 Project 13 – Details**,
 This project delivers a modular, high-frequency forecasting pipeline tailored for quantitative researchers, algorithmic traders, and data scientists working in crypto finance. The DRW Crypto Forecasting Pipeline is designed to predict short-term price movements in the cryptocurrency market using a blend of proprietary and public trading features. It simulates institutional-grade modeling workflows, integrating advanced feature engineering, deep learning architectures, and ensemble learning strategies. From Parquet ingestion to rolling window experimentation and submission formatting, this pipeline transforms noisy market data into actionable directional signals.
 
 #### 📌 Technologies Used  
+  
 ✔ Crypto Market Modeling & Forecasting
 
 Directional Signal Generator → Predicts short-term price movement using high-dimensional feature sets.  
@@ -812,6 +813,7 @@ Lag & Rolling Feature Engine → Captures sequential dependencies and volatility
 RSI & Bollinger Band Module → Computes technical indicators for momentum and deviation tracking.  
 Dimensionality Reduction → Applies PCA to compress 890+ proprietary features.  
 Boruta Feature Selector → Identifies statistically relevant features using wrapper-based selection.  
+  
 ✔ Machine Learning & Deep Learning Models
 
 XGBoost / LightGBM → Gradient boosting models for structured feature learning.  
@@ -819,6 +821,7 @@ Ridge Regression / Random Forest → Baseline models for benchmark comparison.
 LSTM & CNN-LSTM → Sequential models for capturing temporal dependencies.  
 Stacking Regressor → Combines multiple models into a robust ensemble.  
 Bayesian Optimization / Optuna → Hyperparameter tuning via probabilistic and adaptive search.  
+  
 ✔ Data Handling & Evaluation
 
 Parquet Loader → Efficient ingestion of minute-level crypto data using pyarrow.  
@@ -828,6 +831,7 @@ Submission Formatter → Converts predictions into Kaggle-compatible CSV output.
 Hyperparameter Logger → Tracks model configurations and performance metrics.
 
 #### 🐍 Python Packages Used  
+  
 ✔ Core Libraries
 
 pandas, numpy → Data manipulation and numerical computation.  
@@ -840,6 +844,7 @@ optuna, scikit-optimize → Hyperparameter tuning frameworks.
 boruta → Feature selection via wrapper-based importance ranking.
 
 #### 📊 Forecasting Logic & Interaction  
+  
 ✔ Dynamic Modeling Features
 
 Lag features for bid/ask/volume metrics across multiple time steps.  
@@ -847,6 +852,7 @@ Rolling mean and standard deviation for volatility tracking.
 RSI and Bollinger Bands for technical signal generation.  
 PCA compression of anonymized proprietary features (X₁ to X₈₉₀).  
 Boruta-based feature pruning for optimal model input.  
+  
 ✔ Model Training & Evaluation
 
 Baseline model comparison using Ridge and Random Forest.  
@@ -854,6 +860,7 @@ Gradient boosting with hyperparameter tuning via GridSearchCV, Optuna, and Bayes
 Sequential modeling with LSTM and CNN-LSTM for time-series prediction.  
 Stacking ensemble for final prediction blending.  
 Evaluation via RMSE and Pearson correlation to align with competition scoring.  
+  
 ✔ Submission Strategy
 
 Rolling window experimentation to test model stability across time.  
@@ -862,6 +869,7 @@ CSV output formatting with ID and prediction columns.
 Hyperparameter logging for reproducibility and leaderboard tracking.
 
 #### 🚀 Deployment & Research Value  
+  
 ✔ Quantitative Research Sandbox → Ideal for crypto analysts, Kaggle competitors, and financial engineers.  
 ✔ Feature-Rich Architecture → Handles 1795 columns including proprietary and public data.  
 ✔ Time-Series Ready → Designed for minute-level prediction with masked timestamps.  
