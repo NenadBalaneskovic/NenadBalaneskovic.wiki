@@ -883,7 +883,7 @@ This project reimagines crypto forecasting as a rigorous, modular, and competiti
 
 ### 📌 Project 14 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/269a072655ade19850ba02248572aba8ae2d38fd/AnalyticsEngineerExercise/AnalyticsEngineeringExercise.md)  
 ````plaintext   
-**14. "Analytics Engineer Exercise (Gaming)"**
+14. "Analytics Engineer Exercise (Gaming)"
 ````
 
 #### 📝 Description  
