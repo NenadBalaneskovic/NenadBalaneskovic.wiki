@@ -809,65 +809,65 @@ This project delivers a modular, high-frequency forecasting pipeline tailored fo
   
 ✔ Crypto Market Modeling & Forecasting
 
-Directional Signal Generator → Predicts short-term price movement using high-dimensional feature sets.  
-Lag & Rolling Feature Engine → Captures sequential dependencies and volatility patterns.  
-RSI & Bollinger Band Module → Computes technical indicators for momentum and deviation tracking.  
-Dimensionality Reduction → Applies PCA to compress 890+ proprietary features.  
-Boruta Feature Selector → Identifies statistically relevant features using wrapper-based selection.  
+- Directional Signal Generator → Predicts short-term price movement using high-dimensional feature sets.  
+- Lag & Rolling Feature Engine → Captures sequential dependencies and volatility patterns.  
+- RSI & Bollinger Band Module → Computes technical indicators for momentum and deviation tracking.  
+- Dimensionality Reduction → Applies PCA to compress 890+ proprietary features.  
+- Boruta Feature Selector → Identifies statistically relevant features using wrapper-based selection.  
   
 ✔ Machine Learning & Deep Learning Models
 
-XGBoost / LightGBM → Gradient boosting models for structured feature learning.  
-Ridge Regression / Random Forest → Baseline models for benchmark comparison.  
-LSTM & CNN-LSTM → Sequential models for capturing temporal dependencies.  
-Stacking Regressor → Combines multiple models into a robust ensemble.  
-Bayesian Optimization / Optuna → Hyperparameter tuning via probabilistic and adaptive search.  
+- XGBoost / LightGBM → Gradient boosting models for structured feature learning.  
+- Ridge Regression / Random Forest → Baseline models for benchmark comparison.  
+- LSTM & CNN-LSTM → Sequential models for capturing temporal dependencies.  
+- Stacking Regressor → Combines multiple models into a robust ensemble.  
+- Bayesian Optimization / Optuna → Hyperparameter tuning via probabilistic and adaptive search.  
   
 ✔ Data Handling & Evaluation
 
-Parquet Loader → Efficient ingestion of minute-level crypto data using pyarrow.  
-Pearson Correlation Evaluator → Aligns predictions with Kaggle’s scoring metric.  
-Rolling Window Tester → Validates model robustness across 3, 6, and 12-month training periods.  
-Submission Formatter → Converts predictions into Kaggle-compatible CSV output.  
-Hyperparameter Logger → Tracks model configurations and performance metrics.
+- Parquet Loader → Efficient ingestion of minute-level crypto data using pyarrow.  
+- Pearson Correlation Evaluator → Aligns predictions with Kaggle’s scoring metric.  
+- Rolling Window Tester → Validates model robustness across 3, 6, and 12-month training periods.  
+- Submission Formatter → Converts predictions into Kaggle-compatible CSV output.  
+- Hyperparameter Logger → Tracks model configurations and performance metrics.
 
 #### 🐍 Python Packages Used  
   
 ✔ Core Libraries
 
-pandas, numpy → Data manipulation and numerical computation.  
-pyarrow → Parquet file handling.  
-matplotlib, seaborn → Visualizations for EDA and feature correlation.  
-scikit-learn → ML models, preprocessing, and stacking.  
-xgboost, lightgbm → Boosting algorithms for structured prediction.  
-tensorflow → Deep learning models (LSTM, CNN-LSTM).  
-optuna, scikit-optimize → Hyperparameter tuning frameworks.  
-boruta → Feature selection via wrapper-based importance ranking.
+- pandas, numpy → Data manipulation and numerical computation.  
+- pyarrow → Parquet file handling.  
+- matplotlib, seaborn → Visualizations for EDA and feature correlation.  
+- scikit-learn → ML models, preprocessing, and stacking.  
+- xgboost, lightgbm → Boosting algorithms for structured prediction.  
+- tensorflow → Deep learning models (LSTM, CNN-LSTM).  
+- optuna, scikit-optimize → Hyperparameter tuning frameworks.  
+- boruta → Feature selection via wrapper-based importance ranking.
 
 #### 📊 Forecasting Logic & Interaction  
   
 ✔ Dynamic Modeling Features
 
-Lag features for bid/ask/volume metrics across multiple time steps.  
-Rolling mean and standard deviation for volatility tracking.  
-RSI and Bollinger Bands for technical signal generation.  
-PCA compression of anonymized proprietary features (X₁ to X₈₉₀).  
-Boruta-based feature pruning for optimal model input.  
+- Lag features for bid/ask/volume metrics across multiple time steps.  
+- Rolling mean and standard deviation for volatility tracking.  
+- RSI and Bollinger Bands for technical signal generation.  
+- PCA compression of anonymized proprietary features (X₁ to X₈₉₀).  
+- Boruta-based feature pruning for optimal model input.  
   
 ✔ Model Training & Evaluation
 
-Baseline model comparison using Ridge and Random Forest.  
-Gradient boosting with hyperparameter tuning via GridSearchCV, Optuna, and Bayesian Optimization.  
-Sequential modeling with LSTM and CNN-LSTM for time-series prediction.  
-Stacking ensemble for final prediction blending.  
-Evaluation via RMSE and Pearson correlation to align with competition scoring.  
+- Baseline model comparison using Ridge and Random Forest.  
+- Gradient boosting with hyperparameter tuning via GridSearchCV, Optuna, and Bayesian Optimization.  
+- Sequential modeling with LSTM and CNN-LSTM for time-series prediction.  
+- Stacking ensemble for final prediction blending.  
+- Evaluation via RMSE and Pearson correlation to align with competition scoring.  
   
 ✔ Submission Strategy
 
-Rolling window experimentation to test model stability across time.  
-Best model selection based on correlation and RMSE.  
-CSV output formatting with ID and prediction columns.  
-Hyperparameter logging for reproducibility and leaderboard tracking.
+- Rolling window experimentation to test model stability across time.  
+- Best model selection based on correlation and RMSE.  
+- CSV output formatting with ID and prediction columns.  
+- Hyperparameter logging for reproducibility and leaderboard tracking.
 
 #### 🚀 Deployment & Research Value  
   
