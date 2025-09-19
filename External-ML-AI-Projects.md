@@ -835,14 +835,14 @@ This project delivers a modular, high-frequency forecasting pipeline tailored fo
   
 ✔ Core Libraries
 
-- pandas, numpy → Data manipulation and numerical computation.  
-- pyarrow → Parquet file handling.  
-- matplotlib, seaborn → Visualizations for EDA and feature correlation.  
-- scikit-learn → ML models, preprocessing, and stacking.  
-- xgboost, lightgbm → Boosting algorithms for structured prediction.  
-- tensorflow → Deep learning models (LSTM, CNN-LSTM).  
-- optuna, scikit-optimize → Hyperparameter tuning frameworks.  
-- boruta → Feature selection via wrapper-based importance ranking.
+- `pandas`, `numpy` → Data manipulation and numerical computation.  
+- `pyarrow` → Parquet file handling.  
+- `matplotlib`, `seaborn` → Visualizations for EDA and feature correlation.  
+- `scikit-learn` → ML models, preprocessing, and stacking.  
+- `xgboost`, `lightgbm` → Boosting algorithms for structured prediction.  
+- `tensorflow` → Deep learning models (LSTM, CNN-LSTM).  
+- `optuna`, `scikit-optimize` → Hyperparameter tuning frameworks.  
+- `boruta` → Feature selection via wrapper-based importance ranking.
 
 #### 📊 Forecasting Logic & Interaction  
   
