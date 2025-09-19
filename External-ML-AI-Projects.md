@@ -880,3 +880,74 @@ This project reimagines crypto forecasting as a rigorous, modular, and competiti
 
 ---
 
+### 📌 Project 14 – [Details]()  
+````plaintext   
+**14. "Analytics Engineer Exercise (Gaming)"**
+````
+
+---
+
+#### 📝 Description  
+This project simulates the role of an Analytics Engineer working for a mobile gaming app that collects millions of user events daily. The goal is to transform raw telemetry data into actionable insights for product managers and marketers. The exercise centers around a one-week snapshot of user behavior and acquisition data, stored in an SQLite database. It includes retention analysis, campaign performance evaluation, and dashboard-ready visualizations.
+
+---
+
+#### 📌 Technologies Used  
+
+##### ✔ Data Modeling & Transformation  
+- **Event Stream Parser** → Processes 43,479 telemetry events from new users.
+- **Install Cohort Filter** → Extracts users by date, country, and platform.
+- **Retention Calculator** → Computes Day 1, Day 3, and Day 14 retention rates.
+- **Marketing View Generator** → Joins acquisition cost and install data into a queryable view.
+- **CPI Evaluator** → Calculates cost per install per campaign and day.
+
+##### ✔ SQL & Python Integration  
+- **SQLite3** → Lightweight relational database for querying event and acquisition data.
+- **SQL Views** → Virtual tables for campaign-level metrics.
+- **Parameterized Queries** → Time-window filtering using Unix timestamps in microseconds.
+- **DataFrame Operations** → Used for cohort filtering and retention percentage calculations.
+
+##### ✔ Visualization & Reporting  
+- **Retention Curve Plotter** → Line chart showing user drop-off over time.
+- **CPI Trend Visualizer** → Tracks cost efficiency of marketing campaigns.
+- **PDF Exporter** → Combines plots and tables into a shareable analytics dashboard.
+
+#### 🐍 Python Packages Used  
+
+##### ✔ Core Libraries  
+- `pandas`, `numpy` → Data manipulation and cohort analysis  
+- `sqlite3` → SQL querying via Python standard library  
+- `matplotlib` → Visualizations for retention and CPI trends  
+- `datetime` → Timestamp conversion and time-window logic  
+- `matplotlib.backends.backend_pdf` → Multi-page PDF export of plots and tables  
+
+#### 📊 Analytical Logic & Interaction  
+
+##### ✔ Retention Analysis  
+- Filters install cohort by date, country, and platform  
+- Converts install and activity timestamps to microseconds  
+- Calculates retention percentages for Day 1, Day 3, and Day 14  
+- Visualizes retention curve for Germany / Android / 2022-08-02  
+
+##### ✔ Campaign Performance  
+- Creates SQL view `marketing` with installs, costs, and ad revenue  
+- Computes CPI for `google_campaign1` across multiple days  
+- Visualizes CPI fluctuations from August 2 to August 8  
+
+##### ✔ Dashboard Export  
+- Combines retention and CPI plots into a PDF report  
+- Includes tabular summary of CPI data  
+- Enables reproducible analytics for stakeholder review  
+
+#### 🚀 Deployment & Research Value  
+
+✔ Product Analytics Sandbox → Ideal for mobile app analysts and growth teams  
+✔ Campaign Attribution Engine → Links install behavior to acquisition spend  
+✔ Retention-Driven Insights → Highlights user engagement drop-off  
+✔ Lightweight & Portable → Runs entirely on SQLite and Python  
+✔ Extendable → Can be adapted for LTV modeling, funnel analysis, or A/B testing  
+
+This project transforms raw mobile telemetry into structured insights, bridging the gap between user behavior and marketing efficiency through SQL modeling, Python analysis, and visual storytelling. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
+
+---
+
