@@ -881,17 +881,13 @@ This project reimagines crypto forecasting as a rigorous, modular, and competiti
 
 ---
 
-### 📌 Project 14 – [Details]()  
+### 📌 Project 14 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/269a072655ade19850ba02248572aba8ae2d38fd/AnalyticsEngineerExercise/AnalyticsEngineeringExercise.md)  
 ````plaintext   
 **14. "Analytics Engineer Exercise (Gaming)"**
 ````
 
----
-
 #### 📝 Description  
 This project simulates the role of an Analytics Engineer working for a mobile gaming app that collects millions of user events daily. The goal is to transform raw telemetry data into actionable insights for product managers and marketers. The exercise centers around a one-week snapshot of user behavior and acquisition data, stored in an SQLite database. It includes retention analysis, campaign performance evaluation, and dashboard-ready visualizations.
-
----
 
 #### 📌 Technologies Used  
 
