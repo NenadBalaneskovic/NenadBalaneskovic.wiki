@@ -793,10 +793,6 @@ This project reimagines quality control as an intuitive, data-driven practice—
 
 ---
 
-Absolutely, Nenad! Here's the full write-up for **📌 Project 13 – Details**, modeled precisely after your Scorecard Evaluator GUI format and based on the uploaded `Crypto_TimeseriesForecast.md` file:
-
----
-
 ### 📌 Project 13 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/20ff35e83c6dfc1892db15a280a2b64e4cbb5e3c/DRW_Crypto_Competition/Crypto_TimeseriesForecast.md)
 ````plaintext   
 13. "DRW Crypto Forecasting Pipeline"
