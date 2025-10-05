@@ -55,7 +55,7 @@ In summary, machine learning is revolutionizing physics by enabling researchers 
 Its applications span experimental, theoretical, and computational domains, making it a cornerstone in shaping the future of physics research and 
 technology development.
 
-The context of the project list displayed below will grow continuously as new accomplished ML-driven data analytical studies and
+The contents of the project list displayed below will grow continuously as new accomplished ML-driven data analytical studies and
 their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ## Project list
