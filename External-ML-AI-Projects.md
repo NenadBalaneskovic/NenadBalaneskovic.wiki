@@ -940,7 +940,77 @@ This project simulates the role of an Analytics Engineer working for a mobile ga
 ✔ Lightweight & Portable → Runs entirely on SQLite and Python  
 ✔ Extendable → Can be adapted for LTV modeling, funnel analysis, or A/B testing  
 
-This project transforms raw mobile telemetry into structured insights, bridging the gap between user behavior and marketing efficiency through SQL modeling, Python analysis, and visual storytelling. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
+This project transforms raw mobile telemetry into structured insights, bridging the gap between user behavior and marketing efficiency through SQL modeling, Python analysis, and visual storytelling. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+### 📌 Project 15 – [Details]
+````plaintext  
+**15. "Meta Multi Asset Management GUI"**
+````
+
+#### 📝 Description  
+This project simulates the role of a Quantitative Analyst or Portfolio Engineer working within a multi-asset management firm. The goal is to design a modular, schema-aware GUI that adapts dynamically to changing asset structures and supports simulation, risk analysis, and physics-inspired modeling. Built using PyQt5 and functional programming paradigms, the GUI enables real-time visualization, metric inspection, and reproducible analytics workflows. It integrates synthetic data generation, plug-and-play analysis pipelines, and automatic data persistence — making it ideal for exploratory research, team collaboration, and advanced portfolio diagnostics.
+
+#### 📌 Technologies Used  
+
+##### ✔ Data Modeling & Simulation  
+- Synthetic Data Generator → Simulates multi-asset time series using GBM, OU, Heston, and Regime-Switching models.  
+- YAML Scenario Loader → Imports structured simulation parameters from external YAML files.  
+- Schema Validator → Ensures column types and data integrity for analysis pipelines.  
+- AutoSave Engine → Automatically stores simulation and analysis results as timestamped CSVs.  
+
+##### ✔ Risk & Physics Analysis  
+- Risk Pipeline → Computes rolling volatility, VaR, drawdown, and PCA-based factor risk.  
+- Physics Pipeline → Applies entropy metrics, Hurst exponent, Kalman filtering, and Langevin dynamics.  
+- Metric Selector → Displays mean, std, min, and max values per asset with live updates.  
+- Plugin Registry → Enables external model injection via decorators and dynamic discovery.  
+
+##### ✔ GUI & Visualization  
+- QuantCanvas GUI → PyQt5-based dashboard with dynamic widget generation and drag-and-drop asset selection.  
+- Real-Time Charting → Uses pyqtgraph for fast, interactive plotting with labeled axes and color-coded assets.  
+- Legend Manager → Positions chart legend to avoid overlap and enhance readability.  
+- Theme Toggle → Supports light/dark mode for user preference and accessibility.  
+
+#### 🐍 Python Packages Used  
+
+##### ✔ Core Libraries  
+`pandas`, `numpy` → Data manipulation, time series analysis  
+`pyqtgraph`, `PyQt5` → GUI layout, charting, and widget control  
+`yaml`, `os`, `datetime` → File I/O, schema loading, autosave timestamping  
+`functools`, `toolz` → Functional pipelines and partial application  
+`scipy`, `statsmodels` → Statistical modeling and simulation support  
+
+#### 📊 Analytical Logic & Interaction  
+
+##### ✔ Simulation & Schema Adaptation  
+- Loads YAML schema with model type, asset count, and volatility parameters  
+- Generates synthetic price paths using selected stochastic models  
+- Validates and parses schema to auto-generate widgets for each asset  
+- Displays real-time chart with labeled axes ("Price" vs "Time") and distinct colors  
+
+##### ✔ Risk & Physics Analysis  
+- Applies rolling volatility and physics-inspired models to synthetic or real data  
+- Displays selected metrics (mean, std, min, max) per asset inline  
+- Supports plugin architecture for custom models and future extensions  
+- Auto-saves analysis results as CSV for reproducibility  
+
+##### ✔ GUI Responsiveness  
+- Chart updates dynamically on asset selection/deselection  
+- Legend repositions to avoid overlap with plotted lines  
+- Widgets regenerate automatically when schema changes  
+- Progress bar and status messages provide feedback during simulation and analysis  
+
+
+#### 🚀 Deployment & Research Value  
+
+✔ Portfolio Analytics Sandbox → Ideal for quantitative researchers and asset managers  
+✔ Schema-Aware GUI Engine → Adapts to changing data structures without manual reconfiguration  
+✔ Physics-Enhanced Risk Modeling → Explores volatility clustering and market microstructure  
+✔ Reproducible Workflow → YAML + CSV autosaves ensure traceable analysis  
+✔ Extensible Platform → Supports plugin injection, external model registration, and team-friendly workflows  
+
+This project bridges simulation, risk modeling, and interactive visualization through a modular GUI architecture. It empowers analysts to explore complex portfolio dynamics with reproducible, introspectable tools — all built on Python, PyQt, and functional programming foundations. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
 
