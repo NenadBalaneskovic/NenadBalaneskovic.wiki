@@ -16,7 +16,8 @@
 12. [Project 11: FOREX Arbitrage Seeker GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-11--details)
 13. [Project 12: Scorecard Evaluator GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-12--details)
 14. [Project 13: DRW Crypto Forecasting Pipeline](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-13--details)  
-15. [Project 14: Analytics Engineering Exercise (Gaming)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-14--details)
+15. [Project 14: Analytics Engineering Exercise (Gaming)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-14--details)  
+16. [Project 15: Meta Multi Asset Management GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-14--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
