@@ -945,7 +945,7 @@ This project transforms raw mobile telemetry into structured insights, bridging 
 
 ---
 
-### 📌 Project 15 – [Details]
+### 📌 Project 15 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/8ccdacc5a331948fdac08883a88709855c18955e/PortfolioRiskAnalysisProject/MetaMultiAssetAnalysis.md)
 ````plaintext  
 **15. "Meta Multi Asset Management GUI"**
 ````
