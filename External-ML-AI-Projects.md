@@ -1015,3 +1015,75 @@ This project bridges simulation, risk modeling, and interactive visualization th
 
 ---
 
+
+
+### 📌 Project 16 – [[Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/TimeSeriesForecastingAgent/README.md)](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/TimeSeriesForecastingAgent/README.md)
+````plaintext  
+**16. "Quantum-Kalman Forecasting of Time Series"**
+````
+
+#### 📝 Description  
+This project simulates the role of a Forecasting Engineer or AI Researcher tasked with designing an intelligent assistant for time series prediction. The goal is to integrate a hybrid forecasting pipeline — combining classical signal processing, Kalman filtering, and quantum-inspired denoising — with a conversational agent powered by LangChain and a local LLM. The result is a modular, voice-accessible forecasting interface that interprets natural language prompts, executes forecasting logic, and visualizes results in real time via Streamlit.
+
+Built with a focus on explainability and modularity, the system supports synthetic asset generation, multi-model forecasting, and automatic result storage. It enables intuitive interaction with complex forecasting logic, making it ideal for research, prototyping, and educational demonstrations.
+
+#### 📌 Technologies Used  
+
+##### ✔ Forecasting & Signal Processing  
+- Hybrid Forecasting Pipeline → Combines ARIMA, Kalman filter, and quantum denoising for robust predictions  
+- Synthetic Asset Generator → Creates noisy time series using stochastic models  
+- Forecast Visualizer → Plots actual vs predicted values with labeled axes and dynamic legends  
+- Result Saver → Automatically stores forecast plots and CSVs in timestamped folders  
+
+##### ✔ Conversational Agent & LLM  
+- LangChain Agent → Interprets user prompts and orchestrates forecasting tools  
+- Tool Registry → Registers forecasting functions as callable tools for the agent  
+- Local LLM Loader → Uses Hugging Face or Ollama to run models like Mistral or LLaMA locally  
+- Agent Executor → Executes reasoning loops and returns structured responses  
+
+##### ✔ GUI & Interaction  
+- Streamlit Interface → Provides a clean, chat-like GUI for prompt input and result display  
+- Input Field → Accepts natural language queries like “Forecast Asset_5 with Kalman filter”  
+- Plot Renderer → Displays forecast results inline with labeled axes and color-coded lines  
+- Status Feedback → Shows success messages and progress indicators during execution  
+
+#### 🐍 Python Packages Used  
+
+##### ✔ Core Libraries  
+`pandas`, `numpy` → Time series manipulation and numerical analysis  
+`matplotlib`, `seaborn` → Forecast plotting and visual styling  
+`scipy`, `statsmodels` → ARIMA modeling and signal processing  
+`transformers`, `langchain` → LLM integration and agent orchestration  
+`streamlit`, `os`, `datetime` → GUI rendering, file I/O, and autosave logic  
+
+#### 📊 Analytical Logic & Interaction  
+
+##### ✔ Forecasting Pipeline  
+- Accepts asset name and model type via natural language  
+- Applies Kalman filtering, Sidi-extrapolation, anti-limit asymptotic analysis and quantum denoising to noisy time series  
+- Generates forecast plots and saves results as PNG and CSV  
+- Returns structured feedback to the user via LangChain agent  
+
+##### ✔ Agentic Reasoning  
+- Uses LangChain’s Zero-Shot ReAct agent to interpret user intent  
+- Registers forecasting tools for callable execution  
+- Loads local LLM to avoid cloud dependency and ensure reproducibility  
+- Responds with confirmation, error handling, and result summaries  
+
+##### ✔ GUI Responsiveness  
+- Input field accepts free-form forecasting queries  
+- Forecast plot updates dynamically based on agent output  
+- Success messages confirm result generation and storage  
+- Streamlit layout adapts to different screen sizes and user preferences  
+
+#### 🚀 Deployment & Research Value  
+
+✔ Forecasting Assistant Sandbox → Ideal for researchers, educators, and AI developers  
+✔ Hybrid Modeling Pipeline → Combines classical and quantum-inspired techniques  
+✔ Conversational Interface → Makes forecasting accessible via natural language  
+✔ Reproducible Workflow → Saves results as timestamped CSV and PNG files  
+✔ Extensible Architecture → Supports new models, tools, and agent capabilities  
+
+This project bridges hybrid time series modeling with conversational AI, enabling users to interact with complex forecasting logic through a simple, intuitive interface. It showcases the power of modular pipelines, local LLMs, and agentic reasoning — all built on Python, LangChain, and Streamlit foundations. [[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
