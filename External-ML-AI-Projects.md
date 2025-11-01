@@ -18,7 +18,7 @@
 14. [Project 13: DRW Crypto Forecasting Pipeline](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-13--details)  
 15. [Project 14: Analytics Engineering Exercise (Gaming)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-14--details)  
 16. [Project 15: Meta Multi Asset Management GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-15--details)  
-17. [Project 16: Quantum-Kalman forecasting of Time Series](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-16--detailshttpsgithubcomnenadbalaneskovicexternalprojectsblobmaintimeseriesforecastingagentreadmemd)
+17. [Project 16: Quantum-Kalman forecasting of Time Series](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-16--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
