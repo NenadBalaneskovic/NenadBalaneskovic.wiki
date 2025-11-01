@@ -1030,7 +1030,7 @@ Built with a focus on explainability and modularity, the system supports synthet
 #### 📌 Technologies Used  
 
 ##### ✔ Forecasting & Signal Processing  
-- Hybrid Forecasting Pipeline → Combines ARIMA, Kalman filter, and quantum denoising for robust predictions  
+- Hybrid Forecasting Pipeline → Combines ARIMA, Kalman filter, Richardson-extrapolation, anti-limit asymptotic analysis and quantum denoising for robust predictions  
 - Synthetic Asset Generator → Creates noisy time series using stochastic models  
 - Forecast Visualizer → Plots actual vs predicted values with labeled axes and dynamic legends  
 - Result Saver → Automatically stores forecast plots and CSVs in timestamped folders  
