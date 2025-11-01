@@ -1060,7 +1060,7 @@ Built with a focus on explainability and modularity, the system supports synthet
 
 ##### ✔ Forecasting Pipeline  
 - Accepts asset name and model type via natural language  
-- Applies Kalman filtering, Sidi-extrapolation, anti-limit asymptotic analysis and quantum denoising to noisy time series  
+- Applies Kalman filtering, Richardson-extrapolation, anti-limit asymptotic analysis and quantum denoising to noisy time series  
 - Generates forecast plots and saves results as PNG and CSV  
 - Returns structured feedback to the user via LangChain agent  
 
