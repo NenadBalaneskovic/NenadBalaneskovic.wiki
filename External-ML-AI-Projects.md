@@ -948,7 +948,7 @@ This project transforms raw mobile telemetry into structured insights, bridging 
 
 ### 📌 Project 15 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/8ccdacc5a331948fdac08883a88709855c18955e/PortfolioRiskAnalysisProject/MetaMultiAssetAnalysis.md)
 ````plaintext  
-**15. "Meta Multi Asset Management GUI"**
+15. "Meta Multi Asset Management GUI"
 ````
 
 #### 📝 Description  
@@ -1020,7 +1020,7 @@ This project bridges simulation, risk modeling, and interactive visualization th
 
 ### 📌 Project 16 – [[Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/TimeSeriesForecastingAgent/README.md)](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/TimeSeriesForecastingAgent/README.md)
 ````plaintext  
-**16. "Quantum-Kalman Forecasting of Time Series"**
+16. "Quantum-Kalman Forecasting of Time Series"
 ````
 
 #### 📝 Description  
