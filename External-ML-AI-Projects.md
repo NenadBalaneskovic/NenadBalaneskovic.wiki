@@ -1016,9 +1016,8 @@ This project bridges simulation, risk modeling, and interactive visualization th
 
 ---
 
+### 📌 Project 16 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/2595ff1848b382dec0be605c3c2f6c87f97713ab/KalmanSignalForecasting/QuantumKalmanSignalForecasting.md)  
 
-
-### 📌 Project 16 – [[Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/TimeSeriesForecastingAgent/README.md)](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/TimeSeriesForecastingAgent/README.md)
 ````plaintext  
 16. "Quantum-Kalman Forecasting of Time Series"
 ````
@@ -1085,6 +1084,7 @@ Built with a focus on explainability and modularity, the system supports synthet
 ✔ Reproducible Workflow → Saves results as timestamped CSV and PNG files  
 ✔ Extensible Architecture → Supports new models, tools, and agent capabilities  
 
-This project bridges hybrid time series modeling with conversational AI, enabling users to interact with complex forecasting logic through a simple, intuitive interface. It showcases the power of modular pipelines, local LLMs, and agentic reasoning — all built on Python, LangChain, and Streamlit foundations. [[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+This project bridges hybrid time series modeling with conversational AI, enabling users to interact with complex forecasting logic through a simple, intuitive interface. It showcases the power of modular pipelines, local LLMs, and agentic reasoning — all built on Python, LangChain, and Streamlit foundations. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
 
 ---
