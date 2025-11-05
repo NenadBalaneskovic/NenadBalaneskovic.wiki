@@ -1087,5 +1087,67 @@ Built with a focus on explainability and modularity, the system supports synthet
 
 This project bridges hybrid time series modeling with conversational AI, enabling users to interact with complex forecasting logic through a simple, intuitive interface. It showcases the power of modular pipelines, local LLMs, and agentic reasoning — all built on Python, LangChain, and Streamlit foundations. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
+---
+
+### 📌 Project 17 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/59d32634dafa9c9219cd162b1b7b8ffadd143238/LinearProgramming_GUI/LinearProgramming_GUI.md) 
+
+````plaintext  
+17. "Linear Programming Optimization GUI"
+````
+
+#### 📝 Description  
+This project simulates the role of an Operations Research Analyst or Optimization Engineer tasked with designing an intelligent assistant for solving linear programming problems. The goal is to integrate a multi-method optimization pipeline — combining classical simplex algorithms, dual formulations, parametric linear programming, integer-constrained solvers, and interior-point techniques — into a modular, interactive GUI built with PyQt5. The result is a dynamic, user-friendly interface that interprets algebraic input, selects appropriate solving strategies, and visualizes feasible regions and optimization paths in real time.
+
+Built with a focus on modularity and interpretability, the system supports symbolic input parsing, automatic method detection, and solver routing based on variable types and constraint structures. It enables intuitive interaction with complex optimization logic, making it ideal for education, prototyping, and applied decision modeling.
+
+#### 📌 Technologies Used
+  
+##### ✔ Optimization & Solver Logic  
+- Multi-Method Solver Engine → Supports Simplex, Dual Simplex, Dikin Method, Parametric LP, and ILP  
+- Auto-Detection Module → Selects optimal solving strategy based on input structure and feasibility  
+- Symbolic Parser → Uses SymPy to convert algebraic input into structured matrices  
+- Dikin Path Tracker → Computes interior-point trajectories and exports them as CSV/JSON  
+
+##### ✔ GUI & Interaction  
+- PyQt5 Interface → Provides a clean, tabbed GUI for input, settings, visualization, and diagnostics  
+- Dynamic Constraint Generator → Expands constraint fields based on variable count  
+- Method Selector → Auto-switches between solving strategies based on variable types  
+- Plot Renderer → Displays feasible regions, constraint boundaries, and optimization paths for 2D problems  
+- Status Feedback → Shows solver status, optimal values, and variable assignments  
+
+#### 🐍 Python Packages Used  
+  
+`numpy`, `scipy.optimize` → Matrix operations and LP solving  
+`cvxpy`, `pulp` → Integer and parametric optimization  
+`sympy` → Symbolic parsing and expression handling  
+`matplotlib` → Feasible region and path visualization  
+`PyQt5` → GUI layout, event handling, and user interaction
+
+#### 📊 Analytical Logic & Interaction  
+
+##### ✔ Optimization Pipeline  
+- Accepts objective and constraint input via algebraic expressions  
+- Parses input into symbolic form and converts to matrix representation  
+- Auto-selects solving method based on feasibility and variable types  
+- Executes solver and returns optimal value, assignments, and status  
+##### ✔ GUI Responsiveness  
+- Variable count spinner dynamically adjusts constraint fields  
+- Checkboxes for variable types trigger method selection logic  
+- Radio buttons allow manual override of solver method  
+- Plot updates dynamically for 2D problems with feasible region and path overlay  
+##### ✔ Export & Diagnostics  
+- Dikin method exports optimization path as CSV and JSON  
+- Logs and solver traces available for inspection  
+- Future support planned for saving plots and solution reports
+
+#### 🚀 Deployment & Research Value  
+✔ Optimization Assistant Sandbox → Ideal for educators, students, and operations researchers  
+✔ Multi-Method Solver Pipeline → Combines classical and modern LP techniques  
+✔ Interactive GUI → Makes optimization accessible through algebraic input and visual feedback  
+✔ Reproducible Workflow → Exports solver paths and results for further analysis  
+✔ Extensible Architecture → Supports future integration of nonlinear solvers and multi-objective models
+
+This project bridges classical optimization theory with modern GUI design, enabling users to interact with linear programming logic through a structured, intuitive interface. It showcases the power of symbolic parsing, solver orchestration, and real-time visualization — all built on Python, PyQt5, and modular solver libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
 
 ---
