@@ -64,7 +64,7 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 
 ## Project list
 
-### Project 1 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/0b628164a6e5e62fbfef9919acf1fb9cc307d7a8/Bank_MarketingDataSet_classification/README.md)
+### 📌 Project 1 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/0b628164a6e5e62fbfef9919acf1fb9cc307d7a8/Bank_MarketingDataSet_classification/README.md)
 
 ```plaintext
 1. "Bank Marketing Campaign - Predictive Modeling"
@@ -148,7 +148,7 @@ This setup ensures **efficient preprocessing, accurate ML modeling, proper evalu
 
 ---
 
-### Project 2 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/SARIMAX_Forecasting/README.md)
+### 📌 Project 2 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/SARIMAX_Forecasting/README.md)
 
 ```plaintext
 2. "Boarder Crossing Forecasting - SARIMAX Modeling" 
@@ -229,7 +229,7 @@ This setup provides **strong predictive modeling capabilities, efficient data ha
  
 ---
 
-### Project 3 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/1d5b93d956f277d937ef2aa66841608f5b60ba7b/SARIMAX_Akima_Forecasting/README.md)
+### 📌 Project 3 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/1d5b93d956f277d937ef2aa66841608f5b60ba7b/SARIMAX_Akima_Forecasting/README.md)
 ```plaintext
 3. "Stock Price Forecasting - SARIMAX Modeling with Akima Interpolation"
 ``` 
@@ -312,7 +312,7 @@ This setup provides **robust time series forecasting, efficient stock price tren
 
 ---
 
-### Project 4 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/5092e58e2599919c1bd9d909be27321b06f80375/SentimentAnalysis_NewsHeadlines/README.md)
+### 📌 Project 4 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/5092e58e2599919c1bd9d909be27321b06f80375/SentimentAnalysis_NewsHeadlines/README.md)
 
 ```plaintext
 4. "Sentiment Analysis Project - News Sentiment Evaluation" 
@@ -396,7 +396,7 @@ This setup provides **a powerful NLP-driven sentiment analysis application**, co
 
 ---
  
-### Project 5 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/LLM_GAN_ImageReconstruction/README.md)
+### 📌 Project 5 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/LLM_GAN_ImageReconstruction/README.md)
 
 ```plaintext
 5. "GAN vs OpenCV Chessboard Reconstruction"  
@@ -480,7 +480,7 @@ This setup provides **a powerful AI-driven chessboard reconstruction system**, l
 
 ---
 
-### Project 6 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/561392eb414897e5ef3e3a6b36b148ac2fc42153/RealEstateAnalysis/README.md)
+### 📌 Project 6 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/561392eb414897e5ef3e3a6b36b148ac2fc42153/RealEstateAnalysis/README.md)
 
 ```plaintext
 6. "Real Estate Data Set Analysis in Flower Hill"
@@ -570,7 +570,7 @@ This setup provides **a structured ML pipeline for analyzing real estate trends*
 
 ---
 
-### Project 7 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/84ea2228867fc510cc93a5755170cdb1cf65da1e/SignalNoiseMitigation/Signal_Denoising.md)   
+### 📌 Project 7 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/84ea2228867fc510cc93a5755170cdb1cf65da1e/SignalNoiseMitigation/Signal_Denoising.md)   
 ```plaintext 
 7. "Advanced Signal Denoising Framework"  
 ```
@@ -645,7 +645,25 @@ This project provides a **structured exploration of adaptive signal denoising**,
 ### 📌 Project 8 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/cbae0235b2f4a56a8a4c4afcd116ce3940c1b189/Quantum_Computing_Qiskit/QuantumComputingIntro.md)
 ```plaintext 
 8. "Quantum Optimization with Qiskit (Kaggle introductory course)"  
-```  
+``` 
+
+> ## Executive Summary
+> 
+> **Business Problem**  
+> Complex combinatorial optimization problems — such as portfolio allocation, logistics routing, and resource scheduling — are computationally intensive and often exceed the scalability of classical methods. Organizations need faster, more efficient approaches to remain competitive in data‑driven decision environments.  
+> 
+> **AI/ML Solution**  
+> This project leverages Qiskit to implement quantum optimization techniques, including the Variational Quantum Eigensolver (VQE), Quantum Approximate Optimization Algorithm (QAOA), Grover’s search, and Quantum Fourier Transform (QFT). Hybrid quantum‑classical workflows combine classical preprocessing with quantum execution on IBM Quantum hardware and simulators, ensuring practical applicability. Benchmarking against classical optimization methods highlights efficiency gains, while error mitigation techniques improve reliability.  
+> 
+> **Business Impact**  
+> Quantum optimization accelerates decision‑making in domains where classical algorithms are bottlenecked, enabling faster portfolio risk balancing, supply chain optimization, and scheduling. The framework demonstrates how quantum computing can reduce computational costs and unlock new levels of scalability for enterprise operations.  
+> 
+> **Consulting Relevance**  
+> This project provides a replicable model for advisory services in emerging technology adoption. It illustrates how consulting firms can guide clients in evaluating quantum readiness, integrating hybrid workflows, and identifying high‑value use cases in finance, logistics, and risk management.  
+> 
+> **Compliance / ESG / Risk Management**  
+> Quantum optimization supports compliance by enabling transparent, auditable decision processes in regulated industries. ESG relevance is reflected in resource efficiency, as quantum methods reduce energy consumption compared to brute‑force classical approaches. From a risk management perspective, the framework strengthens resilience by providing faster scenario analysis and more robust optimization under uncertainty.
+ 
 
 #### 📝 Description  
 This project explores quantum optimization techniques for solving complex combinatorial problems efficiently using Qiskit. The goal is to leverage **quantum algorithms** to enhance optimization processes beyond classical methods, enabling faster and more scalable solutions.  
