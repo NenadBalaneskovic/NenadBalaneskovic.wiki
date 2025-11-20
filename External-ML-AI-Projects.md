@@ -1120,6 +1120,24 @@ This project reimagines crypto forecasting as a rigorous, modular, and competiti
 14. "Analytics Engineer Exercise (Gaming)"
 ````
 
+> ## Executive Summary
+> 
+> **Business Problem**  
+> Mobile gaming companies collect millions of user events daily, but without structured analytics, product managers and marketers struggle to understand retention patterns, campaign efficiency, and user engagement. This leads to wasted acquisition spend and missed opportunities for growth.  
+> 
+> **AI/ML Solution**  
+> This project simulates the role of an Analytics Engineer by transforming raw telemetry data into actionable insights. Using SQLite and Python, the pipeline integrates event parsing, cohort filtering, retention calculation, and campaign performance evaluation. Visualizations include retention curves, CPI trend charts, and dashboard‑ready PDF exports, providing a comprehensive view of user behavior and marketing efficiency.  
+> 
+> **Business Impact**  
+> The framework enables stakeholders to track retention rates (Day 1, Day 3, Day 14), evaluate campaign cost efficiency, and identify engagement drop‑offs. These insights support data‑driven decision‑making, optimize marketing spend, and improve long‑term user retention strategies. Lightweight deployment ensures portability and rapid iteration for growth teams.  
+> 
+> **Consulting Relevance**  
+> This project demonstrates how analytics engineering can be operationalized in mobile gaming. It provides a replicable framework for consulting engagements in product analytics, campaign attribution, and growth optimization — directly relevant to clients in gaming, app development, and digital marketing.  
+> 
+> **Compliance / ESG / Risk Management**  
+> Transparent retention and CPI reporting supports compliance with advertising disclosure and fair marketing practices. ESG relevance is reflected in efficient resource allocation, reducing unnecessary acquisition costs and promoting sustainable growth strategies. From a risk management perspective, the tool mitigates financial risk by identifying underperforming campaigns early and ensuring reproducible analytics for stakeholder review.
+
+
 #### 📝 Description  
 This project simulates the role of an Analytics Engineer working for a mobile gaming app that collects millions of user events daily. The goal is to transform raw telemetry data into actionable insights for product managers and marketers. The exercise centers around a one-week snapshot of user behavior and acquisition data, stored in an SQLite database. It includes retention analysis, campaign performance evaluation, and dashboard-ready visualizations.
 
