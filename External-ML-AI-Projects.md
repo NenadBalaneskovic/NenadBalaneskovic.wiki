@@ -67,8 +67,26 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 ### Project 1 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/0b628164a6e5e62fbfef9919acf1fb9cc307d7a8/Bank_MarketingDataSet_classification/README.md)
 
 ```plaintext
-1. "Bank Marketing Campaign - Predictive Modeling" 
+1. "Bank Marketing Campaign - Predictive Modeling"
 ``` 
+
+> ## Executive Summary
+> 
+> **Business Problem**  
+> Banks face low conversion rates in term deposit marketing campaigns because customer targeting is often imprecise. Inefficient targeting increases campaign costs and reduces ROI.  
+> 
+> **AI/ML Solution**  
+> This project applies machine learning models (Logistic Regression, Decision Trees, Random Forest, XGBoost, and ensemble methods) to predict customer responses. Data preprocessing techniques (encoding, scaling, SMOTE balancing) and hyperparameter tuning ensure robust and fair models. Feature importance and correlation analysis provide transparency into key drivers of customer decisions.  
+> 
+> **Business Impact**  
+> The solution improves campaign efficiency by identifying high‑probability customers, reducing wasted marketing spend, and increasing deposit uptake. It enables data‑driven decision‑making for campaign managers, directly supporting revenue growth and customer engagement strategies.  
+> 
+> **Consulting Relevance**  
+> This project demonstrates how advanced analytics can be embedded into financial services marketing. It provides a replicable framework for advisory work in customer segmentation, predictive targeting, and marketing ROI optimization — highly relevant for consulting engagements in banking and financial services.  
+> 
+> **Compliance / ESG / Risk Management**  
+> By using balanced datasets and transparent evaluation metrics (precision, recall, F1‑score), the project mitigates bias and supports compliance with fair marketing practices. It also aligns with ESG principles by promoting responsible customer engagement and reducing unnecessary resource use in campaigns.
+
 
 #### Description  
 This project analyzes customer responses to a bank's term deposit marketing campaign, 
@@ -134,7 +152,25 @@ This setup ensures **efficient preprocessing, accurate ML modeling, proper evalu
 
 ```plaintext
 2. "Boarder Crossing Forecasting - SARIMAX Modeling" 
-``` 
+```
+
+> ## Executive Summary
+> 
+> **Business Problem**  
+> Accurate forecasting of cross‑border traffic between the USA and Canada is critical for resource allocation, infrastructure planning, and security strategy. Traditional methods often fail to capture seasonal and exogenous factors, leading to inefficiencies in border management.  
+> 
+> **AI/ML Solution**  
+> This project applies SARIMAX (Seasonal AutoRegressive Integrated Moving Average with eXogenous variables) to forecast monthly border crossings using Bureau of Transportation Statistics data (1996–2024). FFT analysis identifies periodic patterns, while automated grid search and cross‑validation optimize model parameters. DuckDB and pandas streamline data engineering, ensuring reproducibility and scalability.  
+> 
+> **Business Impact**  
+> The forecasting model enables border authorities and policymakers to anticipate traffic surges, optimize staffing, and reduce wait times. It supports strategic planning for infrastructure investment and enhances operational efficiency in customs and immigration services.  
+> 
+> **Consulting Relevance**  
+> This project illustrates how advanced time‑series modeling can be leveraged in public sector consulting. It provides a framework for advisory work in transportation analytics, resource optimization, and policy design — directly relevant to engagements in government, logistics, and risk advisory.  
+> 
+> **Compliance / ESG / Risk Management**  
+> Forecasting supports compliance with international agreements by ensuring adequate resource allocation for safe and lawful crossings. It contributes to ESG goals by reducing congestion and emissions through better traffic management. From a risk perspective, the model strengthens resilience against unexpected surges, enhancing border security and mitigating operational disruptions.
+ 
 
 #### Description  
 This project attempts at forecasting the number of boarder crossings between USA and 
