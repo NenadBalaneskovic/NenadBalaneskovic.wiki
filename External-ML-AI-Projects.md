@@ -232,7 +232,25 @@ This setup provides **strong predictive modeling capabilities, efficient data ha
 ### Project 3 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/1d5b93d956f277d937ef2aa66841608f5b60ba7b/SARIMAX_Akima_Forecasting/README.md)
 ```plaintext
 3. "Stock Price Forecasting - SARIMAX Modeling with Akima Interpolation"
-```  
+``` 
+
+> ## Executive Summary
+> 
+> **Business Problem**  
+> Financial institutions and investors require accurate forecasting of stock price movements to manage risk, optimize trading strategies, and ensure regulatory compliance. Traditional models often struggle with volatility and non‑linear market dynamics, leading to unreliable predictions.  
+> 
+> **AI/ML Solution**  
+> This project combines SARIMAX forecasting with Akima interpolation to smooth daily stock price trends and applies critical point analysis inspired by physical theories of phase transitions. Synthetic datasets are generated and analyzed with derivative‑based feature extraction to classify market behaviors (e.g., bullish surges, sharp declines). Grid search optimization ensures robust parameter tuning, while visualization tools provide transparency into forecasted trends.  
+> 
+> **Business Impact**  
+> The solution enhances predictive accuracy for stock price evolution, enabling better portfolio management and trading decisions. By identifying critical points of volatility, it supports proactive risk mitigation and improves investor confidence. The methodology can be adapted for scenario analysis and stress testing in financial services.  
+> 
+> **Consulting Relevance**  
+> This project demonstrates how advanced time‑series modeling and interpolation techniques can be applied in financial consulting. It provides a framework for advisory services in capital markets, investment risk analysis, and quantitative strategy development — directly relevant to engagements with banks, asset managers, and regulators.  
+> 
+> **Compliance / ESG / Risk Management**  
+> Forecasting models that incorporate volatility detection strengthen compliance with financial risk disclosure requirements. They also support ESG principles by promoting transparent and responsible investment practices. From a risk management perspective, the approach helps institutions anticipate market shocks and align trading strategies with regulatory standards.
+ 
 
 #### Description 
 This project attempts at forecasting the temporal stock prices 
@@ -299,6 +317,24 @@ This setup provides **robust time series forecasting, efficient stock price tren
 ```plaintext
 4. "Sentiment Analysis Project - News Sentiment Evaluation" 
 ``` 
+
+> ## Executive Summary
+> 
+> **Business Problem**  
+> Organizations and analysts need to understand public sentiment in real time to anticipate market reactions, reputational risks, and policy impacts. Manual monitoring of news headlines is inefficient and fails to capture sentiment trends at scale.  
+> 
+> **AI/ML Solution**  
+> This project implements a customized Python GUI that scrapes headlines from Ground News and applies NLP techniques for sentiment analysis. NLTK VADER provides polarity scoring, SpaCy enables named entity recognition, and keyword extraction plus word clouds highlight dominant themes. Real‑time visualization with PyQtGraph and asynchronous threading ensures interactive and efficient sentiment tracking.  
+> 
+> **Business Impact**  
+> The solution empowers decision‑makers to monitor sentiment shifts across news cycles, enabling proactive communication strategies and risk mitigation. It supports investor relations, corporate communications, and policy analysis by providing actionable insights into public perception.  
+> 
+> **Consulting Relevance**  
+> This project demonstrates how NLP‑driven sentiment analysis can be embedded into advisory services. It provides a replicable framework for consulting engagements in media monitoring, reputational risk assessment, and stakeholder management — directly relevant to clients in finance, government, and corporate sectors.  
+> 
+> **Compliance / ESG / Risk Management**  
+> Automated sentiment evaluation supports compliance with transparency and disclosure requirements by providing unbiased monitoring of public narratives. It contributes to ESG goals by enabling responsible communication strategies and fostering trust with stakeholders. From a risk perspective, the tool helps organizations anticipate reputational threats and align responses with governance frameworks.
+
 
 #### Description 
 This project analyzes sentiments of news headlines contained within the Groundnews website by means of a customized Pythonic GUI.  
