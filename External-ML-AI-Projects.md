@@ -936,6 +936,24 @@ This project stands at the intersection of finance and engineering, offering a f
 12. "Scorecard Evaluator GUI"
 ````
 
+> ## Executive Summary
+> 
+> **Business Problem**  
+> Production environments require continuous monitoring of process stability to ensure quality, reduce defects, and comply with industry standards. Traditional statistical process control (SPC) methods can be complex to interpret and are often inaccessible to non‑specialists, limiting their effectiveness on the shop floor.  
+> 
+> **AI/ML Solution**  
+> This project delivers a PyQt5‑based GUI that integrates five parallel SPC charting methods: X̄–S charts, iterative filtering, defect count (D‑Chart), moving average, and EWMA. The interface supports CSV input, real‑time chart rendering, anomaly detection, and synthetic data generation for testing. Automated recalculation of control limits and iterative outlier rejection ensure robust statistical evaluation.  
+> 
+> **Business Impact**  
+> The Scorecard Evaluator GUI transforms complex SPC theory into actionable insights, enabling engineers and quality control professionals to detect instability early, reduce rework, and improve production efficiency. Real‑time visualization accelerates decision‑making, while automated reporting enhances transparency and accountability in manufacturing processes.  
+> 
+> **Consulting Relevance**  
+> This project demonstrates how statistical quality control can be operationalized through intuitive tooling. It provides a replicable framework for consulting engagements in Six Sigma, lean manufacturing, and industrial risk advisory — helping clients strengthen process reliability and embed continuous improvement practices.  
+> 
+> **Compliance / ESG / Risk Management**  
+> By ensuring measurement accuracy and process stability, the tool supports compliance with ISO, Six Sigma, and industry‑specific quality standards. ESG relevance is reflected in reduced waste and resource efficiency through early defect detection. From a risk management perspective, the GUI mitigates operational risks by identifying process drifts and anomalies before they escalate into costly failures.
+
+
 #### 📝 Description  
 This project delivers a modular, multipurpose graphical user interface (GUI) tailored for engineers, analysts, and quality control professionals. The Scorecard Evaluator GUI is designed to assess and monitor production process stability through established statistical process control (SPC) techniques. Users can visualize, evaluate, and filter real-world process data using five parallel control charting methods—all within a robust PyQt5-based interface. From raw measurements to outlier detection and rolling trend analysis, this GUI turns complex SPC theory into actionable insights for real-time shop floor decision-making.
 
