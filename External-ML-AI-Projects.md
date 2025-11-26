@@ -1544,7 +1544,103 @@ Built with a focus on modularity and interpretability, the system supports symbo
 ✔ Reproducible Workflow → Exports solver paths and results for further analysis  
 ✔ Extensible Architecture → Supports future integration of nonlinear solvers and multi-objective models
 
-This project bridges classical optimization theory with modern GUI design, enabling users to interact with linear programming logic through a structured, intuitive interface. It showcases the power of symbolic parsing, solver orchestration, and real-time visualization — all built on Python, PyQt5, and modular solver libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+This project bridges classical optimization theory with modern GUI design, enabling users to interact with linear programming logic through a structured, intuitive interface. It showcases the power of symbolic parsing, solver orchestration, and real-time visualization — all built on Python, PyQt5, and modular solver libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)  
+
+---
+
+### 📌 Project 18 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/Invoice_TaxTracker_GUI/Invoice_TaxTracker_GUI.md)  
+
+````plaintext  
+18. "Tax and Invoice Tracker GUI"
+````
+
+> ## Executive Summary  
+>  
+> **Business Problem**  
+> Organizations across industries face mounting challenges in ensuring invoice accuracy, detecting fraud, and maintaining compliance with tax regulations. Traditional invoice management systems often lack transparency, fail to detect subtle tampering, and provide limited audit trails. This creates risk exposure in financial reporting, tax filings, and vendor management.  
+>  
+> **AI/ML Solution**  
+> The project implements a hybrid parsing engine that leverages PyMuPDF for text extraction, regex rules for field identification, and Tesseract OCR for fallback detection of tampered or hidden values. Parsed data is routed into a fraud detection module that applies plausibility checks, mismatch detection, VAT validation, and OCR/text discrepancy analysis. A PyQt5 GUI orchestrates the workflow, presenting anomalies in both textual reports and visual heatmaps. Export modules generate CSVs and tax summaries, while a synthetic test generator produces clean and tampered invoices for demos and validation.  
+>  
+> **Business Impact**  
+> The GUI empowers finance teams, auditors, and consultants to interact with complex fraud detection logic through an intuitive interface. It accelerates invoice validation, reduces fraud risk, and strengthens compliance workflows. By combining structured parsing with anomaly visualization, the tool enhances trust in financial reporting and supports defensible tax submissions. Debug Mode and anomaly reports provide transparency, making the system explainable to executives and regulators.  
+>  
+> **Consulting Relevance**  
+> This project demonstrates how advanced analytics and explainable AI can be operationalized into client‑facing tools. It provides a replicable framework for consulting engagements in finance, compliance, and risk management. The modular design allows consultants to tailor fraud rules, reporting formats, and visualization features to client needs, ensuring scalability and defensibility in regulated environments.  
+>  
+> **Compliance / ESG / Risk Management**  
+> Transparent parsing logic, reproducible anomaly detection, and structured exports support compliance with audit and tax reporting standards. ESG relevance is reflected in improved governance and reduced risk of fraudulent practices. From a risk management perspective, the GUI strengthens resilience by enabling anomaly detection, VAT consistency checks, and early identification of tampered invoices.  
+
+
+#### 📝 Description  
+This project simulates the role of a Compliance Analyst or Audit Consultant tasked with designing an intelligent assistant for invoice and tax tracking. The goal is to integrate parsing, OCR, fraud detection, visualization, and reporting into a modular PyQt5 GUI. The result is a dynamic, user‑friendly interface that ingests invoices, detects anomalies, and produces compliance‑ready reports. Built with a focus on transparency and reproducibility, the system supports batch and single‑document analysis, anomaly visualization via heatmaps, and structured exports for tax workflows.
+
+
+#### 📌 Technologies Used  
+
+##### ✔ Parsing & OCR  
+- PyMuPDF → Text extraction and word‑level tokens  
+- Regex rules → Field identification (invoice ID, vendor, amounts)  
+- Tesseract OCR → Fallback detection of tampered values  
+
+##### ✔ Fraud Detection  
+- Plausibility checks → Implausible or unrealistic totals  
+- Mismatch detection → Zahlbetrag vs Gesamtpreis  
+- VAT validation → Expected vs reported VAT  
+- OCR discrepancy analysis → Text vs OCR comparison  
+
+##### ✔ GUI & Interaction  
+- PyQt5 Interface → Tabbed layout for documents, fields, and reports  
+- Fraud Toggle & Debug Mode → Transparency and auditability  
+- Heatmap Visualization → Color‑coded anomaly severity grid  
+- Status Feedback & Progress Bar → Real‑time analysis updates  
+
+##### ✔ Export & Reporting  
+- CSV Export → Parsed invoice data for compliance  
+- Tax Report Generator → Vendor totals and flagged vs valid categories  
+
+##### ✔ Test Data Generation  
+- Synthetic invoice PDFs → Configurable tampered/clean ratios  
+- Batch generator → Demo datasets for training and validation  
+
+
+#### 🐍 Python Packages Used  
+`PyQt5`, `PyMuPDF`, `pytesseract`, `Pillow`, `fpdf`, `matplotlib`, `numpy`, `csv`, `re`
+
+
+#### 📊 Analytical Logic & Interaction  
+
+##### ✔ Parsing Pipeline  
+- Extract invoice ID, vendor, amount, and total price  
+- Hybrid Gesamtpreis detection (text, tokens, OCR)  
+- Normalize amounts for comparison  
+
+##### ✔ Fraud Detection Rules  
+- Mandatory field checks  
+- Plausibility thresholds (>1000, >10000 EUR)  
+- Suspicious formatting (e.g., “90893€”)  
+- VAT consistency validation  
+- Address block verification  
+
+##### ✔ GUI Responsiveness  
+- Batch vs single‑document modes  
+- Fraud toggle activates anomaly detection  
+- Debug Mode exposes raw parsed data and anomalies  
+- Heatmap updates dynamically with severity scores  
+
+##### ✔ Export & Diagnostics  
+- CSV export of parsed table  
+- Tax report generation with vendor/category totals  
+- Synthetic test invoices for demo scenarios  
+
+#### 🚀 Deployment & Research Value  
+✔ Compliance Assistant Sandbox → Ideal for auditors, consultants, and finance teams  
+✔ Fraud Detection Pipeline → Combines parsing, OCR, and anomaly rules  
+✔ Interactive GUI → Makes fraud detection accessible and explainable  
+✔ Reproducible Workflow → Exports structured reports for compliance  
+✔ Extensible Architecture → Supports future integration of NLP vendor recognition and advanced anomaly scoring  
+
+This project bridges financial document processing with modern GUI design, enabling users to interact with fraud detection logic through a structured, intuitive interface. It showcases the power of hybrid parsing, anomaly detection, and transparency features — all built on Python, PyQt5, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)  
 
 
 ---
