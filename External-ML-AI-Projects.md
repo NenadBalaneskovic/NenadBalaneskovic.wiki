@@ -20,7 +20,8 @@
 15. [Project 14: Analytics Engineering Exercise (Gaming)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-14--details)  
 16. [Project 15: Meta Multi Asset Management GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-15--details)  
 17. [Project 16: Quantum-Kalman forecasting of Time Series](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-16--details)  
-18. [Project 17: Linear Programming Optimization GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-17--details)
+18. [Project 17: Linear Programming Optimization GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-17--details)  
+19. [Project 18: Tax and Invoice Tracker GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-18--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
