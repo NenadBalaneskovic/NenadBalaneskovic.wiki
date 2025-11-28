@@ -10,7 +10,7 @@
 5. [Project 4: Sentiment Analysis Project - News Sentiment Evaluation](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-4---details)
 6. [Project 5: GAN vs OpenCV Chessboard Reconstruction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-5---details)
 7. [Project 6: Real Estate Data Set Analysis in Flower Hill](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-6---details)  
-8. [Project 7: Advanced Signal Denoising Framework](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#project-7---details)  
+8. [Project 7: Advanced Signal Denoising Framework](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-7---details)  
 9. [Project 8: Quantum Optimization with Qiskit](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-8---details)  
 10. [Project 9: Balanced Gauge Study Analysis](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-9---details)  
 11. [Project 10: Encryption-Decryption Pipeline with Dagster](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-10--details)  
