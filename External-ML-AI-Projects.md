@@ -155,7 +155,7 @@ Explicit benchmarks and case studies render this portfolio **client‑ready**. T
 
 ## Project list
 
-### 📌 Project 1 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/0b628164a6e5e62fbfef9919acf1fb9cc307d7a8/Bank_MarketingDataSet_classification/README.md)
+### 📌 Project 1 - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/290bd95d3932ccb311da5a89c9a1b402f5f68355/Bank_MarketingDataSet_classification/README.md)
 
 ```plaintext
 1. "Bank Marketing Campaign - Predictive Modeling"
