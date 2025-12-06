@@ -22,6 +22,7 @@
 17. [Project 16: Quantum-Kalman forecasting of Time Series](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-16--details)  
 18. [Project 17: Linear Programming Optimization GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-17--details)  
 19. [Project 18: Tax and Invoice Tracker GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-18--details)
+20. [Project 19: Weather Aggregator Flask App](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-18--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -1649,5 +1650,95 @@ This project bridges financial document processing with modern GUI design, enabl
 ````plaintext  
 19. "Weather Aggregator Flask App"
 ````
+
+> ## Executive Summary: Weather Aggregator Flask App  
+>  
+> **Business Problem**  
+> Organizations, municipalities, and research teams increasingly rely on weather forecasts for operational planning, risk management, and sustainability reporting. Traditional forecasting systems often operate as black boxes, offering limited transparency into model selection, confidence intervals, and data provenance. This lack of explainability hinders trust, complicates governance, and reduces the ability to audit forecasts for compliance or consulting engagements.  
+>  
+> **AI/ML Solution**  
+> The Weather Aggregator Flask App integrates classical statistical models (SARIMAX, Kalman filters), tree‑based regressors (Random Forest, Gradient Boosting), and neural network stubs (LSTM, CNN, Autoencoder) into a unified forecasting pipeline. A meta‑learner (ridge, logistic, boosting) aggregates base model predictions, while explainability modules (SHAP, LIME) provide feature attribution and local interpretability. The app leverages OpenWeatherMap for raw data ingestion, Hugging Face for hosted model inference, and SQLite for persistent storage of forecasts and user inputs. Governance layers include logging, traceability, and PDF/HTML reporting, ensuring reproducibility and auditability.  
+>  
+> **Business Impact**  
+> The application empowers stakeholders to generate ensemble forecasts with confidence bands, visualize model contributions, and download governance‑ready reports. By combining multiple forecasting paradigms with explainability, the tool enhances trust in predictions, supports operational transparency, and enables defensible decision‑making in weather‑sensitive industries such as logistics, energy, and agriculture. The modular design accelerates prototyping, reduces reliance on opaque vendor APIs, and strengthens resilience against forecast uncertainty.  
+>  
+> **Consulting Relevance**  
+> This project demonstrates how ensemble learning and explainable AI can be operationalized into client‑facing forecasting tools. It provides a replicable framework for consulting engagements in risk management, sustainability, and operational planning. The modular architecture allows consultants to tailor model registries, reporting formats, and governance features to client needs, ensuring scalability and defensibility in regulated environments.  
+>  
+> **Compliance / ESG / Risk Management**  
+> Transparent model registration, reproducible confidence bands, and structured reporting support compliance with audit and governance standards. ESG relevance is reflected in improved operational transparency and reduced risk of weather‑related disruptions. From a risk management perspective, the app strengthens resilience by enabling ensemble forecasts, confidence interval tracking, and explainability‑first diagnostics, ensuring that forecasts are both actionable and auditable.
+
+#### 📝 Description  
+This project simulates the role of a Data Scientist or Risk Consultant tasked with designing an intelligent assistant for weather forecasting and governance reporting. The goal is to integrate classical time‑series models, machine learning regressors, neural network stubs, and hosted inference APIs into a modular Flask application. The result is a dynamic, user‑friendly interface that ingests weather data, aggregates forecasts, explains predictions, and produces compliance‑ready reports. Built with a focus on transparency and reproducibility, the system supports ensemble learning, confidence band generation, explainability analysis, and structured exports for operational workflows.
+
+#### 📌 Technologies Used  
+
+##### ✔ Data Ingestion & Normalization  
+- OpenWeatherMap API → Raw weather data (temperature series)  
+- SQLite → Persistent storage of forecasts and user inputs  
+- Custom cache layer → TTL‑based response caching  
+
+##### ✔ Forecasting Models  
+- SARIMAX → Classical statistical forecasting  
+- Kalman Filter → Rolling mean proxy for uncertainty smoothing  
+- Random Forest & Gradient Boosting → Tree‑based regressors  
+- Neural stubs → LSTM, CNN, Autoencoder for deep learning prototypes  
+- Hugging Face API → Hosted ML models (~30 models)  
+
+##### ✔ Meta Learning & Aggregation  
+- Ridge Regression → Regularized ensemble aggregation  
+- Logistic Regression → Classification‑style aggregation  
+- Gradient Boosting Regressor → Nonlinear ensemble aggregation  
+- Confidence Bands → Interval estimation around ensemble mean  
+
+##### ✔ Explainability & Governance  
+- SHAP → Global and local feature attribution  
+- LIME → Instance‑level interpretability  
+- Traceability Module → Model versioning and metadata registry  
+- Centralized Logger → Audit logs of runs, parameters, and timestamps  
+
+##### ✔ Reporting & Interaction  
+- Flask Frontend → Forms, routes, and dashboards  
+- Jinja2 Templates → Forecast visualization and user interaction  
+- ReportLab → PDF generation of governance‑ready reports  
+- HTML Dashboard → Interactive visualization of forecasts and confidence bands  
+
+#### 🐍 Python Packages Used  
+`Flask`, `requests`, `numpy`, `pandas`, `scikit-learn`, `statsmodels`, `tensorflow.keras`, `shap`, `lime`, `reportlab`, `sqlite3`, `matplotlib`, `pytest`, `logging`
+
+#### 📊 Analytical Logic & Interaction  
+
+##### ✔ Forecasting Pipeline  
+- Extract temperature series from API responses  
+- Apply classical, tree‑based, and neural models to generate forecasts  
+- Aggregate predictions via meta learner (ridge, logistic, boosting)  
+- Compute confidence bands for ensemble outputs  
+
+##### ✔ Explainability & Traceability  
+- SHAP analysis for feature importance across ensemble forecasts  
+- LIME explanations for local interpretability of single predictions  
+- Model registry with version hashes and timestamps for reproducibility  
+- Logging of parameters, runs, and errors for auditability  
+
+##### ✔ User Interaction  
+- Flask forms capture PO Box, city, and country inputs  
+- Forecasts displayed in dashboard with confidence bands  
+- PDF and HTML reports generated for governance and stakeholder communication  
+- Flash messages and audit logs ensure transparency and usability  
+
+##### ✔ Export & Diagnostics  
+- PDF reports with forecasts and metadata  
+- HTML dashboards for interactive exploration  
+- SQLite persistence of forecasts and user inputs  
+- Audit logs for compliance and reproducibility  
+
+#### 🚀 Deployment & Research Value  
+✔ Forecasting Sandbox → Ideal for consultants, researchers, and operational planners  
+✔ Ensemble Learning Pipeline → Combines classical, ML, and neural models for robust predictions  
+✔ Explainability Integration → SHAP and LIME make forecasts transparent and auditable  
+✔ Governance‑Ready Workflow → Structured reports, logs, and metadata registries support compliance  
+✔ Extensible Architecture → Supports future integration of advanced deep learning models and parallel hosted inference  
+
+This project bridges weather forecasting with modern explainable AI and governance practices, enabling users to interact with ensemble predictions through a structured, intuitive Flask interface. It showcases the power of hybrid modeling, explainability, and transparency features — all built on Python, Flask, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
