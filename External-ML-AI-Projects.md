@@ -1642,8 +1642,9 @@ This project simulates the role of a Compliance Analyst or Audit Consultant task
 ✔ Reproducible Workflow → Exports structured reports for compliance  
 ✔ Extensible Architecture → Supports future integration of NLP vendor recognition and advanced anomaly scoring  
 
-This project bridges financial document processing with modern GUI design, enabling users to interact with fraud detection logic through a structured, intuitive interface. It showcases the power of hybrid parsing, anomaly detection, and transparency features — all built on Python, PyQt5, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)  
+This project bridges financial document processing with modern GUI design, enabling users to interact with fraud detection logic through a structured, intuitive interface. It showcases the power of hybrid parsing, anomaly detection, and transparency features — all built on Python, PyQt5, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
+--- 
 
 ### 📌 Project 19 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/Weather_Aggregator_FlaskApp/Weather_Aggregator_FlaskApp.md)  
 
