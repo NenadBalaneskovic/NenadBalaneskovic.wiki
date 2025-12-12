@@ -23,7 +23,7 @@
 18. [Project 17: Linear Programming Optimization GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-17--details)  
 19. [Project 18: Tax and Invoice Tracker GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-18--details)
 20. [Project 19: Weather Aggregator Flask App](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-19--details)
-21. [Project 20: Sensor Housing Stress Test GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-19--details)
+21. [Project 20: Sensor Housing Stress Test GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-20--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
