@@ -23,6 +23,7 @@
 18. [Project 17: Linear Programming Optimization GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-17--details)  
 19. [Project 18: Tax and Invoice Tracker GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-18--details)
 20. [Project 19: Weather Aggregator Flask App](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-19--details)
+21. [Project 20: Sensor Housing Stress Test GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-19--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -1652,7 +1653,7 @@ This project bridges financial document processing with modern GUI design, enabl
 19. "Weather Aggregator Flask App"
 ````
 
-> ## Executive Summary: Weather Aggregator Flask App  
+> ## Executive Summary 
 >  
 > **Business Problem**  
 > Organizations, municipalities, and research teams increasingly rely on weather forecasts for operational planning, risk management, and sustainability reporting. Traditional forecasting systems often operate as black boxes, offering limited transparency into model selection, confidence intervals, and data provenance. This lack of explainability hinders trust, complicates governance, and reduces the ability to audit forecasts for compliance or consulting engagements.  
@@ -1743,3 +1744,91 @@ This project simulates the role of a Data Scientist or Risk Consultant tasked wi
 This project bridges weather forecasting with modern explainable AI and governance practices, enabling users to interact with ensemble predictions through a structured, intuitive Flask interface. It showcases the power of hybrid modeling, explainability, and transparency features — all built on Python, Flask, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
+
+### 📌 Project 20 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/e1d28cdaed62a238c0f4bf8413eb990f6c4087aa/SensorHousingStressTest_SimulatorGUI/SensorHousingStressTest_SimulatorGUI.md)  
+
+````plaintext  
+20. "Sensor Housing Stress Test GUI"
+````
+
+> ## Executive Summary  
+>  
+> **Business Problem**  
+> Engineering teams, product designers, and consulting organizations increasingly face the challenge of validating sensor housings against mechanical stress and thermal loads. Traditional simulation workflows are often fragmented, opaque, or require specialized expertise, making it difficult to communicate results to non‑technical stakeholders. The lack of explainability and reproducibility hinders trust, complicates governance, and slows down onboarding or compliance reviews. Organizations need a transparent, narratable tool that bridges technical rigor with stakeholder‑friendly reporting.  
+>  
+> **Simulation Solution**  
+> The Sensor Housing Stress Test GUI integrates **rod‑construction statics** (classical mechanics) with **simplified finite element methods (FEM)** into a unified analysis environment. A PyQt5‑based interface allows users to adjust parameters interactively (polygon corners, applied force, heat) and toggle between rod and FEM modes. Real‑time visualizations include rod structure plots, stress/heat line charts, and interpolated heatmaps. Governance layers include structured exports (JSON, TXT, CSV) and a PDF report enriched with an **Explainable AI (XAI) summary**, ensuring reproducibility, traceability, and auditability.  
+>  
+> **Business Impact**  
+> The application empowers engineers and consultants to rapidly explore geometry–load interactions, quantify stress and heat distributions, and generate governance‑ready artifacts. By combining fast, interpretable rod statics with higher‑fidelity FEM analysis, the tool enhances confidence in design decisions, supports operational transparency, and enables defensible reporting in industries such as automotive, aerospace, and embedded systems. The modular design accelerates prototyping, reduces reliance on opaque vendor tools, and strengthens resilience against design uncertainty.  
+>  
+> **Consulting Relevance**  
+> This project demonstrates how dual‑mode simulation and explainability can be operationalized into client‑facing engineering tools. It provides a replicable framework for consulting engagements in design validation, onboarding, and compliance reporting. The modular architecture allows consultants to tailor visualization, reporting formats, and governance features to client needs, ensuring scalability and defensibility in regulated environments.  
+>  
+> **Compliance / ESG / Risk Management**  
+> Transparent solver logic, reproducible stress/heat maps, and structured reporting support compliance with engineering audit standards. ESG relevance is reflected in improved operational transparency and reduced risk of housing failures in critical sensor deployments. From a risk management perspective, the GUI strengthens resilience by enabling dual‑mode simulations, explainability‑first diagnostics, and governance‑ready exports, ensuring that engineering analyses are both actionable and auditable. 
+
+
+#### 📝 Description  
+This project simulates the role of a Mechanical Engineer or Simulation Consultant tasked with validating the robustness of sensor housings under mechanical and thermal loads. The goal is to integrate **rod‑construction statics** and **simplified finite element methods (FEM)** into a modular PyQt5 GUI application. The result is a dynamic, user‑friendly interface that allows users to configure polygonal geometries, apply forces and heat, visualize stress/heat distributions, and produce governance‑ready reports. Built with a focus on transparency and reproducibility, the system supports dual‑mode simulation, explainability summaries, and structured exports for onboarding, consulting, and compliance workflows.
+
+#### 📌 Technologies Used  
+
+##### ✔ Geometry & Simulation  
+- Rod Analysis → Classical statics for fast, interpretable estimates  
+- FEM Solver → Mesh‑driven stress and heat distribution  
+- Mesh Generator → Regular n‑gon vertices and edges  
+- Solver Utilities → Stress/heat solvers, validation, benchmarking  
+
+##### ✔ Visualization  
+- Matplotlib → Rod plots, FEM line charts, heatmaps  
+- Custom Colormaps → Consistent stress (coolwarm) and heat (hot) palettes  
+- PyQt5 Canvas → Real‑time rendering in GUI panels  
+
+##### ✔ Reporting & Export  
+- ReportLab → PDF generation with embedded plots and metadata  
+- Export Utilities → JSON (full results), TXT (readable summary), CSV (tabular datasets)  
+- XAI Explainer → Governance‑ready narrative of maxima and resilience context  
+
+##### ✔ GUI Components  
+- PyQt5 → Main window, sidebar controls, visualization panel  
+- Event Handlers → Connect user actions to simulation and export logic  
+- Log Window → Status updates and traceability  
+
+#### 🐍 Python Packages Used  
+`PyQt5`, `numpy`, `matplotlib`, `reportlab`, `json`, `csv`, `logging`, `pytest`
+
+#### 📊 Analytical Logic & Interaction  
+
+##### ✔ Simulation Pipeline  
+- Generate polygon vertices and edges based on user‑selected n  
+- Compute stress and heat arrays via rod statics or FEM solvers  
+- Interpolate FEM fields across polygon interior for heatmap rendering  
+- Identify maxima for stress and heat distributions  
+
+##### ✔ Explainability & Traceability  
+- XAI summary interprets maxima and contextualizes resilience  
+- Logging of parameters, runs, and export actions for auditability  
+- Structured datasets ensure reproducibility and compliance  
+
+##### ✔ User Interaction  
+- Sidebar sliders capture n, force, and heat inputs  
+- FEM toggle enables higher‑fidelity analysis  
+- Visualization panel displays rod plots, FEM line charts, and heatmaps  
+- Buttons trigger PDF and dataset exports; log window confirms actions  
+
+##### ✔ Export & Diagnostics  
+- PDF reports with metadata, plots, and explainable summary  
+- JSON/TXT/CSV exports for structured analysis and stakeholder sharing  
+- Log window provides transparency and reproducibility  
+
+#### 🚀 Deployment & Research Value  
+✔ Simulation Sandbox → Ideal for engineers, consultants, and onboarding teams  
+✔ Dual‑Mode Analysis → Combines rod statics and FEM for balanced speed and fidelity  
+✔ Explainability Integration → XAI summaries make results transparent and narratable  
+✔ Governance‑Ready Workflow → Structured reports and datasets support compliance and stakeholder communication  
+✔ Extensible Architecture → Supports future irregular geometries, parametric materials, and 3D visualization  
+
+This project bridges **engineering simulation with modern explainability and governance practices**, enabling users to interact with stress/heat analyses through a structured, intuitive GUI. It showcases the power of modular simulation, transparency, and stakeholder‑ready reporting — all built on Python, PyQt5, and reproducible analysis libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+--- 
