@@ -45,6 +45,8 @@ Ich stelle die PDF‑ sowie die Medium-Version der Rezension hier zur Verfügung
 
 *[Medium-Version der Rezension](https://medium.com/@balaneskovic/von-der-sch%C3%B6nheit-der-deutschen-sprache-von-prof-dr-roland-kaehlbrandt-eine-rezension-c7a9736da998 )*  
 
+[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Cultural-&-Intellectual-Corner#table-of-contents--inhaltsverzeichnis)  
+
 
 
 ---
