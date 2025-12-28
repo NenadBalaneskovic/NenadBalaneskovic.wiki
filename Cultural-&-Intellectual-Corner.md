@@ -1,6 +1,6 @@
 # Welcome to the Humanistic Section! [![Static Badge](https://img.shields.io/badge/Main%20Profile%20-%20yellow?logo=github&labelColor=green&color=violet)](https://github.com/NenadBalaneskovic)
 
-![MainImage](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/040a445cc13cb719e989c40bee82fac15bdad22f/FinalPic.png)
+![MainImage](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/1d6e97b159123c25f48c7b48bb6dcab71dd99c57/Culture_section.png)
 
 ## Initial remarks
 
