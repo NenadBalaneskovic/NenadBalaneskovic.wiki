@@ -29,7 +29,11 @@ Ob es sich um einen zeitgenössischen Essay, eine klassische Komposition oder ei
 ---
 
 
-## ⭐ **1. Rezension: „Von der Schönheit der deutschen Sprache“ von Roland Kaehlbrandt, Piper-Verlag (2025)**  
+## ⭐ **1. Rezension: „Von der Schönheit der deutschen Sprache“ von Roland Kaehlbrandt, Piper-Verlag (2025)**    
+
+</p> <p align="center" width="50%">
+<img width="13%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/8756f04836fb0146a148c47c8fd1d879a51e1891/Buch_Dr_Kaehlbrandt.PNG">
+</p>  
 
 Dieses Repository‑Kapitel enthält meine ausführliche Rezension zu Roland Kaehlbrandts Werk *„Von der Schönheit der deutschen Sprache“*. Der Text entstand aus persönlicher Auseinandersetzung mit dem Buch.
 
