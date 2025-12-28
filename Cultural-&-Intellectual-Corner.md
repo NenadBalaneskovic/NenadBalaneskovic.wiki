@@ -4,6 +4,7 @@
 
 ## Initial remarks
 
+
 **Dear visitors**, 
  
 This section of the wiki is dedicated to explorations that transcend the technical, reaching into the realms of literature, music, art, and the cultural sciences. It serves as a curated space for essays, critiques, and reflections—written in both German and English—that engage with the aesthetic, philosophical, and societal dimensions of human expression.
@@ -13,17 +14,36 @@ Here you will find book reviews, commentaries on literary and poetic works, anal
 Whether the subject is a contemporary essay, a classical composition, or a scientific paradigm viewed through the lens of cultural critique, each entry reflects a commitment to clarity, nuance, and the joy of interdisciplinary inquiry. This space is animated by the belief that rigorous thought and aesthetic sensibility are not opposites, but partners in the pursuit of understanding. 
 
 
+
 **Liebe Besucherinnen und Besucher**,
 
 Dieser Abschnitt des Wikis ist Erkundungen gewidmet, die über das Technische hinausreichen und sich in die Bereiche von Literatur, Musik, Kunst und Kulturwissenschaften erstrecken. Er dient als kuratierter Raum für Essays, Kritiken und Reflexionen – verfasst sowohl auf Deutsch als auch auf Englisch –, die sich mit den ästhetischen, philosophischen und gesellschaftlichen Dimensionen menschlichen Ausdrucks beschäftigen.
 
 Hier finden Sie Buchrezensionen, Kommentare zu literarischen und poetischen Werken, Analysen musikalischer und rhetorischer Formen sowie gelegentliche Betrachtungen wissenschaftlichen Denkens aus kulturkritischer Perspektive. Die hier versammelten Texte verstehen sich nicht als erschöpfende akademische Abhandlungen, sondern als persönliche Auseinandersetzungen mit Werken, die zum Denken angeregt, Emotionen geweckt oder Aspekte von Sprache, Kreativität und intellektueller Geschichte beleuchtet haben.
 
-Ob es sich um einen zeitgenössischen Essay, eine klassische Komposition oder ein wissenschaftliches Paradigma handelt, das durch die Linse kultureller Kritik betrachtet wird – jeder Eintrag spiegelt ein Bekenntnis zu Klarheit, Nuance und der Freude an interdisziplinärer Erkenntnissuche wider. Dieser Raum lebt aus der Überzeugung, dass gedankliche Strenge und ästhetische Sensibilität keine Gegensätze sind, sondern Partner auf dem Weg zum Verstehen.
+Ob es sich um einen zeitgenössischen Essay, eine klassische Komposition oder ein wissenschaftliches Paradigma handelt, das durch die Linse kultureller Kritik betrachtet wird – jeder Eintrag spiegelt ein Bekenntnis zu Klarheit, Nuance und der Freude an interdisziplinärer Erkenntnissuche wider. Dieser Raum lebt aus der Überzeugung, dass gedankliche Strenge und ästhetische Sensibilität keine Gegensätze sind, sondern Partner auf dem Weg zum Verstehen.  
+
+#### Table of contents
+1. [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#introduction) 
 
 ---
 
 
-## ⭐ **Rezension:
+## ⭐ **Rezension: „Von der Schönheit der deutschen Sprache“ von Roland Kaehlbrandt**  
+
+Dieses Repository‑Kapitel enthält meine ausführliche Rezension zu Roland Kaehlbrandts Werk *„Von der Schönheit der deutschen Sprache“*.  
+Der Text entstand aus persönlicher Auseinandersetzung mit dem Buch.
+
+Die Rezension versteht sich als analytischer und zugleich literarischer Streifzug durch die Themen des Buches:  
+- die historische Entwicklung des Deutschen  
+- seine grammatikalische Struktur  
+- seine kulturelle Bedeutung  
+- seine Rolle als wissenschaftliche und gesellschaftliche Ausdrucksform  
+
+Ich stelle die PDF‑Version hier zur Verfügung, um den Text langfristig zugänglich zu machen und im Rahmen meiner Sammlung von Essays und sprachbezogenen Arbeiten zu archivieren.
+
+*(PDF‑Link oder die Datei einbinden.)*  
+
+
 
 ---
