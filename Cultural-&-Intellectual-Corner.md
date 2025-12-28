@@ -29,7 +29,7 @@ Ob es sich um einen zeitgenössischen Essay, eine klassische Komposition oder ei
 ---
 
 
-## ⭐ **Rezension: „Von der Schönheit der deutschen Sprache“ von Roland Kaehlbrandt**  
+## ⭐ **1. Rezension: „Von der Schönheit der deutschen Sprache“ von Roland Kaehlbrandt**  
 
 Dieses Repository‑Kapitel enthält meine ausführliche Rezension zu Roland Kaehlbrandts Werk *„Von der Schönheit der deutschen Sprache“*.  
 Der Text entstand aus persönlicher Auseinandersetzung mit dem Buch.
@@ -40,9 +40,11 @@ Die Rezension versteht sich als analytischer und zugleich literarischer Streifzu
 - seine kulturelle Bedeutung  
 - seine Rolle als wissenschaftliche und gesellschaftliche Ausdrucksform  
 
-Ich stelle die PDF‑Version hier zur Verfügung, um den Text langfristig zugänglich zu machen und im Rahmen meiner Sammlung von Essays und sprachbezogenen Arbeiten zu archivieren.
+Ich stelle die PDF‑ sowie die Medium-Version der Rezension hier zur Verfügung, um den Text langfristig zugänglich zu machen und im Rahmen meiner Sammlung von Essays und sprachbezogenen Arbeiten zu archivieren.
 
 *[Buchrezension: "Von der Schönheit der deutschen Sprache" von Dr. Roland Kaehlbrandt](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/24c6fb394c746a6341b086ab883e930e4ea41b45/Buchrezension_Dr_Kaehlbrandt.pdf)*  
+
+*[Medium-Version der Rezension](https://medium.com/@balaneskovic/von-der-sch%C3%B6nheit-der-deutschen-sprache-von-prof-dr-roland-kaehlbrandt-eine-rezension-c7a9736da998 )*  
 
 
 
