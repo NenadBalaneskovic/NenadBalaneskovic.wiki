@@ -24,7 +24,7 @@ Hier finden Sie Buchrezensionen, Kommentare zu literarischen und poetischen Werk
 Ob es sich um einen zeitgenössischen Essay, eine klassische Komposition oder ein wissenschaftliches Paradigma handelt, das durch die Linse kultureller Kritik betrachtet wird – jeder Eintrag spiegelt ein Bekenntnis zu Klarheit, Nuance und der Freude an interdisziplinärer Erkenntnissuche wider. Dieser Raum lebt aus der Überzeugung, dass gedankliche Strenge und ästhetische Sensibilität keine Gegensätze sind, sondern Partner auf dem Weg zum Verstehen.  
 
 #### Table of contents / Inhaltsverzeichnis
-1. [Rezension: "Von der Schönheit der deutschen Sprache" von Dr. Roland Kaehlbrandt](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Cultural-&-Intellectual-Corner#-rezension-von-der-sch%C3%B6nheit-der-deutschen-sprache-von-roland-kaehlbrandt) 
+1. [Rezension: "Von der Schönheit der deutschen Sprache" von Dr. Roland Kaehlbrandt](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/Cultural-&-Intellectual-Corner#-1-rezension-von-der-sch%C3%B6nheit-der-deutschen-sprache-von-roland-kaehlbrandt-piper-verlag-2025) 
 
 ---
 
