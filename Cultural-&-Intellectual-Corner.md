@@ -31,8 +31,7 @@ Ob es sich um einen zeitgenössischen Essay, eine klassische Komposition oder ei
 
 ## ⭐ **1. Rezension: „Von der Schönheit der deutschen Sprache“ von Roland Kaehlbrandt, Piper-Verlag (2025)**  
 
-Dieses Repository‑Kapitel enthält meine ausführliche Rezension zu Roland Kaehlbrandts Werk *„Von der Schönheit der deutschen Sprache“*.  
-Der Text entstand aus persönlicher Auseinandersetzung mit dem Buch.
+Dieses Repository‑Kapitel enthält meine ausführliche Rezension zu Roland Kaehlbrandts Werk *„Von der Schönheit der deutschen Sprache“*. Der Text entstand aus persönlicher Auseinandersetzung mit dem Buch.
 
 Die Rezension versteht sich als analytischer und zugleich literarischer Streifzug durch die Themen des Buches:  
 - die historische Entwicklung des Deutschen  
