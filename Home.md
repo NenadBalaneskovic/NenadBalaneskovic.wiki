@@ -16,4 +16,4 @@ Numerous aspects of nexonar's research also partly overlap with my private resea
 
 I intend to cover these aspects of my research in more detail on forthcoming pages. 
 
-In addition, this wiki provides an extensive list of accomplished external AI/ML projects in the course of which I had the opportunity to experiment with modern algorithmic approaches and delves into my private research interests. It also contains a section on my non-technical texts. 
+This wiki also provides an extensive list of accomplished external AI/ML projects in the course of which I had the opportunity to experiment with modern algorithmic methods and delves into my private research interests. Even a separate section on my non-technical texts is included. 
