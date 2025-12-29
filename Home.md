@@ -14,4 +14,6 @@ The afore-mentioned industrial research projects at nexonar regularly require th
 
 Numerous aspects of nexonar's research also partly overlap with my private research interests revolving around the issue of designing optical lens-sensor systems by means of fractional differential and integral equations. Nevertheless, some of my personal research interests concerned with optimal image processing, algorithm design and data set forecasting exploit modern quantum mechanical concepts (such as Feynman's path integral, quantum Bayes inference methods, etc.) which do not directly intertwine with nexonar projects and also deserve to be mentioned. 
 
-I intend to cover these aspects of my research in more detail on forthcoming pages.  
+I intend to cover these aspects of my research in more detail on forthcoming pages. 
+
+In addition, this wiki provides an extensive list of accomplished external AI/ML projects in the course of which I had the opportunity to experiment with modern algorithmic approaches and delves into my private research interests. It also contains a section on my non-technical texts. 
