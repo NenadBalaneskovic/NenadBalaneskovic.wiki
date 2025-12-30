@@ -1,4 +1,4 @@
-<p align="center" width="100%">
+<p align="center" width="150%">
 <img width="33%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/5c0bc4816b22c76c5e75e06f08c99898ac77d6fd/Balaneskovic_Cover_image.png">
 </p>
 
@@ -38,7 +38,7 @@ We conclude that quantum Darwinism depends on the specific form of initial _S_-_
 > Nenad Balaneskovic, »_Random Unitary Operations and Quantum Darwinism_   
 > _- Environment as an efficient quantum memory_«,  
 > Scolar's Press (2017), ISBN **978-3-659-83733-3** (link: https://www.amazon.de/Random-Unitary-Operations-Quantum-Darwinism/dp/3659837334) </p> <p align="center" width="50%">
-<img width="13%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b1e2d15223d0fdd701dac1d3cdfa65604a098856/BookCover.PNG">
+<img width="23%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b1e2d15223d0fdd701dac1d3cdfa65604a098856/BookCover.PNG">
 </p>  
 
 __Abstract__  
