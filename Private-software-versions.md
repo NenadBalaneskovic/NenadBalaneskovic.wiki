@@ -1,6 +1,6 @@
 # Forecast Integrator (ForInt)
 <p align="center" width="100%">
-<img width="15%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b3b92e8dd360e18dac837e7976e665ddd18d51a6/ForIntLogo.png">
+<img width="25%" src="https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/b3b92e8dd360e18dac837e7976e665ddd18d51a6/ForIntLogo.png">
 </p>
 
 ### Table of contents
