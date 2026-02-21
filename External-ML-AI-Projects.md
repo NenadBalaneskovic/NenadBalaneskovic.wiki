@@ -1761,7 +1761,7 @@ This project bridges weather forecasting with modern explainable AI and governan
 
 ---
 
-### 📌 Project 20 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/cff78d6fa8e002481943a8c715bc500d5cf44896/SensorHousingStressTest_SimulatorGUI/SensorHousingStressTest_SimulatorGUI.md)  
+### 📌 Project 20 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/fb6abfd7321330c89960a1044caa7e8935458bd1/SensorHousingStressTest_SimulatorGUI/SensorHousingStressTest_SimulatorGUI.md)  
 
 ````plaintext  
 20. "Sensor Housing Stress Test GUI"
