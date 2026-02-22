@@ -1848,3 +1848,139 @@ This project simulates the role of a Mechanical Engineer or Simulation Consultan
 This project bridges **engineering simulation with modern explainability and governance practices**, enabling users to interact with stress/heat analyses through a structured, intuitive GUI. It showcases the power of modular simulation, transparency, and stakeholder‑ready reporting — all built on Python, PyQt5, and reproducible analysis libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 --- 
+
+# ### 📌 Project 21 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/2c7059d467c6516323b42daa8487d847c8d8d68f/DigitalTwinsGeneratorGUI/DigitalTwin_TelemetryGeneratorGUI.md)
+
+````plaintext
+21. "Digital Twin Telemetry Generator GUI"
+````
+
+> ## Executive Summary
+>
+> **Business Problem**  
+> Engineering teams, data scientists, and consulting organizations increasingly depend on **digital twins** to validate system behavior, test analytics pipelines, and prototype predictive‑maintenance workflows. Yet real industrial telemetry is often:
+>
+> - opaque  
+> - proprietary  
+> - non‑reproducible  
+> - difficult to narrate to stakeholders  
+>
+> These limitations slow down onboarding, complicate compliance reviews, and hinder cross‑functional collaboration. Organizations need a **transparent, controllable, narratable telemetry source** that behaves like a real machine — without requiring access to physical hardware.
+>
+> **Simulation Solution**  
+> The **Digital Twin Telemetry Generator GUI** provides a modular, PySide6‑based simulation environment that produces **realistic, correlated, and governance‑ready telemetry streams**. Users can configure:
+>
+> - numeric sensors (Temperature, RPM, Vibration, Power, Voltage, Current, Pressure/Load, Noise)  
+> - categorical states (Operating Mode, Error Code, Safety Interlock)  
+> - auxiliary channels (Timestamp, Cycle Counter, Log Message)  
+> - sampling frequency  
+> - file format (CSV/Parquet)  
+> - target file size or row count  
+>
+> The system simulates **behavior**, not just data. It models:
+>
+> - smooth thermal drift  
+> - sinusoidal RPM oscillations  
+> - vibration spikes  
+> - correlated electrical variables  
+> - rare events and categorical transitions  
+>
+> A live preview plot shows the last 500 samples in real time, enabling users to observe the virtual machine’s dynamics as they evolve.
+>
+> **Business Impact**  
+> The Generator empowers engineering and consulting teams to:
+>
+> - prototype analytics pipelines  
+> - validate anomaly‑detection models  
+> - test dashboards and monitoring tools  
+> - generate reproducible datasets for demos, training, and onboarding  
+> - support governance and compliance with transparent configuration artifacts  
+>
+> Its modular architecture accelerates experimentation and reduces reliance on opaque vendor systems.
+>
+> **Consulting Relevance**  
+> This project demonstrates how **simulation, explainability, and governance** can be operationalized into client‑facing tools. Consultants can:
+>
+> - tailor sensor suites  
+> - generate scenario‑specific datasets  
+> - demonstrate predictive‑maintenance workflows  
+> - provide reproducible evidence for audits and compliance  
+>
+> The architecture is extensible, making it suitable for diverse industries (manufacturing, energy, automotive, IoT).
+>
+> **Compliance / ESG / Risk Management**  
+> The Generator supports governance through:
+>
+> - deterministic simulation models  
+> - structured `config.json` outputs  
+> - explicit schema documentation  
+> - alert logs and progress tracking  
+>
+> This transparency strengthens ESG reporting, reduces operational risk, and ensures that synthetic telemetry used for ML validation is **auditable and reproducible**.
+
+#### 📝 Description
+This project simulates the role of a Data Engineer, Reliability Engineer, or Digital‑Twin Consultant tasked with generating **real‑time, narratable telemetry** for virtual industrial assets. The goal is to provide a modular PySide6 GUI that simulates realistic sensor behavior, categorical transitions, and auxiliary metadata while producing governance‑ready outputs. Users can configure sensor suites, sampling frequencies, file formats, and target sizes, observe live previews, and generate structured datasets for analytics, onboarding, and compliance workflows. Built with transparency and reproducibility in mind, the system integrates deterministic models, structured configuration files, and alert‑based synchronization with downstream analytics tools.
+
+#### 📌 Technologies Used
+
+##### ✔ Simulation & Modeling
+- Sensor Models → Temperature drift, RPM oscillations, vibration spikes, correlated electrical variables  
+- State Models → Operating modes, error codes, safety interlocks  
+- Auxiliary Models → Timestamps, cycle counters, log messages  
+- Chunk Writer → Efficient CSV/Parquet streaming  
+- File Tracker → Size, row count, and progress monitoring  
+
+##### ✔ Visualization
+- Matplotlib → Live preview plot (rolling 500 samples)  
+- Dynamic Scaling → Auto‑adjusting axes for real‑time behavior  
+- PySide6 Canvas → Embedded visualization in GUI  
+
+##### ✔ Reporting & Export
+- Config Manager → Structured `config.json` with schema and sampling metadata  
+- Export Utilities → CSV/Parquet telemetry files  
+- Alert Socket → Real‑time notifications for downstream tools  
+
+##### ✔ GUI Components
+- PySide6 → Main window, sidebar controls, preview panel  
+- Event Handlers → Connect user actions to simulation and export logic  
+- Log Window → Status updates, alerts, and traceability  
+
+#### 🐍 Python Packages Used
+`PySide6`, `numpy`, `pandas`, `matplotlib`, `pyarrow`, `json`, `csv`, `logging`, `pytest`
+
+
+#### 📊 Analytical Logic & Interaction
+
+##### ✔ Simulation Pipeline
+- Generate sensor values using deterministic + stochastic models  
+- Apply correlations (e.g., RPM ↔ Power ↔ Current)  
+- Produce categorical transitions and rare events  
+- Stream telemetry in chunks to CSV/Parquet  
+- Update live preview with rolling buffer  
+
+##### ✔ Explainability & Traceability
+- Structured `config.json` documents schema and sampling frequency  
+- Logging of parameters, alerts, and progress for auditability  
+- Deterministic models ensure reproducibility  
+
+##### ✔ User Interaction
+- Sidebar controls capture sensor selections and sampling parameters  
+- Live preview displays evolving machine behavior  
+- Buttons trigger simulation start/stop and file export  
+- Log window confirms progress and alerts  
+
+##### ✔ Export & Diagnostics
+- CSV/Parquet telemetry files for analytics pipelines  
+- Config file for governance and downstream interpretation  
+- Log window for transparency and reproducibility  
+
+#### 🚀 Deployment & Research Value
+✔ Telemetry Sandbox → Ideal for engineers, consultants, and onboarding teams  
+✔ Realistic Simulation → Supports predictive‑maintenance prototyping  
+✔ Governance‑Ready → Structured config + logs + deterministic models  
+✔ Extensible Architecture → New sensors, formats, and protocols can be added  
+✔ Digital Twin Ecosystem → Designed to pair with the Analyzer GUI  
+
+This project bridges **simulation, visualization, and governance**, enabling users to generate transparent, reproducible telemetry streams through a modern, intuitive GUI. It showcases the power of modular simulation, stakeholder‑ready outputs, and explainability‑first design — all built on Python, PySide6, and reproducible engineering practices. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
