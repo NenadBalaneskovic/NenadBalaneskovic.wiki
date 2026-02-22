@@ -26,6 +26,7 @@
 20. [Project 19: Weather Aggregator Flask App](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-19--details)
 21. [Project 20: Sensor Housing Stress Test GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-20--details)
 22. [Project 21: Digital Twin Telemetry Generator GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-21--details)
+23. [Project 22: Digital Twin Telemetry Analyzer GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-22--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
