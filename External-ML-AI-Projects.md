@@ -2,6 +2,7 @@
 ![MainImage2](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/709bce5943b193ec47ddc0fe923bea53b0ffa8a7/ExternalProjectsImage2.png)
 ![MainImage3](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/f0c52f01eac74cd65bf44d4ec2b00662656c25d3/ExternalProjectsImage3.PNG)
 ![MainImage4](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/f675ceda12f822cbcb3bff4444ae9fcec8869e61/ExternalProjectsImage4.png)
+![MainImage5](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/0d00dca15d6505f5413acfbfd3b8a63770b97136/ExternalProjectsImage5.png)
 
 #### Table of contents
 1. [Introduction](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#introduction) 
