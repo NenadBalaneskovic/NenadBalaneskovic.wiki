@@ -1849,7 +1849,7 @@ This project bridges **engineering simulation with modern explainability and gov
 
 --- 
 
-# ### 📌 Project 21 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/2c7059d467c6516323b42daa8487d847c8d8d68f/DigitalTwinsGeneratorGUI/DigitalTwin_TelemetryGeneratorGUI.md)
+### 📌 Project 21 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/2c7059d467c6516323b42daa8487d847c8d8d68f/DigitalTwinsGeneratorGUI/DigitalTwin_TelemetryGeneratorGUI.md)
 
 ````plaintext
 21. "Digital Twin Telemetry Generator GUI"
