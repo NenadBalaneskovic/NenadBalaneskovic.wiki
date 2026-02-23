@@ -2019,7 +2019,7 @@ This project bridges **simulation, visualization, and governance**, enabling use
 
 ---
 
-### 📌 Project 22 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/2c7059d467c6516323b42daa8487d847c8d8d68f/DigitalTwinsGeneratorGUI/DigitalTwin_TelemetryAnalyzerGUI.md)
+### 📌 Project 22 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/60bce5d2251cd20cadd6d757da24781b4c59c226/DigitalTwinsGeneratorGUI/DigitalTwin_TelemetryAnalyzerGUI.md)
 
 ````plaintext
 22. "Digital Twin Telemetry Analyzer GUI"
