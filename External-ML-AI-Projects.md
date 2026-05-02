@@ -2153,3 +2153,183 @@ This project simulates the role of a Data Scientist, Reliability Engineer, or Di
 This project bridges **real‑time analytics, explainability, and governance**, enabling users to interpret telemetry streams through a structured, intuitive, and stakeholder‑friendly GUI. It showcases the power of modular analytics, transparent diagnostics, and reproducible engineering practices — all built on Python, PySide6, and modern machine‑learning libraries. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)   
 
 ---
+
+# **📌 Project 23 – Customized Data Anonymization Release: Pynonym**  
+### **[[Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/PynonymReleaseProject/PynonymReleaseProject.md)](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/PynonymReleaseProject/PynonymReleaseProject.md)**
+
+````plaintext
+23. "Customized Data Anonymization Release: Pynonym"
+````
+
+> ## **Executive Summary**
+>
+> **Business Problem**  
+> Organizations across healthcare, finance, insurance, public sector, and industrial analytics increasingly rely on **sensitive personal data** to build dashboards, train ML models, and run analytics workflows.  
+> However, they face a critical challenge:
+>
+> - strict GDPR and compliance requirements  
+> - fragmented anonymization tooling  
+> - inconsistent pseudonymization across datasets  
+> - non‑deterministic behavior that breaks reproducibility  
+> - air‑gapped environments with no PyPI access  
+> - lack of auditability and explainability  
+>
+> Traditional anonymization tools often fail to provide **deterministic, cross‑dataset‑consistent, offline‑capable anonymization**.  
+> This creates operational risk, slows down analytics delivery, and complicates compliance audits.
+>
+> **Solution Overview**  
+> The **Pynonym Release Project** delivers a **fully deterministic, offline‑capable, governance‑ready data anonymization framework** designed for enterprise environments.
+>
+> The system provides:
+>
+> - deterministic text anonymization (spaCy + Faker + global mapping)  
+> - deterministic table anonymization (pandas + seeded pseudonyms)  
+> - built‑in privacy metrics (k‑anonymity, l‑diversity, t‑closeness)  
+> - complete offline installation bundle (wheels + models + installer)  
+> - CLI and notebook smoke tests for environment validation  
+> - reproducible, auditable anonymization pipelines  
+>
+> Pynonym ensures that **the same input always produces the same pseudonym**, across:
+>
+> - rows  
+> - columns  
+> - DataFrames  
+> - sessions  
+> - machines  
+>
+> This makes it ideal for ML pipelines, compliance workflows, and cross‑dataset analytics.
+>
+> **Business Impact**
+>
+> Pynonym enables organizations to:
+>
+> - anonymize sensitive data **without losing analytical value**  
+> - ensure **GDPR‑compliant pseudonymization**  
+> - maintain **cross‑dataset consistency** for ML training  
+> - operate in **air‑gapped or restricted environments**  
+> - provide **auditable, deterministic transformations**  
+> - reduce operational risk in data‑handling workflows  
+>
+> This strengthens governance, accelerates analytics delivery, and reduces dependency on external anonymization vendors.
+>
+> **Consulting Relevance**
+>
+> For consultants, Pynonym demonstrates how to operationalize:
+>
+> - deterministic anonymization  
+> - reproducible pipelines  
+> - offline‑capable deployments  
+> - privacy‑metric reporting  
+> - governance‑ready documentation  
+>
+> It is a practical asset for:
+>
+> - data‑migration projects  
+> - ML model development  
+> - compliance audits  
+> - secure analytics environments  
+> - client workshops and demos  
+>
+> Pynonym’s architecture is modular, extensible, and suitable for diverse industries.
+>
+> **Compliance / ESG / Risk Management**
+>
+> Pynonym supports governance through:
+>
+> - deterministic pseudonymization  
+> - transparent mapping logic  
+> - built‑in privacy metrics  
+> - offline installation bundles  
+> - smoke tests for environment validation  
+> - version‑aware processing  
+>
+> This ensures anonymization pipelines remain **auditable, explainable, and reproducible**, supporting ESG reporting and reducing compliance risk.
+
+#### **📝 Description**
+
+This project simulates the role of a **Data Engineer, Privacy Engineer, or ML Consultant** tasked with delivering a **deterministic, enterprise‑grade anonymization solution**.  
+The goal is to provide a Python package that anonymizes:
+
+- **free text** (NER‑based pseudonymization)  
+- **structured tables** (column‑level pseudonymization + privacy metrics)  
+
+while ensuring:
+
+- deterministic behavior  
+- cross‑dataset consistency  
+- offline installation  
+- governance‑ready documentation  
+- reproducible ML pipelines  
+
+The system includes a complete offline bundle (`wheels/`, `models/`, `install.sh`, `smoke_test/`) to support air‑gapped Linux servers and secure enterprise environments.
+
+#### **📌 Technologies Used**
+
+##### ✔ NLP & Text Processing
+- spaCy (German + English models)  
+- Faker (seeded pseudonym generation)  
+- Deterministic mapping engine  
+
+##### ✔ Structured Data Processing
+- pandas  
+- privacy metrics engine (pure Python)  
+- deterministic pseudonymization for DataFrames  
+
+##### ✔ Offline Deployment
+- wheel‑based installation  
+- offline spaCy model wheels  
+- `install.sh` installer  
+- CLI + notebook smoke tests  
+
+##### ✔ Governance & Compliance
+- deterministic seed engine  
+- global mapping table  
+- version metadata  
+- privacy metrics (k, l, t)  
+- reproducible pipelines  
+
+
+#### **🐍 Python Packages Used**
+
+`spaCy`, `pandas`, `Faker`, `numpy`, `pydantic`, `typer`, `pytest`
+
+#### **📊 Anonymization Logic & Interaction**
+
+##### ✔ Text Anonymization Pipeline
+- spaCy NER extracts PERSON / ORG / GPE entities  
+- deterministic pseudonym generator assigns stable pseudonyms  
+- global mapping table ensures cross‑session consistency  
+- text is reconstructed with realistic replacements  
+
+##### ✔ Table Anonymization Pipeline
+- pseudonymize selected columns  
+- group by quasi‑identifiers  
+- analyze sensitive attributes  
+- compute privacy metrics (k, l, t)  
+- attach metrics to `df.attrs`  
+
+##### ✔ Deterministic Core
+- seeded pseudonym generator  
+- global mapping table  
+- normalization + hashing  
+- cross‑dataset consistency  
+
+##### ✔ Offline Installation Workflow
+- extract offline bundle  
+- run `install.sh`  
+- install wheels + spaCy models  
+- run CLI smoke test  
+- validate environment  
+
+#### **🚀 Deployment & Research Value**
+
+✔ **Enterprise‑Ready Anonymization** — deterministic, auditable, reproducible  
+✔ **Offline‑Capable** — ideal for secure environments  
+✔ **Governance‑Ready** — privacy metrics + version metadata  
+✔ **ML‑Friendly** — consistent pseudonyms across datasets  
+✔ **Extensible Architecture** — add new languages, metrics, or pseudonym types  
+✔ **Consulting‑Grade** — ideal for demos, workshops, and client delivery  
+
+Pynonym bridges **data privacy, deterministic engineering, and reproducible ML workflows**, enabling organizations to anonymize sensitive data without sacrificing analytical value. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)   
+
+---
