@@ -2155,7 +2155,7 @@ This project bridges **real‑time analytics, explainability, and governance**, 
 
 ---
 
-### 📌 Project 23 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/PynonymReleaseProject/PynonymReleaseProject.md)
+### 📌 Project 23 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/fd38d8aa203f636bb825e947efe455b6c5919633/PynonymReleaseProject/PynonymReleaseProject.md)
 
 ````plaintext
 23. "Customized Data Anonymization Release: Pynonym"
