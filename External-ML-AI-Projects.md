@@ -29,7 +29,7 @@
 22. [Project 21: Digital Twin Telemetry Generator GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-21--details)
 23. [Project 22: Digital Twin Telemetry Analyzer GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-22--details)
 24. [Project 23: Customized Data Anonymization Release: Pynonym](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-23--details)  
-25. [Project 24: MLflow Runner GUI — Local, Offline‑Capable, Reproducible ML Experimentation Environment](https://github.com/NenadBalaneskovic/ExternalProjects/blob/a18940d48ffa65c5e3c39105464f570c27805ee0/MLflow_Model_GUI/MLflow_Runner_GUI.md)
+25. [Project 24: MLflow Runner GUI — Local, Offline‑Capable, Reproducible ML Experimentation Environment](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-24--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
