@@ -2333,3 +2333,232 @@ The system includes a complete offline bundle (`wheels/`, `models/`, `install.sh
 Pynonym bridges **data privacy, deterministic engineering, and reproducible ML workflows**, enabling organizations to anonymize sensitive data without sacrificing analytical value. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)   
 
 ---
+
+### 📌 Project 24 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/8bd067881ac497dd60bbd0dc5f4d8251aa2fa378/PynonymReleaseProject/PynonymReleaseProject.md)
+
+````plaintext
+24. "MLflow Runner GUI — Local, Offline‑Capable, Reproducible ML Experimentation Environment"
+````
+
+> ## **Executive Summary**
+>
+> **Business Problem**  
+> Modern organizations increasingly rely on machine‑learning experimentation to support analytics, forecasting, automation, and decision‑making.  
+> Yet most teams, especially in regulated, security‑sensitive, or offline environments, face a set of persistent challenges:
+>
+> - fragmented ML experimentation workflows  
+> - lack of reproducibility across runs, machines, and users  
+> - difficulty onboarding beginners into MLflow or experiment tracking  
+> - inconsistent logging of metrics, datasets, and artifacts  
+> - no safe way to execute arbitrary user scripts without risking system stability  
+> - limited tooling for offline or air‑gapped environments  
+>
+> Traditional ML experimentation setups often require:
+>
+> - manual MLflow configuration  
+> - command‑line execution  
+> - ad‑hoc logging  
+> - fragile notebook‑based workflows  
+> - inconsistent environment management  
+>
+> These issues lead to **non‑reproducible experiments**, **lost model versions**, **inconsistent metrics**, and **poor governance**, all of which slow down ML delivery and increase operational risk.
+>
+> **Solution Overview**  
+> The **MLflow Runner GUI** provides a **fully local, offline‑capable, deterministic, and transparent machine‑learning execution environment**.  
+> It combines:
+>
+> - a **Qt‑based desktop GUI**  
+> - a **subprocess‑isolated Runner**  
+> - a **strict stdout marker protocol**  
+> - a **local MLflow server** for tracking, artifacts, and model registry  
+>
+> The system allows users to:
+>
+> - upload a dataset and (optionally) a Python script  
+> - configure an MLflow experiment  
+> - run the script in a controlled subprocess  
+> - capture model + metrics via stdout markers  
+> - log everything to MLflow  
+> - inspect results directly in the GUI  
+>
+> The architecture ensures:
+>
+> - **isolation** (subprocess sandboxing)  
+> - **determinism** (marker‑based communication)  
+> - **reproducibility** (MLflow logging + environment capture)  
+> - **extensibility** (custom scripts, datasets, models)  
+>
+> The MLflow Runner GUI is not merely a convenience tool — it is a **miniature MLOps platform**, designed with clarity, transparency, and reproducibility at its core.
+>
+> **Business Impact**
+>
+> The MLflow Runner GUI enables organizations to:
+>
+> - standardize ML experimentation workflows  
+> - ensure **reproducible, auditable ML runs**  
+> - reduce onboarding time for new ML practitioners  
+> - operate in **offline or restricted environments**  
+> - maintain consistent experiment tracking across teams  
+> - version models reliably using the MLflow Model Registry  
+> - reduce operational risk by isolating user code execution  
+>
+> This strengthens governance, accelerates experimentation, and provides a foundation for scalable ML workflows, without requiring cloud infrastructure or complex MLOps stacks.
+>
+> **Consulting Relevance**
+>
+> For consultants, the MLflow Runner GUI demonstrates how to operationalize:
+>
+> - reproducible ML pipelines  
+> - experiment tracking best practices  
+> - model versioning and artifact governance  
+> - offline‑capable ML experimentation  
+> - safe execution of arbitrary user scripts  
+> - transparent, deterministic ML workflows  
+>
+> It is a practical asset for:
+>
+> - ML experimentation workshops  
+> - client demos  
+> - secure analytics environments  
+> - data‑science enablement programs  
+> - teaching MLflow fundamentals  
+> - rapid prototyping and model iteration  
+>
+> The architecture is modular, extensible, and suitable for diverse industries — from finance and healthcare to manufacturing and public sector.
+>
+> **Compliance / ESG / Risk Management**
+>
+> The MLflow Runner GUI supports governance through:
+>
+> - deterministic stdout‑based protocol  
+> - transparent logging of datasets, metrics, and models  
+> - version‑aware model registry integration  
+> - offline‑capable MLflow server  
+> - reproducible environment capture (`conda.yaml`, `requirements.txt`, `MLmodel`)  
+> - safe subprocess isolation for user code  
+>
+> This ensures ML pipelines remain **auditable, explainable, and reproducible**, supporting ESG reporting, model governance, and risk‑aware ML development.
+
+
+#### **📝 Description**
+
+This project simulates the role of an **ML Engineer, MLOps Engineer, or Data Scientist** tasked with delivering a **local, reproducible, offline‑capable ML experimentation platform**.
+
+The goal is to provide a GUI‑driven system that:
+
+- executes arbitrary ML scripts safely  
+- logs all metrics, artifacts, and models to MLflow  
+- ensures reproducibility across runs and machines  
+- supports offline or air‑gapped environments  
+- provides transparency into the entire ML workflow  
+- enables model versioning and artifact governance  
+- lowers the barrier to entry for MLflow adoption  
+
+The system includes:
+
+- a **Qt GUI** for upload, configuration, execution, and results  
+- a **Runner** that manages subprocess execution and stdout parsing  
+- a **strict marker protocol** (`MODEL_READY`, `METRICS_READY`)  
+- a **local MLflow server** for tracking and model registry  
+- a **template script** for out‑of‑the‑box ML experimentation  
+- a **safe execution environment** for user‑provided scripts  
+
+This makes the MLflow Runner GUI ideal for:
+
+- teaching MLflow  
+- rapid prototyping  
+- reproducible research  
+- secure enterprise environments  
+- offline ML experimentation  
+- consulting engagements  
+
+
+#### **📌 Technologies Used**
+
+##### ✔ GUI & Application Layer
+- Qt (PySide6)  
+- Python subprocess orchestration  
+- ConfigLoader, Validators, and structured configuration objects  
+
+##### ✔ ML Experimentation & Logging
+- MLflow Tracking Server  
+- MLflow Model Registry  
+- MLflow Artifact Store  
+- MLflow environment capture (MLmodel, conda.yaml, python_env.yaml)  
+
+##### ✔ Machine Learning Frameworks
+- scikit‑learn  
+- pandas  
+- numpy  
+
+##### ✔ Execution & Isolation
+- Python subprocess  
+- stdout marker protocol  
+- environment variable injection  
+- safe script execution  
+
+##### ✔ Offline & Local Operation
+- local MLflow server  
+- local artifact store  
+- no external dependencies required  
+- fully offline‑capable  
+
+
+#### **🐍 Python Packages Used**
+
+`mlflow`, `pandas`, `numpy`, `scikit-learn`, `PySide6`, `psutil`, `pyarrow`, `json`, `subprocess`, `pydantic`
+
+
+#### **📊 MLflow Runner Logic & Interaction**
+
+##### ✔ GUI Workflow
+- Upload dataset  
+- Upload optional Python script  
+- Configure project, experiment, run name  
+- Configure MLflow URIs  
+- Start run  
+- View logs and results  
+
+##### ✔ Runner Workflow
+- start subprocess  
+- inject environment variables  
+- capture stdout and stderr  
+- detect markers (`MODEL_READY`, `METRICS_READY`)  
+- parse model representation  
+- parse metrics JSON  
+- log everything to MLflow  
+- return structured results to GUI  
+
+##### ✔ Script Workflow
+- load dataset  
+- preprocess data  
+- train model  
+- compute metrics  
+- print markers  
+- print model representation  
+- print metrics JSON  
+
+##### ✔ MLflow Workflow
+- create experiment if missing  
+- start run  
+- log dataset  
+- log metrics  
+- log artifacts  
+- log model  
+- register model version  
+
+
+#### **🚀 Deployment & Research Value**
+
+✔ **Reproducible ML Experiments** — deterministic, logged, versioned  
+✔ **Offline‑Capable** — ideal for secure or air‑gapped environments  
+✔ **Beginner‑Friendly** — GUI abstracts MLflow complexity  
+✔ **Advanced‑Ready** — supports custom scripts and pipelines  
+✔ **Governance‑Ready** — full artifact and environment capture  
+✔ **Consulting‑Grade** — ideal for demos, workshops, and client delivery  
+✔ **Extensible Architecture** — new panels, markers, or ML frameworks can be added  
+
+The MLflow Runner GUI bridges **ML experimentation, reproducibility, and lightweight MLOps**, enabling organizations to run, track, and manage ML experiments with clarity and confidence — all from a single local interface.
+[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
