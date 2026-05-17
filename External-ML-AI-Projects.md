@@ -2335,7 +2335,7 @@ Pynonym bridges **data privacy, deterministic engineering, and reproducible ML w
 
 ---
 
-### 📌 Project 24 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/a18940d48ffa65c5e3c39105464f570c27805ee0/MLflow_Model_GUI/MLflow_Runner_GUI.md)
+### 📌 Project 24 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/6b4fd5b8a0aeb21f98671a55b7ffbcbe1895b1f4/MLflow_Model_GUI/MLflow_Runner_GUI.md)
 
 ````plaintext
 24. "MLflow Runner GUI — Local, Offline‑Capable, Reproducible ML Experimentation Environment"
