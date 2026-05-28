@@ -30,6 +30,7 @@
 23. [Project 22: Digital Twin Telemetry Analyzer GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-22--details)
 24. [Project 23: Customized Data Anonymization Release: Pynonym](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-23--details)  
 25. [Project 24: MLflow Runner GUI — Local, Offline‑Capable, Reproducible ML Experimentation Environment](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-24--details)
+26. [Project 25: Data Anonymizer GUI]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -2561,5 +2562,235 @@ This makes the MLflow Runner GUI ideal for:
 
 The MLflow Runner GUI bridges **ML experimentation, reproducibility, and lightweight MLOps**, enabling organizations to run, track, and manage ML experiments with clarity and confidence — all from a single local interface.
 [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+### 📌 Project 25 – [Details](Data Anonymizer GUI)
+
+```plaintext
+25. "Data Anonymizer GUI"
+```
+
+> ## **Executive Summary**
+>
+> **Business Problem**  
+> Modern organizations increasingly need to **use data without exposing identities**. They must:
+>
+> - comply with GDPR, HIPAA, and internal data‑protection policies  
+> - share data with partners without leaking sensitive information  
+> - enable analytics, prototyping, and ML training on privacy‑preserving datasets  
+> - operate in secure, sometimes air‑gapped environments  
+>
+> Yet most teams face recurring challenges:
+>
+> - ad‑hoc, error‑prone anonymization scripts  
+> - no standardized cleaning and masking workflows  
+> - no reproducible way to generate synthetic datasets  
+> - lack of transparency and auditability of privacy transformations  
+> - reliance on proprietary or cloud‑based tools that cannot be used in restricted environments  
+>
+> These issues lead to **inconsistent privacy guarantees**, **regulatory risk**, and **lost analytical value** because teams either over‑mask data or avoid using it altogether.
+>
+> **Solution Overview**  
+> The **Data Anonymizer GUI** provides a **fully local, offline‑capable, deterministic, and transparent data‑privacy workbench**.  
+> It combines:
+>
+> - a **Qt‑based desktop GUI** (PySide6)  
+> - a **Cleaning Engine** for robust preprocessing  
+> - an **Anonymization Engine** for irreversible masking  
+> - a **Pseudonymization Engine** with deterministic token mapping  
+> - an **SDV‑based Synthetic Engine** (CTGAN) for high‑quality synthetic data  
+> - a **central Logs tab** for full auditability  
+>
+> The system allows users to:
+>
+> - load a CSV dataset  
+> - clean it using configurable rules  
+> - anonymize direct identifiers via masking  
+> - pseudonymize quasi‑identifiers via reversible tokens  
+> - train a local SDV CTGAN model and generate synthetic data  
+> - preview and save outputs at each stage  
+> - inspect a complete log of all operations  
+>
+> The architecture ensures:
+>
+> - **strict separation** between GUI and transformation engines  
+> - **deterministic, auditable transformations**  
+> - **offline‑only operation** (no cloud, no external APIs)  
+> - **extensibility** (new privacy modules can be added cleanly)  
+>
+> The Data Anonymizer GUI is not just a convenience tool — it is a **miniature data‑privacy platform**, designed with clarity, transparency, and reproducibility at its core.
+>
+> **Business Impact**
+>
+> The Data Anonymizer GUI enables organizations to:
+>
+> - standardize data‑cleaning and anonymization workflows  
+> - generate **reusable, privacy‑preserving datasets** (anonymized, pseudonymized, synthetic)  
+> - reduce regulatory and compliance risk through deterministic, logged transformations  
+> - operate in **offline, secure, or air‑gapped environments**  
+> - support analytics and ML teams with safe, high‑utility data  
+> - create synthetic datasets for demos, PoCs, and experimentation without touching real identities  
+>
+> This strengthens governance, unlocks safe data reuse, and provides a practical foundation for privacy‑aware analytics and ML — without relying on proprietary cloud services.
+>
+> **Consulting Relevance**
+>
+> For consultants, the Data Anonymizer GUI demonstrates how to operationalize:
+>
+> - privacy‑by‑design data pipelines  
+> - standardized anonymization and pseudonymization strategies  
+> - synthetic data generation using open‑source SDV (CTGAN)  
+> - offline‑capable privacy tooling for regulated industries  
+> - transparent, auditable data‑transformation workflows  
+>
+> It is a practical asset for:
+>
+> - data‑privacy and governance engagements  
+> - secure analytics and ML enablement projects  
+> - synthetic data PoCs and workshops  
+> - teaching anonymization, pseudonymization, and synthetic data concepts  
+> - building internal privacy toolkits for clients  
+>
+> The architecture is modular, extensible, and applicable across domains — from healthcare and finance to public sector, manufacturing, and telecom.
+>
+> **Compliance / ESG / Risk Management**
+>
+> The Data Anonymizer GUI supports governance and risk management through:
+>
+> - deterministic cleaning, masking, and tokenization rules  
+> - clear separation between anonymization (irreversible) and pseudonymization (reversible)  
+> - structured storage of mapping tables for controlled re‑identification (where legally allowed)  
+> - fully local SDV‑based synthetic generation (no data leaves the environment)  
+> - comprehensive logging of all operations in the Logs tab  
+> - reproducible outputs (cleaned, anonymized, pseudonymized, synthetic datasets)  
+>
+> This ensures privacy workflows remain **auditable, explainable, and reproducible**, supporting regulatory compliance, ESG reporting, and risk‑aware data usage.
+
+
+#### **📝 Description**
+
+This project simulates the role of a **Data Privacy Engineer, Data Engineer, or ML Engineer** tasked with delivering a **local, offline‑capable, end‑to‑end data‑anonymization and synthetic‑data platform**.
+
+The goal is to provide a GUI‑driven system that:
+
+- cleans raw tabular datasets in a deterministic way  
+- anonymizes sensitive fields via irreversible masking  
+- pseudonymizes fields via deterministic tokenization with mapping tables  
+- generates synthetic datasets using SDV’s CTGAN model  
+- keeps all processing strictly local and offline  
+- logs every step for auditability and compliance  
+- remains understandable and usable by non‑programmers  
+- is architected to be extensible (e.g., differential privacy, k‑anonymity scoring)  
+- replaces proprietary synthetic engines (e.g., MOSTLY AI) with open‑source SDV  
+
+ The system includes:
+
+ - a **PySide6 GUI** with five tabs: Data Cleaning, Anonymization, Pseudonymization, Synthetic Data, Logs  
+ - a **Cleaning Engine** that handles duplicates, missing values, type normalization, and outliers  
+ - an **Anonymization Engine** that applies irreversible masking patterns to direct identifiers  
+ - a **Pseudonymization Engine** that generates deterministic tokens (e.g., `PSE-123456`) and mapping tables  
+ - an **SDV CTGAN‑based Synthetic Engine** that trains locally and samples synthetic rows  
+ - a **Logging Manager** that streams all events into the Logs tab and optionally to disk  
+ - a **Config Loader** that manages default paths and behavior  
+
+ This makes the Data Anonymizer GUI ideal for:
+
+ - privacy‑aware analytics and ML prototyping  
+ - generating safe demo and training datasets  
+ - teaching anonymization, pseudonymization, and synthetic data  
+ - secure enterprise environments where cloud tools are not allowed  
+ - consulting engagements focused on data privacy and governance  
+
+
+#### **📌 Technologies Used**
+
+##### ✔ GUI & Application Layer
+- **PySide6 (Qt)** — tab‑based desktop GUI  
+- **Python 3.12** — core runtime  
+- Structured modules for tabs (Cleaning, Anonymization, Pseudonymization, Synthetic, Logs)  
+- Config loader and simple configuration objects  
+
+##### ✔ Data Processing & Privacy Engines
+- **pandas** — tabular data handling  
+- **numpy** — numerical operations  
+- Custom **Cleaning Engine** (duplicates, missing values, types, outliers)  
+- Custom **Anonymization Engine** (masking rules)  
+- Custom **Pseudonymization Engine** (token generation + mapping tables)  
+
+##### ✔ Synthetic Data Generation
+- **SDV (Synthetic Data Vault)**  
+- **CTGANSynthesizer** for tabular synthetic data  
+- **rdt**, **copulas** (SDV dependencies)  
+
+##### ✔ Logging & Traceability
+- Python `logging`  
+- Central **Logging Manager**  
+- GUI Logs tab with filtering (INFO / WARNING / ERROR, module filters)  
+
+##### ✔ Offline & Local Operation
+- No external APIs  
+- No cloud services  
+- All data and models remain on disk  
+- Fully offline‑capable by design  
+
+
+#### **🐍 Python Packages Used**
+
+`pandas`, `numpy`, `PySide6`, `sdv`, `rdt`, `copulas`, `logging`, `pathlib`, `json`, `typing`  
+(plus standard library modules for filesystem, datetime, and configuration handling)
+
+
+#### **📊 Data Anonymizer GUI Logic & Interaction**
+
+##### ✔ GUI Workflow
+- Select input CSV dataset  
+- Inspect raw / cleaned preview  
+- Configure cleaning options (duplicates, missing values, types, outliers)  
+- Run cleaning and save cleaned dataset  
+- Choose privacy operation: Anonymization, Pseudonymization, Synthetic Data  
+- Preview and save each resulting dataset  
+- Inspect Logs tab for a full audit trail  
+
+##### ✔ Cleaning Workflow
+- Load dataset into pandas DataFrame  
+- Apply deterministic cleaning rules  
+- Log operations (rows removed, missing values handled, outliers clipped)  
+- Return cleaned DataFrame to GUI for preview and saving  
+
+##### ✔ Anonymization Workflow
+- Receive cleaned DataFrame  
+- Apply masking rules to selected fields (e.g., name, age, gender, income, state, marital_status, education)  
+- Ensure transformations are irreversible  
+- Log anonymization summary  
+- Return anonymized DataFrame for preview and saving  
+
+##### ✔ Pseudonymization Workflow
+- Receive cleaned DataFrame  
+- Generate deterministic tokens for selected fields  
+- Maintain a mapping table (original → token)  
+- Log pseudonymization summary  
+- Return pseudonymized DataFrame and mapping table for saving  
+
+##### ✔ Synthetic Data Workflow (SDV)
+- Receive cleaned DataFrame  
+- Infer metadata (column types, constraints)  
+- Train CTGAN model locally  
+- Sample synthetic rows  
+- Log training and generation steps  
+- Return synthetic DataFrame for preview and saving  
+
+
+#### **🚀 Deployment & Research Value**
+
+✔ **Reproducible Privacy Pipelines** — deterministic cleaning, masking, tokenization, and synthetic generation  
+✔ **Offline‑Capable** — ideal for secure, regulated, or air‑gapped environments  
+✔ **Beginner‑Friendly** — GUI abstracts pandas, SDV, and privacy logic  
+✔ **Advanced‑Ready** — architecture supports new engines (e.g., DP‑CTGAN, k‑anonymity scoring)  
+✔ **Governance‑Ready** — logs, mapping tables, and structured outputs support audits and compliance reviews  
+✔ **Consulting‑Grade** — ideal for privacy workshops, client demos, and internal tooling in data‑sensitive industries  
+✔ **Extensible Architecture** — new tabs, engines, and privacy metrics can be added without redesigning the system  
+
+The Data Anonymizer GUI bridges **data privacy, analytics enablement, and synthetic data generation**, enabling organizations to work with sensitive data safely, transparently, and reproducibly — all from a single local interface. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
