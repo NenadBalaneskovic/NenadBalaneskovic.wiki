@@ -2565,7 +2565,7 @@ The MLflow Runner GUI bridges **ML experimentation, reproducibility, and lightwe
 
 ---
 
-### 📌 Project 25 – [Details](Data Anonymizer GUI)
+### 📌 Project 25 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ea1a3089b8ab60fc26fe9b512c215849f6ba6c64/Mostlyai_Dataset_Pipeline/Data_Anonymizer_GUI.md)
 
 ```plaintext
 25. "Data Anonymizer GUI"
