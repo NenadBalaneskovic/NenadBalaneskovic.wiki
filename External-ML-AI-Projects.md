@@ -31,6 +31,7 @@
 24. [Project 23: Customized Data Anonymization Release: Pynonym](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-23--details)  
 25. [Project 24: MLflow Runner GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-24--details)
 26. [Project 25: Data Anonymizer GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-25--details)
+27. [Project 26: SQL‑Boosting via Neo4j – A Study](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-25--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -2795,7 +2796,7 @@ The Data Anonymizer GUI bridges **data privacy, analytics enablement, and synthe
 
 ---
 
-### 📌 Project 26 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ea1a3089b8ab60fc26fe9b512c215849f6ba6c64/Mostlyai_Dataset_Pipeline/Data_Anonymizer_GUI.md) 
+### 📌 Project 26 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ab254250e1086e4dd5c193740a8c171b04d25034/PostgreNeo4j_Project/PostgreSQLNeo4j_Study.md) 
 
 ```plaintext
 26. "SQL‑Boosting via Neo4j – A Study (with PostgreSQL, DuckDB & Python)"
