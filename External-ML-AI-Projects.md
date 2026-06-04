@@ -2794,3 +2794,242 @@ The goal is to provide a GUI‑driven system that:
 The Data Anonymizer GUI bridges **data privacy, analytics enablement, and synthetic data generation**, enabling organizations to work with sensitive data safely, transparently, and reproducibly — all from a single local interface. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
+
+### 📌 Project 26 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ea1a3089b8ab60fc26fe9b512c215849f6ba6c64/Mostlyai_Dataset_Pipeline/Data_Anonymizer_GUI.md) 
+
+```plaintext
+26. "SQL‑Boosting via Neo4j – A Study (with PostgreSQL, DuckDB & Python)"
+```
+
+> ## **Executive Summary**
+>
+> **Business Problem**  
+> Modern data platforms must operate under continuous schema drift while maintaining performance, transparency, and governance. They must:
+>
+> - ingest and transform data across evolving schemas  
+> - maintain stable OLTP performance despite frequent DDL changes  
+> - provide lineage and impact analysis for governance  
+> - support both transactional and analytical workloads  
+> - avoid operational degradation caused by bloat, dead tuples, and VACUUM pressure  
+>
+> Yet most teams struggle with:
+>
+> - brittle SQL migrations and implicit schema history  
+> - unpredictable performance after repeated ALTER TABLE operations  
+> - lack of lineage visibility across schema versions  
+> - difficulty debugging downstream breakages  
+> - monolithic architectures where PostgreSQL carries too much responsibility  
+>
+> These issues lead to **performance instability**, **operational overhead**, **governance blind spots**, and **increased migration risk**.
+>
+> **Solution Overview**  
+> Project 26 introduces a **modular, evolution‑aware architecture** combining:
+>
+> - **PostgreSQL** for transactional storage  
+> - **DuckDB** for analytical acceleration  
+> - **Neo4j** for schema and lineage metadata  
+> - **Python** for orchestration, metrics, and reproducibility  
+>
+> The system externalizes schema evolution into Neo4j, enabling:
+>
+> - explicit versioning of tables and columns  
+> - lineage tracking (ADD, DROP, RENAME, ALTER TYPE)  
+> - impact analysis for downstream queries  
+> - stable PostgreSQL performance under schema drift  
+> - predictable analytical workloads via DuckDB  
+> - transparent, queryable metadata  
+>
+> **Business Impact**  
+> This architecture enables organizations to:
+>
+> - maintain **predictable performance** even under frequent schema changes  
+> - reduce operational risk by externalizing metadata  
+> - accelerate analytics with DuckDB while keeping PostgreSQL clean  
+> - improve governance through explicit lineage and versioning  
+> - simplify migrations and reduce debugging time  
+> - support both OLTP and OLAP workloads without architectural conflict  
+>
+> **Consulting Relevance**  
+> Project 26 demonstrates how to operationalize:
+>
+> - schema‑drift‑aware architectures  
+> - lineage‑driven governance  
+> - hybrid relational + graph metadata systems  
+> - analytical acceleration via DuckDB  
+> - reproducible, Python‑orchestrated pipelines  
+>
+> It is directly applicable to modernization projects, governance initiatives, performance troubleshooting, and analytics‑enablement programs.
+>
+> **Compliance / ESG / Risk Management**  
+> The architecture supports governance through:
+>
+> - explicit schema versioning  
+> - traceable lineage across all schema changes  
+> - reproducible DDL operations  
+> - transparent metadata for audits  
+> - stable performance under regulatory‑driven schema evolution  
+> - clear impact analysis for downstream systems  
+>
+> This ensures schema evolution becomes **auditable, explainable, and predictable**, supporting ESG reporting, compliance, and risk‑aware data operations.
+
+#### 📝 **Description**
+
+Project 26 simulates the role of a **Data Engineer, Platform Architect, or Analytics Engineer** tasked with designing a **modular, evolution‑aware data architecture** that remains stable under continuous schema drift.
+
+The goal is to build a system that:
+
+- ingests data across multiple schema versions (T1–T5)  
+- applies DDL changes reproducibly  
+- measures performance, storage, and health metrics  
+- externalizes schema evolution into Neo4j  
+- accelerates analytics with DuckDB  
+- keeps PostgreSQL clean and stable  
+- provides full lineage and impact analysis  
+- remains fully orchestrated and reproducible in Python  
+
+The system includes:
+
+- **Pipeline A** → PostgreSQL‑only  
+- **Pipeline B** → PostgreSQL + Neo4j  
+- **Pipeline C** → PostgreSQL + Neo4j + DuckDB (analytical companion)  
+- **Schema Evolution Engine** → defines T1–T5  
+- **Metrics Engine** → collects storage, latency, and health metrics  
+- **Lineage Graph Engine** → registers schema versions in Neo4j  
+- **Analytical Engine** → executes analytical queries in DuckDB  
+- **Visualization Layer** → generates plots for comparison  
+
+This makes Project 26 ideal for:
+
+- platform modernization  
+- schema‑drift research  
+- lineage and governance workshops  
+- performance engineering  
+- hybrid database architecture design  
+- teaching relational vs. graph metadata concepts  
+
+#### 📌 **Technologies Used**
+
+##### ✔ Relational & Analytical Engines
+
+- **PostgreSQL** — transactional storage, DDL operations  
+- **DuckDB** — analytical acceleration, columnar execution  
+- **Neo4j** — schema & lineage graph  
+
+##### ✔ Orchestration & Experimentation
+
+- **Python 3.12**  
+- Jupyter notebooks for reproducible experiments  
+- Custom modules for pipelines, metrics, lineage, and schema evolution  
+
+### ✔ Data Processing & Metrics
+
+- `psycopg2` / `sqlalchemy` — PostgreSQL connectivity  
+- Neo4j Python driver — graph operations  
+- `duckdb` — analytical execution  
+- `pandas`, `numpy` — data handling  
+- `matplotlib`, `seaborn` — visualization  
+
+### ✔ Logging & Traceability
+
+- Python `logging`  
+- Structured experiment logs  
+- Versioned metric outputs  
+
+##### ✔ Offline & Local Operation
+
+- No cloud dependencies  
+- All engines run locally  
+- Fully reproducible environment  
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Pipeline A — PostgreSQL‑Only
+
+- Applies DDL directly  
+- Stores schema implicitly  
+- Suffers from bloat, dead tuples, VACUUM pressure  
+- Performance degrades across T1–T5  
+
+##### ✔ Pipeline B — PostgreSQL + Neo4j
+
+- PostgreSQL stores only *current* schema  
+- Neo4j stores schema versions, columns, and lineage  
+- PostgreSQL remains stable  
+- Schema drift becomes explicit and queryable  
+
+##### ✔ Pipeline C — PostgreSQL + Neo4j + DuckDB
+
+- DuckDB accelerates analytical workloads  
+- PostgreSQL handles OLTP  
+- Neo4j handles metadata  
+- Python orchestrates all components  
+
+This separation of concerns is the foundation of the system.
+
+#### 📊 **Schema Evolution Logic**
+
+The schema evolves across five versions:
+
+- **T1** → baseline  
+- **T2** → enrichment  
+- **T3** → rename + JSONB introduction  
+- **T4** → advanced attributes  
+- **T5** → normalization + activity fields  
+
+Each version is:
+
+- applied to PostgreSQL  
+- registered in Neo4j  
+- measured for performance and storage impact  
+
+#### 📈 **Metrics & Observations**
+
+##### ✔ Storage Growth  
+Pipeline A grows rapidly due to MVCC churn.  
+Pipeline B remains compact.
+
+##### ✔ Index Size  
+Pipeline A suffers fragmentation.  
+Pipeline B remains stable.
+
+##### ✔ Dead Tuples  
+Pipeline A accumulates hundreds of thousands.  
+Pipeline B remains near zero.
+
+##### ✔ Insert Latency  
+Pipeline A becomes volatile.  
+Pipeline B remains predictable.
+
+##### ✔ Query Latency  
+Pipeline A degrades significantly.  
+Pipeline B stays stable.
+
+##### ✔ Schema‑Change Duration  
+Both pipelines show similar raw DDL time,  
+but Pipeline A suffers downstream degradation.
+
+#### 🧩 **Lineage & Impact Analysis**
+
+Neo4j enables:
+
+- rename‑chain tracing  
+- version‑to‑version comparisons  
+- stable‑field detection  
+- impact analysis for downstream queries  
+- schema‑drift visualization  
+
+This is impossible in PostgreSQL alone.
+
+#### 🚀 **Deployment & Research Value**
+
+✔ Evolution‑aware architecture  
+✔ Reproducible experiments  
+✔ Hybrid relational + graph metadata system  
+✔ Analytical acceleration via DuckDB  
+✔ Governance‑ready lineage graph  
+✔ Modular, extensible design  
+
+Project 26 bridges **OLTP, OLAP, and metadata governance** into a unified, modern architecture. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
