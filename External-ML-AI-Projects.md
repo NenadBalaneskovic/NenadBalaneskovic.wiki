@@ -32,6 +32,7 @@
 25. [Project 24: MLflow Runner GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-24--details)
 26. [Project 25: Data Anonymizer GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-25--details)
 27. [Project 26: SQL‑Boosting via Neo4j – A Study](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-26--details)
+28. [Project 27: Fractional Quantum Dynamics, QRNG, QKD, Fuzzy Control & PQC](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-26--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -3034,7 +3035,7 @@ Project 26 bridges **OLTP, OLAP, and metadata governance** into a unified, moder
 
 ---
 
-### 📌 Project 27 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ab254250e1086e4dd5c193740a8c171b04d25034/PostgreNeo4j_Project/PostgreSQLNeo4j_Study.md)
+### 📌 Project 27 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/5b1839b29c5a318704a5e6311ff5ef0cd5ba449f/QuantumRNG_Study/Quantum_RNG_Study_md_Report/project27_report.md)
 
 ```plaintext
 27. "Fractional Quantum Dynamics as a Cryptographic Primitive – A Study (QRNG, QKD, Fuzzy Control & PQC)"
