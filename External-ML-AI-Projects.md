@@ -3034,3 +3034,237 @@ Project 26 bridges **OLTP, OLAP, and metadata governance** into a unified, moder
 
 ---
 
+### 📌 Project 27 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ab254250e1086e4dd5c193740a8c171b04d25034/PostgreNeo4j_Project/PostgreSQLNeo4j_Study.md)
+
+```plaintext
+27. "Fractional Quantum Dynamics as a Cryptographic Primitive – A Study (QRNG, QKD, Fuzzy Control & PQC)"
+```
+
+>## **Executive Summary**
+>
+>### **Quantum‑Era Business Problem**  
+>Modern secure communication systems face a convergence of challenges:
+>
+>- rising quantum‑enabled threats  
+>- unpredictable noise in quantum channels  
+>- non‑Markovian error patterns that break classical QEC assumptions  
+>- entropy shortages in real‑world QRNG implementations  
+>- difficulty detecting sophisticated eavesdropping  
+>- need for hybrid architectures that combine quantum security with post‑quantum cryptography  
+>
+>Current QKD and QRNG systems rely on:
+>
+>- fixed Hamiltonians  
+>- periodic Bloch trajectories  
+>- Markovian noise models  
+>- classical randomness sources  
+>- rigid QEC pipelines  
+>
+>These constraints limit entropy, reduce robustness, and expose systems to advanced attacks.
+>
+>### **Solution Overview**  
+>Project 27 introduces a **new cryptographic primitive** based on *fractional quantum dynamics*:
+>
+> **Fractional Schrödinger evolution + PRNG‑driven fractional orders + fuzzy adaptive control + QEC + PQC**
+>
+>The architecture integrates:
+>
+>- **Fractional Schrödinger dynamics**  
+>  - nonlinear time scaling  
+>  - temporal nonlocality  
+>  - memory‑driven entropy amplification  
+>
+>- **PRNG‑modulated fractional orders αₖ**  
+>  - unpredictable Bloch trajectories  
+>  - reproducible synchronization between Alice & Bob  
+>  - cryptographically meaningful sensitivity  
+>
+>- **Fractional‑controlled QKD**  
+>  - encoding via fractional evolution  
+>  - decoding via inverse fractional propagators  
+>  - eavesdropping detection via trajectory disruption  
+>
+>- **Fuzzy logic controller**  
+>  - adaptive αₖ distributions  
+>  - noise‑aware measurement strategies  
+>  - soft‑decision QEC tuning  
+>
+>- **Classical QEC + privacy amplification**  
+>  - Hamming / LDPC reconciliation  
+>  - SHA3‑256 compression  
+>
+>- **Post‑quantum cryptography (AES‑256, Kyber)**  
+>  - fractional‑QKD key becomes PQC session key  
+>  - hybrid quantum‑classical security  
+>
+>### **Business Impact**
+>
+>This architecture enables organizations to:
+>
+>- generate **high‑entropy quantum randomness** without external noise sources  
+>- deploy **robust QKD** that adapts to channel conditions  
+>- detect eavesdropping through **fractional‑trajectory deviation**  
+>- integrate **post‑quantum cryptography** seamlessly  
+>- reduce operational risk through fuzzy‑adaptive QEC  
+>- future‑proof communication pipelines against quantum adversaries  
+>
+>### **Consulting Relevance**
+>
+>Project 27 operationalizes:
+>
+>- entropy‑amplifying fractional dynamics  
+>- hybrid quantum–classical cryptographic stacks  
+>- fuzzy‑adaptive control for noisy quantum channels  
+>- reproducible quantum experiments in Python  
+>- PQC integration for long‑term security  
+>
+>It is directly applicable to:
+>
+>- quantum‑security modernization  
+>- QRNG/QKD prototyping  
+>- secure communication architecture design  
+>- research programs in quantum information science  
+>- cybersecurity consulting for regulated industries  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>The architecture supports:
+>
+>- auditable randomness generation  
+>- explainable QKD behavior  
+>- reproducible fractional‑order sequences  
+>- transparent QEC reconciliation  
+>- PQC‑aligned long‑term confidentiality  
+>
+>Fractional dynamics makes entropy generation **traceable, explainable, and robust**, supporting compliance‑driven secure communication.
+
+#### 📝 **Description**
+
+Project 27 simulates the role of a **Quantum Security Architect** tasked with designing a **hybrid quantum–classical cryptographic pipeline** powered by fractional quantum dynamics.
+
+The system integrates:
+
+- **Fractional Schrödinger evolution** (Caputo derivative, Mittag–Leffler propagator)  
+- **PRNG‑driven fractional orders αₖ ∈ [1,2]**  
+- **Bloch‑sphere fractional trajectories**  
+- **QRNG bit extraction**  
+- **Fractional‑controlled QKD**  
+- **Fuzzy logic controller**  
+- **QEC reconciliation**  
+- **Privacy amplification**  
+- **Post‑quantum encryption (AES‑256, Kyber)**  
+
+The pipeline is fully orchestrated in Python and designed for reproducible scientific experimentation.
+
+#### **Core Components**
+
+##### **1. Fractional Dynamics Engine**
+- Implements fractional Schrödinger equation  
+- Uses Caputo derivative and Mittag–Leffler propagator  
+- Generates rotation angles  
+  $\theta(\alpha_k)=\frac{\omega}{2}\frac{(\Delta t)^{\alpha_k}}{\Gamma(\alpha_k+1)}$
+- Produces smooth but unpredictable Bloch trajectories  
+- Serves as the entropy engine for QRNG and QKD  
+
+##### **2. PRNG‑Driven Fractional Orders**
+- Seeded PRNG generates αₖ ∈ [1,2]  
+- Alice and Bob synchronize without transmitting αₖ  
+- Small changes in αₖ → large changes in trajectory  
+- Cryptographically meaningful sensitivity  
+
+##### **3. Fractional‑Controlled QKD**
+- Alice encodes bits via fractional evolution  
+- Bob decodes via inverse propagators  
+- Eavesdropping disrupts trajectory → high QBER  
+- Supports test rounds, sifting, and reconciliation  
+
+##### **4. Fuzzy Logic Controller**
+- Adapts αₖ distribution  
+- Adjusts measurement basis  
+- Tunes QEC strength  
+- Handles non‑Markovian noise patterns  
+
+##### **5. QEC & Privacy Amplification**
+- Hamming / LDPC reconciliation  
+- Syndrome exchange  
+- SHA3‑256 compression  
+- Produces final shared key K  
+
+##### **6. Post‑Quantum Encryption Layer**
+- K → AES‑256 session key  
+- or K → Kyber key‑wrapping key  
+- Hybrid quantum–classical secure communication  
+
+### 📌 **Technologies Used**
+
+#### ✔ Quantum Simulation & Fractional Dynamics
+- **NumPy, SciPy, mpmath** — Gamma, Mittag–Leffler, fractional calculus  
+- **QuTiP** — qubit evolution, Bloch sphere  
+- **Numba** — accelerated iterative evolution  
+
+#### ✔ Fuzzy Logic & Adaptive Control
+- **scikit‑fuzzy** — membership functions, inference engine  
+
+#### ✔ QRNG / QKD / QEC
+- **Python PRNG** — seeded αₖ generation  
+- **pyldpc / custom Hamming** — reconciliation  
+- **hashlib** — SHA3‑256 privacy amplification  
+
+#### ✔ Post‑Quantum Cryptography
+- **pqcrypto** — Dilithium, Falcon, Kyber  
+- **pycryptodome / cryptography** — AES‑256, HKDF  
+
+#### ✔ Experimentation & Visualization
+- **JupyterLab**  
+- **matplotlib, seaborn, plotly**  
+
+### 🧠 **Architecture Overview**
+
+#### ✔ Fractional Dynamics Layer
+- Nonlinear time scaling  
+- Temporal nonlocality  
+- Memory‑driven entropy amplification  
+
+#### ✔ QRNG Layer
+- Fractional Bloch trajectories  
+- Measurement → raw bitstrings  
+- High Shannon & collision entropy  
+
+#### ✔ QKD Layer
+- Fractional encoding  
+- Inverse decoding  
+- Eavesdropping detection via QBER  
+
+#### ✔ Fuzzy‑Adaptive QEC Layer
+- Noise‑aware correction  
+- Soft‑decision decoding  
+- Dynamic protocol tuning  
+
+#### ✔ PQC Layer
+- AES‑256 or Kyber encryption  
+- Hybrid quantum–classical security  
+
+### 📊 **Fractional Dynamics Observations**
+
+- Rotation angles suppressed by both \((\Delta t)^\alpha\) and \(\Gamma(\alpha+1)\)  
+- Bloch trajectories smooth but unpredictable  
+- x‑component stable, y/z drift non‑periodic  
+- Raw bitstrings show high entropy  
+- Autocorrelation ≈ 0.02  
+- Shannon entropy ≈ 0.99  
+- Min‑entropy ≈ 0.86  
+
+### 🚀 **Deployment & Research Value**
+
+✔ Novel cryptographic primitive  
+✔ High‑entropy QRNG  
+✔ Fractional‑controlled QKD  
+✔ Fuzzy‑adaptive QEC  
+✔ PQC integration  
+✔ Fully reproducible Python pipeline  
+✔ Research‑grade architecture for quantum security  
+
+Project 27 bridges **fractional quantum mechanics, fuzzy control, QKD, QEC, and post‑quantum cryptography** into a unified, modern cryptographic stack. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
