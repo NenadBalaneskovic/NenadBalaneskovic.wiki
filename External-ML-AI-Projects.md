@@ -3035,7 +3035,7 @@ Project 26 bridges **OLTP, OLAP, and metadata governance** into a unified, moder
 
 ---
 
-### 📌 Project 27 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/5b1839b29c5a318704a5e6311ff5ef0cd5ba449f/QuantumRNG_Study/Quantum_RNG_Study_md_Report/project27_report.md)
+### 📌 Project 27 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/b319750a7ad82b5bc93d6a6aec76543a4e956ced/QuantumRNG_Study/Quantum_RNG_Study_md_Report/project27_report.md)
 
 ```plaintext
 27. "Fractional Quantum Dynamics as a Cryptographic Primitive – A Study (QRNG, QKD, Fuzzy Control & PQC)"
