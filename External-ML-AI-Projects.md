@@ -3534,6 +3534,6 @@ The GUI provides a clean workflow while the system handles complexity.
 ✔ Structured workspace for audits  
 ✔ Enterprise‑ready testing architecture  
 
-Project 28 molds **code analysis, inference, test generation, execution, and visualization** into a unified, modern software‑quality stack.
+Project 28 molds **code analysis, inference, test generation, execution, and visualization** into a unified, modern software‑quality stack. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
