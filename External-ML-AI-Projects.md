@@ -3269,3 +3269,270 @@ Project 27 bridges **fractional quantum mechanics, fuzzy control, QKD, QEC, and 
 
 ---
 
+### 📌 **Project 28 – PyTester GUI** - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/dd229e37a53c66389ed5e1f82f568bd5aad0e3c0/PyTesterGUI/project28.md)
+
+```plaintext
+28. "PyTester GUI – Deterministic Code Analysis, Automated Test Generation, Coverage Visualization & Reproducible Execution Pipeline"
+```
+
+># **Executive Summary**
+>
+>### **Modern Software Quality Problem**
+>
+>Organizations increasingly rely on Python for:
+>
+>- data science  
+>- analytics  
+>- automation  
+>- scientific computing  
+>- backend services  
+>
+>Yet Python’s flexibility introduces structural risks:
+>
+>- missing type annotations  
+>- inconsistent docstrings  
+>- implicit behaviors  
+>- silent failures  
+>- untested modules  
+>- unpredictable runtime side effects  
+>- low or misleading coverage  
+>
+>Traditional testing workflows depend on:
+>
+>- manual test writing  
+>- ad‑hoc inspection  
+>- inconsistent developer discipline  
+>- non‑reproducible environments  
+>- opaque execution logs  
+>
+>This leads to:
+>
+>- fragile pipelines  
+>- regressions  
+>- poor maintainability  
+>- compliance gaps  
+>- operational risk  
+>
+>### **Solution Overview**
+>
+>**Project 28 introduces PyTester GUI**, a fully orchestrated, deterministic, reproducible testing environment that automates:
+>
+>- **code inspection**  
+>- **AST extraction**  
+>- **static + semantic + dynamic inference**  
+>- **schema generation**  
+>- **automated test suite creation**  
+>- **pytest execution**  
+>- **coverage analysis**  
+>- **visualization of results**  
+>
+>The architecture integrates:
+>
+>- **AST‑driven structural analysis**  
+>- **type inference (static + semantic + dynamic)**  
+>- **test generation (smoke, type, boundary, property, docstring)**  
+>- **pytest + coverage execution**  
+>- **PNG‑based deterministic visualization**  
+>- **GUI‑driven orchestration**  
+>- **workspace‑based reproducibility**
+>
+>### **Business Impact**
+>
+>PyTester GUI enables organizations to:
+>
+>- bootstrap **complete test suites** for legacy Python code  
+>- enforce **structural consistency** across modules  
+>- detect missing annotations, docstrings, and unsafe patterns  
+>- visualize **coverage**, **durations**, **failures**, and **execution results**  
+>- reduce QA overhead through **automated test generation**  
+>- improve maintainability and reduce regression risk  
+>- support compliance through **auditable, reproducible artifacts**  
+>- integrate deterministic testing into CI/CD pipelines  
+>
+>### **Consulting Relevance**
+>
+>Project 28 operationalizes:
+>
+>- deterministic code analysis  
+>- reproducible testing pipelines  
+>- automated test generation  
+>- GUI‑driven developer workflows  
+>- coverage‑aware quality assurance  
+>- structured workspace management  
+>
+>It is directly applicable to:
+>
+>- enterprise Python modernization  
+>- QA automation  
+>- code auditing  
+>- reproducible scientific workflows  
+>- regulated industries requiring traceable testing  
+>- onboarding teams to consistent testing standards  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>PyTester supports:
+>
+>- **auditable test artifacts**  
+>- **transparent inference results**  
+>- **explainable test generation logic**  
+>- **reproducible execution environments**  
+>- **coverage‑based risk assessment**  
+>- **structured workspace for long‑term retention**
+>
+>The deterministic pipeline ensures that testing outcomes are **traceable, explainable, and reproducible**, supporting compliance‑driven software >development.
+
+#### 📝 **Description**
+
+Project 28 simulates the role of a **Software Quality Architect** tasked with designing a **deterministic, GUI‑driven testing ecosystem** for Python codebases of varying quality.
+
+The system integrates:
+
+- **AST inspection**  
+- **docstring extraction**  
+- **annotation extraction**  
+- **static analysis**  
+- **semantic analysis**  
+- **dynamic probing**  
+- **type fusion**  
+- **schema building**  
+- **test generation**  
+- **pytest execution**  
+- **coverage analysis**  
+- **PNG visualization**  
+- **workspace‑based reproducibility**
+
+The pipeline is fully orchestrated in Python and designed for deterministic, reproducible software quality assurance.
+
+#### **Core Components**
+
+##### **1. AST & Structural Analysis Layer**
+- Extracts classes, methods, functions  
+- Parses docstrings and annotations  
+- Builds structural registry  
+- Detects missing documentation  
+- Identifies unsafe patterns  
+
+##### **2. Inference Engine**
+- **Static analysis**: type hints, signatures, return types  
+- **Semantic analysis**: intent inference from names + docstrings  
+- **Dynamic probe**: safe runtime observation  
+- **Type fusion**: merges all signals  
+- **Schema builder**: canonical representation of module behavior  
+
+##### **3. Automated Test Generation**
+PyTester generates:
+
+- **Smoke tests**  
+- **Type tests**  
+- **Boundary tests**  
+- **Property tests**  
+- **Docstring tests**
+
+All tests are deterministic, safe, and reproducible.
+
+##### **4. Execution Layer**
+- Runs pytest  
+- Computes coverage  
+- Captures logs  
+- Produces unified JSON + XML reports  
+- Stores artifacts in workspace  
+
+##### **5. Visualization Layer**
+Generates deterministic PNGs:
+
+- execution results  
+- coverage by file  
+- duration plots  
+- failure distributions  
+
+All plots are saved to `workspace/plots/`.
+
+##### **6. GUI Orchestration Layer**
+Panels:
+
+- Upload  
+- Inspection  
+- Inference  
+- Test Generation  
+- Execution  
+- Results  
+
+The GUI provides a clean workflow while the system handles complexity.
+
+#### 📌 **Technologies Used**
+
+##### ✔ Code Analysis & Inference
+- **astroid**, **parso** — AST parsing  
+- **Python introspection** — dynamic probing  
+- **custom inference engine** — static + semantic + dynamic fusion  
+
+##### ✔ Test Generation
+- **pytest**  
+- **pytest‑cov**  
+- **pytest‑json‑report**  
+
+##### ✔ Visualization
+- **matplotlib (Agg backend)**  
+- **seaborn**  
+
+##### ✔ GUI Framework
+- **PyQt5**  
+
+##### ✔ Workspace & Logging
+- **pathlib**  
+- **rich**  
+- **PyYAML**  
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Structural Analysis Layer
+- AST extraction  
+- docstring + annotation parsing  
+- symbol registry  
+
+##### ✔ Inference Layer
+- static + semantic + dynamic analysis  
+- type fusion  
+- schema generation  
+
+##### ✔ Test Generation Layer
+- deterministic pytest suite creation  
+- template‑based rendering  
+
+##### ✔ Execution Layer
+- pytest runner  
+- coverage runner  
+- unified report collector  
+
+##### ✔ Visualization Layer
+- deterministic PNG plots  
+- GUI embedding  
+
+##### ✔ Workspace Layer
+- reproducible artifacts  
+- logs, reports, plots, tests, source copies  
+
+#### 📊 **Observations from Real‑World Use**
+
+- Codebases with missing annotations still produce meaningful schemas  
+- Docstring‑rich modules generate richer property tests  
+- Coverage visualization reveals structural blind spots  
+- Duration plots highlight slow modules  
+- Failure plots expose structural inconsistencies  
+- Unified reports simplify debugging  
+- Workspace artifacts support compliance and audits  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ Automated test suite generation  
+✔ Deterministic inference pipeline  
+✔ GUI‑driven developer workflow  
+✔ Reproducible execution environment  
+✔ Coverage‑aware quality assurance  
+✔ Structured workspace for audits  
+✔ Enterprise‑ready testing architecture  
+
+Project 28 molds **code analysis, inference, test generation, execution, and visualization** into a unified, modern software‑quality stack.
+
+---
