@@ -34,6 +34,7 @@
 27. [Project 26: SQL‑Boosting via Neo4j – A Study](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-26--details)
 28. [Project 27: Fractional Quantum Dynamics, QRNG, QKD, Fuzzy Control & PQC](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-27--details)
 29. [Project 28: PyTester GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-28--pytester-gui---details)
+30. [Project 30: Bayesian Extraction of Hamilton Cycles]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -3535,5 +3536,264 @@ The GUI provides a clean workflow while the system handles complexity.
 ✔ Enterprise‑ready testing architecture  
 
 Project 28 molds **code analysis, inference, test generation, execution, and visualization** into a unified, modern software‑quality stack. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+### 📌 **Project 29 – Bayesian Extraction of Hamiltonian Cycles** — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/3110ddbe35d8b1dc833c4086532dc0ee25090b18/BayesianHamiltonCyclesExtractor/project29.md)
+
+```plaintext
+29. "Bayesian Extraction of Hamiltonian Cycles – Probabilistic Graph Reconstruction, Drift Detection, Cycle Stability Analysis & Reproducible Streaming Pipeline"
+```
+
+># **Executive Summary**
+>
+>### **Modern Graph‑Dynamics Problem**
+>
+>Organizations increasingly rely on **dynamic, noisy, partially observed graphs** for:
+>
+>- communication networks  
+>- distributed systems  
+>- sensor networks  
+>- anomaly detection  
+>- cyber‑monitoring  
+>- reliability engineering  
+>- streaming analytics  
+>
+>Yet real‑world graph streams introduce structural uncertainty:
+>
+>- missing or noisy edges  
+>- unstable connectivity  
+>- temporal drift  
+>- fluctuating weights  
+>- non‑stationary behavior  
+>- unreliable cycle structure  
+>- lack of reproducible extraction pipelines  
+>
+>Traditional graph‑analysis workflows depend on:
+>
+>- static snapshots  
+>- deterministic heuristics  
+>- non‑probabilistic scoring  
+>- ad‑hoc cycle extraction  
+>- manual stability checks  
+>- non‑auditable visualizations  
+>
+>This leads to:
+>
+>- fragile cycle detection  
+>- misinterpreted drift  
+>- unstable Hamiltonian paths  
+>- poor reproducibility  
+>- operational blind spots  
+>- unreliable anomaly detection  
+>
+>### **Solution Overview**
+>
+>**Project 29 introduces a Bayesian, streaming, reproducible pipeline** for extracting **stable Hamiltonian cycles** from **dynamic weighted graphs**.
+>
+>The system integrates:
+>
+>- **Bayesian posterior updates**  
+>- **probabilistic edge scoring**  
+>- **KL‑like drift detection**  
+>- **LK‑Bayes heuristic for cycle extraction**  
+>- **cycle stability metrics**  
+>- **graph‑stream visualization**  
+>- **workspace‑based reproducibility**  
+>
+>The architecture combines:
+>
+>- **graph theory**  
+>- **Bayesian inference**  
+>- **stochastic processes**  
+>- **heuristic optimization**  
+>- **change‑point detection**  
+>- **scientific visualization**  
+>- **reproducible computing**  
+>
+>### **Business Impact**
+>
+>Project 29 enables organizations to:
+>
+>- reconstruct **probabilistic graph structure** from noisy streams  
+>- detect **temporal drift** in communication or sensor networks  
+>- extract **stable Hamiltonian cycles** for routing or monitoring  
+>- quantify **cycle stability** under uncertainty  
+>- visualize **dynamic graph behavior** over time  
+>- reduce operational risk through **Bayesian scoring**  
+>- support compliance with **reproducible, auditable artifacts**  
+>
+>### **Consulting Relevance**
+>
+>Project 29 operationalizes:
+>
+>- Bayesian graph reconstruction  
+>- probabilistic cycle extraction  
+>- drift‑aware network diagnostics  
+>- reproducible streaming analytics  
+>- stability‑driven decision support  
+>- workspace‑based scientific workflows  
+>
+>It is directly applicable to:
+>
+>- distributed systems  
+>- communication networks  
+>- sensor‑network monitoring  
+>- anomaly detection  
+>- reliability engineering  
+>- cyber‑monitoring  
+>- scientific graph analysis  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 29 supports:
+>
+>- **auditable posterior updates**  
+>- **transparent Bayesian scoring**  
+>- **explainable drift detection**  
+>- **reproducible cycle extraction**  
+>- **stability‑based risk assessment**  
+>- **structured workspace retention**  
+>
+>The Bayesian pipeline ensures that graph‑analytic outcomes are **traceable, explainable, and reproducible**, supporting compliance‑driven engineering and monitoring.
+
+---
+
+#### 📝 **Description**
+
+Project 29 simulates the role of a **Graph‑Dynamics Architect** tasked with designing a **Bayesian, drift‑aware, streaming pipeline** for extracting **stable Hamiltonian cycles** from dynamic weighted graphs.
+
+The system integrates:
+
+- **posterior updates**  
+- **probabilistic edge scoring**  
+- **LK‑Bayes heuristic**  
+- **cycle stability metrics**  
+- **drift detection**  
+- **graph‑stream visualization**  
+- **workspace‑based reproducibility**  
+
+The pipeline is fully orchestrated in Python and designed for deterministic, reproducible scientific graph analysis.
+
+---
+
+#### **Core Components**
+
+##### **1. Posterior Engine**
+- Bayesian update of edge probabilities  
+- weighted graph reconstruction  
+- posterior mean + variance tracking  
+- KL‑like divergence scoring  
+- drift‑aware edge stability  
+
+##### **2. LK‑Bayes Cycle Extractor**
+- probabilistic edge scoring  
+- LK‑style local optimization  
+- 2‑opt refinement  
+- cycle scoring under uncertainty  
+- stability‑aware cycle selection  
+
+##### **3. Drift Detection Layer**
+- KL‑like divergence  
+- posterior‑mean drift  
+- posterior‑variance drift  
+- threshold‑based classification  
+- stability vs drift decision logic  
+
+##### **4. Streaming Pipeline**
+- time‑indexed graph ingestion  
+- posterior update per timestep  
+- cycle extraction per timestep  
+- drift scoring per timestep  
+- reproducible workspace artifacts  
+
+##### **5. Visualization Layer**
+Generates deterministic PNGs:
+
+- posterior evolution  
+- drift scores  
+- cycle stability plots  
+- graph‑stream snapshots  
+
+All plots are saved to `workspace/plots/`.
+
+##### **6. Workspace Layer**
+- reproducible artifacts  
+- logs, cycles, drift scores  
+- posterior snapshots  
+- graphviz visualizations  
+
+---
+
+#### 📌 **Technologies Used**
+
+##### ✔ Bayesian & Graph Analytics
+- **NumPy**, **SciPy**  
+- **networkx**  
+- **custom Bayesian posterior engine**  
+
+##### ✔ Optimization & Heuristics
+- **LK‑style local search**  
+- **2‑opt refinement**  
+- **probabilistic scoring**  
+
+##### ✔ Visualization
+- **matplotlib (Agg backend)**  
+- **graphviz**  
+
+##### ✔ Workspace & Logging
+- **pathlib**  
+- **rich**  
+- **PyYAML**  
+
+---
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Posterior Engine
+- Bayesian updates  
+- posterior mean + variance  
+- drift scoring  
+
+##### ✔ Cycle Extraction Layer
+- LK‑Bayes heuristic  
+- 2‑opt refinement  
+- stability scoring  
+
+##### ✔ Drift Detection Layer
+- KL‑like divergence  
+- threshold classification  
+
+##### ✔ Visualization Layer
+- deterministic PNG plots  
+- graphviz cycle rendering  
+
+##### ✔ Workspace Layer
+- reproducible artifacts  
+- logs, cycles, plots  
+
+---
+
+#### 📊 **Observations from Real‑World Use**
+
+- Noisy graphs still produce stable posterior estimates  
+- Drift detection reveals subtle structural changes  
+- LK‑Bayes cycles outperform deterministic heuristics under noise  
+- Stability metrics highlight fragile vs robust cycles  
+- Visualization exposes temporal graph behavior  
+- Workspace artifacts support audits and reproducibility  
+
+---
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ Bayesian graph reconstruction  
+✔ drift‑aware diagnostics  
+✔ probabilistic cycle extraction  
+✔ reproducible streaming pipeline  
+✔ stability‑driven decision support  
+✔ enterprise‑ready graph analytics  
+
+Project 29 molds **Bayesian inference, drift detection, cycle extraction, and visualization** into a unified, modern graph‑analytics stack.
 
 ---
