@@ -34,7 +34,7 @@
 27. [Project 26: SQL‑Boosting via Neo4j – A Study](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-26--details)
 28. [Project 27: Fractional Quantum Dynamics, QRNG, QKD, Fuzzy Control & PQC](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-27--details)
 29. [Project 28: PyTester GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-28--pytester-gui---details)
-30. [Project 30: Bayesian Extraction of Hamilton Cycles]()
+30. [Project 30: Bayesian Extraction of Hamilton Cycles](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-29--bayesian-extraction-of-hamiltonian-cycles-details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -3657,8 +3657,6 @@ Project 28 molds **code analysis, inference, test generation, execution, and vis
 >
 >The Bayesian pipeline ensures that graph‑analytic outcomes are **traceable, explainable, and reproducible**, supporting compliance‑driven engineering and monitoring.
 
----
-
 #### 📝 **Description**
 
 Project 29 simulates the role of a **Graph‑Dynamics Architect** tasked with designing a **Bayesian, drift‑aware, streaming pipeline** for extracting **stable Hamiltonian cycles** from dynamic weighted graphs.
@@ -3674,8 +3672,6 @@ The system integrates:
 - **workspace‑based reproducibility**  
 
 The pipeline is fully orchestrated in Python and designed for deterministic, reproducible scientific graph analysis.
-
----
 
 #### **Core Components**
 
@@ -3723,8 +3719,6 @@ All plots are saved to `workspace/plots/`.
 - posterior snapshots  
 - graphviz visualizations  
 
----
-
 #### 📌 **Technologies Used**
 
 ##### ✔ Bayesian & Graph Analytics
@@ -3745,8 +3739,6 @@ All plots are saved to `workspace/plots/`.
 - **pathlib**  
 - **rich**  
 - **PyYAML**  
-
----
 
 #### 🧠 **Architecture Overview**
 
@@ -3772,8 +3764,6 @@ All plots are saved to `workspace/plots/`.
 - reproducible artifacts  
 - logs, cycles, plots  
 
----
-
 #### 📊 **Observations from Real‑World Use**
 
 - Noisy graphs still produce stable posterior estimates  
@@ -3782,8 +3772,6 @@ All plots are saved to `workspace/plots/`.
 - Stability metrics highlight fragile vs robust cycles  
 - Visualization exposes temporal graph behavior  
 - Workspace artifacts support audits and reproducibility  
-
----
 
 #### 🚀 **Deployment & Consulting Value**
 
@@ -3794,6 +3782,6 @@ All plots are saved to `workspace/plots/`.
 ✔ stability‑driven decision support  
 ✔ enterprise‑ready graph analytics  
 
-Project 29 molds **Bayesian inference, drift detection, cycle extraction, and visualization** into a unified, modern graph‑analytics stack.
+Project 29 molds **Bayesian inference, drift detection, cycle extraction, and visualization** into a unified, modern graph‑analytics stack. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
