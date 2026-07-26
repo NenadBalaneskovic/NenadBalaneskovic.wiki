@@ -3787,7 +3787,7 @@ Project 29 molds **Bayesian inference, drift detection, cycle extraction, and vi
 
 ---
 
-### 📌 **Project 30 – Test of the Presidio–SDV Anonymization Pipeline** — [Details]() 
+### 📌 **Project 30 – Test of the Presidio–SDV Anonymization Pipeline** — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/397a79c35801703dc653491eb703c4d406443f90/Presidio_SDV_Anonymization_Test/project30.md) 
 ```plaintext
 30. "Presidio–SDV Anonymization Pipeline – Text PII Detection, Deterministic Pseudonymization, Non‑Invertible Masking, Synthetic Table Generation & GDPR‑Aligned Evaluation"
 ```
