@@ -35,6 +35,7 @@
 28. [Project 27: Fractional Quantum Dynamics, QRNG, QKD, Fuzzy Control & PQC](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-27--details)
 29. [Project 28: PyTester GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-28--pytester-gui---details)
 30. [Project 29: Bayesian Extraction of Hamilton Cycles](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-29--bayesian-extraction-of-hamiltonian-cycles-details)
+31. [Project 30: Test of the Presidio–SDV Anonymization Pipeline]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -3783,5 +3784,263 @@ All plots are saved to `workspace/plots/`.
 ✔ enterprise‑ready graph analytics  
 
 Project 29 molds **Bayesian inference, drift detection, cycle extraction, and visualization** into a unified, modern graph‑analytics stack. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+### 📌 **Project 30 – Test of the Presidio–SDV Anonymization Pipeline** — [Details]() 
+```plaintext
+30. "Presidio–SDV Anonymization Pipeline – Text PII Detection, Deterministic Pseudonymization, Non‑Invertible Masking, Synthetic Table Generation & GDPR‑Aligned Evaluation"
+```
+
+># **Executive Summary**
+>
+>### **Modern Data‑Privacy Problem**
+>
+>Organizations increasingly process **heterogeneous, sensitive data** across:
+>
+>- customer communication  
+>- support tickets  
+>- operational logs  
+>- CRM/ERP exports  
+>- analytics pipelines  
+>- ML training datasets  
+>
+>These data streams contain **PII in multiple modalities**:
+>
+>- free‑text (names, emails, phone numbers, addresses)  
+>- structured tables (customer records, transactions, profiles)  
+>- semi‑structured logs (IP addresses, device IDs, timestamps)  
+>
+>Real‑world anonymization workflows face persistent challenges:
+>
+>- inconsistent PII detection  
+>- fragile regex‑based masking  
+>- non‑reproducible pseudonymization  
+>- reversible “anonymization” that is not truly anonymous  
+>- lack of synthetic‑data capabilities  
+>- missing audit trails  
+>- unclear GDPR alignment  
+>
+>Traditional anonymization approaches rely on:
+>
+>- ad‑hoc scripts  
+>- manual masking  
+>- brittle heuristics  
+>- non‑auditable transformations  
+>- irreversible data loss  
+>
+>This leads to:
+>
+>- privacy leakage  
+>- inconsistent anonymization quality  
+>- non‑compliant data releases  
+>- broken ML pipelines  
+>- operational blind spots  
+>- inability to reproduce anonymization results  
+>
+>### **Solution Overview**
+>
+>**Project 30 introduces a unified, reproducible anonymization pipeline** combining:
+>
+>- **Presidio** for text PII detection and anonymization  
+>- **deterministic pseudonymization** for reversible workflows  
+>- **non‑invertible anonymization** for safe text release  
+>- **SDV synthetic‑data generation** for structured tables  
+>- **SDMetrics evaluation** for fidelity, coverage, and privacy leakage  
+>
+>The architecture integrates:
+>
+>- **NLP‑based PII detection**  
+>- **hash‑based pseudonymization**  
+>- **operator‑based irreversible masking**  
+>- **GAN‑based synthetic table generation**  
+>- **privacy‑metric evaluation**  
+>- **Airflow orchestration**  
+>- **reproducible logging**  
+>
+>### **Business Impact**
+>
+>Project 30 enables organizations to:
+>
+>- detect **all relevant PII** in text and tables  
+>- apply **consistent, reversible pseudonymization** for internal workflows  
+>- apply **irreversible anonymization** for external data release  
+>- generate **synthetic datasets** for ML training and analytics  
+>- evaluate anonymization quality using **SDMetrics**  
+>- ensure **GDPR‑aligned governance**  
+>- reduce privacy risk through **structured, auditable pipelines**  
+>
+>### **Consulting Relevance**
+>
+>Project 30 operationalizes:
+>
+>- text PII detection  
+>- deterministic pseudonymization  
+>- irreversible anonymization  
+>- synthetic‑data generation  
+>- privacy‑metric evaluation  
+>- reproducible Airflow pipelines  
+>
+>It is directly applicable to:
+>
+>- customer‑support analytics  
+>- CRM/ERP data processing  
+>- log anonymization  
+>- ML model training  
+>- data‑sharing workflows  
+>- compliance‑driven anonymization  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 30 supports:
+>
+>- **auditable anonymization operators**  
+>- **traceable pseudonymization mappings**  
+>- **explainable PII detection**  
+>- **GDPR‑aligned anonymization (Recital 26)**  
+>- **GDPR‑aligned pseudonymization (Art. 4(5))**  
+>- **privacy‑metric evaluation**  
+>- **structured Airflow execution logs**  
+>
+>The Presidio–SDV pipeline ensures that anonymization outcomes are **traceable, reproducible, and compliant**, supporting privacy‑driven engineering and responsible data governance.
+
+#### 📝 **Description**
+
+Project 30 simulates the role of a **Privacy‑Pipeline Architect** tasked with designing a **reproducible, multi‑modal anonymization pipeline** for text and structured data.
+
+The system integrates:
+
+- **Presidio AnalyzerEngine** for text PII detection  
+- **deterministic SHA‑256 pseudonymization** for reversible workflows  
+- **non‑invertible masking operators** for irreversible anonymization  
+- **SDV CTGAN/Copula models** for synthetic table generation  
+- **SDMetrics** for fidelity, coverage, and privacy leakage  
+- **Airflow DAG orchestration** for reproducibility  
+
+The pipeline is fully implemented in Python and designed for deterministic, auditable anonymization.
+
+#### **Core Components**
+
+##### **1. Text PII Detection Layer (Presidio AnalyzerEngine)**
+- linguistic entity detection  
+- regex‑based structured detection  
+- confidence scoring  
+- multi‑entity coverage (PERSON, EMAIL, PHONE, LOCATION, etc.)  
+- reproducible detection results  
+
+##### **2. Deterministic Pseudonymization Layer**
+- SHA‑256 hashing  
+- prefix‑encoded tokens (e.g., `NAME_ab12cd34ef`)  
+- mapping‑table creation  
+- reversible transformations  
+- referential integrity across documents  
+- controlled workflows for internal use  
+
+##### **3. Non‑Invertible Text Anonymization Layer**
+- operator‑based masking (`[PERSON]`, `[EMAIL]`, `[PHONE]`)  
+- irreversible transformations  
+- safe for public release  
+- GDPR‑aligned anonymization  
+- consistent replacement semantics  
+
+##### **4. Structured‑Data Pseudonymization Layer**
+- column‑wise deterministic pseudonymization  
+- mapping‑table governance  
+- reversible table reconstruction  
+- schema preservation  
+- multi‑column consistency  
+
+##### **5. Synthetic‑Data Generation Layer (SDV)**
+- metadata detection  
+- CTGAN training  
+- GaussianCopula / Copula alternatives  
+- synthetic sampling  
+- schema‑consistent synthetic tables  
+- non‑invertible anonymization  
+
+##### **6. SDMetrics Evaluation Layer**
+- fidelity metrics  
+- coverage metrics  
+- privacy‑leakage metrics  
+- ML‑utility metrics  
+- reproducible evaluation reports  
+
+##### **7. Airflow Orchestration Layer**
+- DAG‑based execution  
+- reproducible logs  
+- deterministic pipeline runs  
+- integration with enterprise workflows  
+
+#### 📌 **Technologies Used**
+
+##### ✔ Text Anonymization
+- **Presidio AnalyzerEngine**  
+- **Presidio AnonymizerEngine**  
+- **OperatorConfig**  
+- **SpaCy**  
+
+##### ✔ Pseudonymization
+- **hashlib (SHA‑256)**  
+- **mapping‑table management**  
+
+##### ✔ Synthetic Data
+- **SDV**  
+- **CTGANSynthesizer**  
+- **GaussianCopula**  
+- **SingleTableMetadata**  
+
+##### ✔ Evaluation
+- **SDMetrics**  
+- **privacy leakage metrics**  
+- **fidelity metrics**  
+
+##### ✔ Orchestration & Logging
+- **Airflow DAG**  
+- **PythonOperator**  
+- **structured logging**  
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Text Pipeline
+- PII detection  
+- deterministic pseudonymization  
+- reversible recovery  
+- irreversible anonymization  
+
+##### ✔ Table Pipeline
+- metadata detection  
+- deterministic pseudonymization  
+- reversible recovery  
+- synthetic generation  
+- SDMetrics evaluation  
+
+##### ✔ Orchestration Pipeline
+- Airflow DAG  
+- reproducible execution  
+- logging and auditability  
+
+#### 📊 **Observations from Real‑World Use**
+
+- Presidio reliably detects multi‑entity PII in noisy text  
+- deterministic pseudonymization ensures stable, reversible tokens  
+- irreversible anonymization is safe for external release  
+- SDV synthetic tables preserve statistical fidelity  
+- SDMetrics reveals subtle privacy‑leakage risks  
+- Airflow orchestration ensures reproducibility  
+- mapping‑table governance is essential for compliance  
+- synthetic data enables ML training without privacy risk  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ robust text PII detection  
+✔ deterministic pseudonymization for internal workflows  
+✔ irreversible anonymization for external release  
+✔ synthetic‑data generation for ML and analytics  
+✔ SDMetrics evaluation for privacy assurance  
+✔ Airflow orchestration for reproducibility  
+✔ GDPR‑aligned anonymization stack  
+✔ enterprise‑ready privacy engineering  
+
+Project 30 combines **text anonymization, pseudonymization, synthetic‑data generation, and privacy‑metric evaluation** into a unified, modern anonymization pipeline.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
