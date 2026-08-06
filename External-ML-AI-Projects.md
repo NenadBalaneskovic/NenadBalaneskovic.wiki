@@ -36,6 +36,7 @@
 29. [Project 28: PyTester GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-28--pytester-gui---details)
 30. [Project 29: Bayesian Extraction of Hamilton Cycles](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-29--bayesian-extraction-of-hamiltonian-cycles-details)
 31. [Project 30: Test of the Presidio–SDV Anonymization Pipeline](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-30--test-of-the-presidiosdv-anonymization-pipeline-details)
+32. [Project 31: Pump‑It‑Up ML Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-30--test-of-the-presidiosdv-anonymization-pipeline-details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -4042,5 +4043,216 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 ✔ enterprise‑ready privacy engineering  
 
 Project 30 combines **text anonymization, pseudonymization, synthetic‑data generation, and privacy‑metric evaluation** into a unified, modern anonymization pipeline.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+### 📌 **Project 31 – Pump‑It‑Up ML Pipeline v1.0: Stacking Ensemble & Optuna‑Driven Model Tuning** — [Details]()
+```plaintext
+31. "Pump‑It‑Up ML Pipeline v1.0 – Feature Engineering, Model Pool Construction, Cross‑Validated Stacking Ensemble, Optuna Hyperparameter Optimization & CLI‑Driven Experiment Tracking"
+```
+
+># **Executive Summary**
+>
+>### **Modern Predictive‑Maintenance Challenge**
+>
+>Water‑infrastructure systems across developing regions face **operational uncertainty** due to:
+>
+>- incomplete maintenance records  
+>- inconsistent sensor data  
+>- heterogeneous installation metadata  
+>- limited field‑inspection frequency  
+>
+>Predicting **waterpoint functionality** is critical for:
+>
+>- resource allocation  
+>- maintenance scheduling  
+>- infrastructure planning  
+>- sustainability reporting  
+>
+>Traditional approaches suffer from:
+>
+>- inconsistent feature engineering  
+>- manual hyperparameter tuning  
+>- non‑reproducible model evaluation  
+>- lack of ensemble integration  
+>- missing experiment tracking  
+>
+>### **Solution Overview**
+>
+>**Project 31 introduces a unified, reproducible ML pipeline** combining:
+>
+>- **automated feature engineering** via scikit‑learn transformers  
+>- **multi‑model stacking ensemble** (RF, ET, LGBM, XGB, CatBoost)  
+>- **Optuna‑based hyperparameter optimization**  
+>- **LightGBM meta‑model** for ensemble fusion  
+>- **CLI‑driven orchestration** for reproducible runs  
+>- **JSON‑based experiment tracking** for auditability  
+>
+>The architecture integrates:
+>
+>- **data loading and preprocessing**  
+>- **feature engineering transformer**  
+>- **cross‑validated model evaluation**  
+>- **stacking ensemble training**  
+>- **meta‑model prediction**  
+>- **submission generation**  
+>- **experiment logging**  
+>
+>### **Business Impact**
+>
+>Project 31 enables organizations to:
+>
+>- predict **waterpoint operational status** with high accuracy  
+>- optimize model parameters automatically using **Optuna**  
+>- ensure **reproducible ML workflows** via CLI execution  
+>- maintain **auditable experiment logs** for governance  
+>- deploy **stacking ensembles** for robust performance  
+>- accelerate **data‑driven maintenance planning**  
+>
+>### **Consulting Relevance**
+>
+>Project 31 operationalizes:
+>
+>- feature engineering pipelines  
+>- multi‑model stacking ensembles  
+>- hyperparameter optimization  
+>- reproducible CLI orchestration  
+>- experiment tracking and governance  
+>
+>It is directly applicable to:
+>
+>- infrastructure analytics  
+>- predictive maintenance  
+>- resource‑allocation modeling  
+>- public‑sector ML deployments  
+>- reproducible research workflows  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 31 supports:
+>
+>- **transparent model evaluation**  
+>- **auditable experiment tracking**  
+>- **reproducible training runs**  
+>- **data‑governance alignment**  
+>- **responsible AI practices**  
+>- **open‑science reproducibility**  
+>
+>The pipeline ensures that ML outcomes are **traceable, explainable, and reproducible**, supporting sustainable infrastructure analytics.
+
+#### 📝 **Description**
+
+Project 31 simulates the role of an **ML‑Pipeline Architect** tasked with designing a **reproducible, ensemble‑based predictive‑maintenance system** for water‑infrastructure data.
+
+The system integrates:
+
+- **PumpDataLoader** for structured CSV ingestion  
+- **FeatureEngineer** for cleaning, encoding, and derived features  
+- **Optuna** for hyperparameter tuning across all base models  
+- **stacking ensemble** combining RF, ET, LGBM, XGB, CatBoost  
+- **LightGBM meta‑model** for final prediction fusion  
+- **CLI runner** for reproducible execution  
+- **ExperimentTracker** for JSON‑based logging  
+
+The pipeline is fully implemented in Python and designed for deterministic, auditable ML experimentation.
+
+#### **Core Components**
+
+##### **1. Data Loading Layer (PumpDataLoader)**
+- CSV ingestion  
+- schema validation  
+- label encoding  
+- train/test split management  
+
+##### **2. Feature Engineering Layer (FeatureEngineer)**
+- cleaning and imputation  
+- derived feature creation (pump age, recorded month/year)  
+- target encoding for high‑cardinality features  
+- ordinal encoding for categorical variables  
+- numeric feature selection  
+
+##### **3. Model Pool Construction**
+- RandomForestClassifier  
+- ExtraTreesClassifier  
+- LightGBMClassifier  
+- XGBoostClassifier  
+- CatBoostClassifier (manual integration)  
+
+##### **4. Optuna Tuning Layer**
+- parameter search space definition  
+- cross‑validated objective evaluation  
+- pruning of sub‑optimal trials  
+- best‑parameter persistence (`best_full_stack_params.json`)  
+
+##### **5. Stacking Ensemble Layer**
+- out‑of‑fold probability generation  
+- LightGBM meta‑model training  
+- full‑data retraining of base models  
+- test‑set prediction and decoding  
+
+##### **6. CLI Runner**
+- command‑line orchestration (`baseline`, `tune`, `stack`, `submit`)  
+- reproducible execution flow  
+- automated submission generation  
+
+##### **7. Experiment Tracking Layer**
+- JSON‑based logging (`experiments.json`)  
+- timestamped entries  
+- parameter and score storage  
+- filtering and best‑run retrieval  
+
+#### 📌 **Technologies Used**
+
+##### ✔ Core ML
+- **scikit‑learn**  
+- **LightGBM**  
+- **XGBoost**  
+- **CatBoost**  
+
+##### ✔ Optimization
+- **Optuna**  
+- **StratifiedKFold CV**  
+
+##### ✔ Engineering & Orchestration
+- **Python 3.12**  
+- **CLI (argparse)**  
+- **JSON‑based tracker**  
+- **DuckDB / pandas**  
+
+##### ✔ Experiment Governance
+- **ExperimentTracker**  
+- **structured logging**  
+- **parameter hashing**  
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Data Pipeline
+- load → clean → encode → derive features  
+
+##### ✔ Model Pipeline
+- train base models → generate OOF predictions → train meta‑model  
+
+##### ✔ Execution Pipeline
+- CLI orchestration → experiment logging → submission generation  
+
+#### 📊 **Observations from Real‑World Use**
+
+- feature engineering improves model stability  
+- Optuna tuning yields consistent parameter optimization  
+- stacking ensemble increases predictive robustness  
+- CatBoost integration enhances categorical handling  
+- CLI runner ensures reproducibility  
+- JSON tracker provides transparent audit trails  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ reproducible ML pipeline architecture  
+✔ automated hyperparameter optimization  
+✔ robust stacking ensemble for tabular data  
+✔ CLI‑based orchestration for enterprise workflows  
+✔ JSON‑based experiment tracking for governance  
+✔ explainable, auditable predictive‑maintenance modeling  
+
+Project 31 combines **feature engineering, ensemble learning, hyperparameter optimization, and reproducible orchestration** into a unified, modern ML pipeline for infrastructure analytics. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
