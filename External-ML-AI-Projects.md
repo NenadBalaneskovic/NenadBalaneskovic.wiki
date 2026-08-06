@@ -33,10 +33,10 @@
 26. [Project 25: Data Anonymizer GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-25--details)
 27. [Project 26: SQL‑Boosting via Neo4j – A Study](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-26--details)
 28. [Project 27: Fractional Quantum Dynamics, QRNG, QKD, Fuzzy Control & PQC](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-27--details)
-29. [Project 28: PyTester GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-28--pytester-gui---details)
-30. [Project 29: Bayesian Extraction of Hamilton Cycles](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-29--bayesian-extraction-of-hamiltonian-cycles-details)
-31. [Project 30: Test of the Presidio–SDV Anonymization Pipeline](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-30--test-of-the-presidiosdv-anonymization-pipeline-details)
-32. [Project 31: Pump‑It‑Up ML Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-31--pumpitup-ml-pipeline-v10-stacking-ensemble--optunadriven-model-tuning-details)
+29. [Project 28: PyTester GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-28--details)
+30. [Project 29: Bayesian Extraction of Hamilton Cycles](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-29-details)
+31. [Project 30: Test of the Presidio–SDV Anonymization Pipeline](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-30-details)
+32. [Project 31: Pump‑It‑Up ML Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-31-details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
