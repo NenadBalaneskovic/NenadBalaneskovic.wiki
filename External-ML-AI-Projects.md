@@ -3273,7 +3273,7 @@ Project 27 bridges **fractional quantum mechanics, fuzzy control, QKD, QEC, and 
 
 ---
 
-### 📌 **Project 28 – PyTester GUI** - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/dd229e37a53c66389ed5e1f82f568bd5aad0e3c0/PyTesterGUI/project28.md)
+### 📌 Project 28 – [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/dd229e37a53c66389ed5e1f82f568bd5aad0e3c0/PyTesterGUI/project28.md)
 
 ```plaintext
 28. "PyTester GUI – Deterministic Code Analysis, Automated Test Generation, Coverage Visualization & Reproducible Execution Pipeline"
@@ -3541,7 +3541,7 @@ Project 28 molds **code analysis, inference, test generation, execution, and vis
 
 ---
 
-### 📌 **Project 29 – Bayesian Extraction of Hamiltonian Cycles** — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/3110ddbe35d8b1dc833c4086532dc0ee25090b18/BayesianHamiltonCyclesExtractor/project29.md)
+### 📌 Project 29 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/3110ddbe35d8b1dc833c4086532dc0ee25090b18/BayesianHamiltonCyclesExtractor/project29.md)
 
 ```plaintext
 29. "Bayesian Extraction of Hamiltonian Cycles – Probabilistic Graph Reconstruction, Drift Detection, Cycle Stability Analysis & Reproducible Streaming Pipeline"
@@ -3788,7 +3788,7 @@ Project 29 molds **Bayesian inference, drift detection, cycle extraction, and vi
 
 ---
 
-### 📌 **Project 30 – Test of the Presidio–SDV Anonymization Pipeline** — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/f4f402c98be16a24ed66d743e13b8d70d6597ed2/Presidio_SDV_Anonymization_Test/project30.md) 
+### 📌 Project 30 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/f4f402c98be16a24ed66d743e13b8d70d6597ed2/Presidio_SDV_Anonymization_Test/project30.md) 
 ```plaintext
 30. "Presidio–SDV Anonymization Pipeline – Text PII Detection, Deterministic Pseudonymization, Non‑Invertible Masking, Synthetic Table Generation & GDPR‑Aligned Evaluation"
 ```
@@ -4046,7 +4046,7 @@ Project 30 combines **text anonymization, pseudonymization, synthetic‑data gen
 
 ---
 
-### 📌 **Project 31 – Pump‑It‑Up ML Pipeline v1.0: Stacking Ensemble & Optuna‑Driven Model Tuning** — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/553ed53bcf375331df9b9d1e6e1df9d144cd450c/DrivenData_Pumpit/project31.md)
+### 📌 Project 31 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/553ed53bcf375331df9b9d1e6e1df9d144cd450c/DrivenData_Pumpit/project31.md)
 ```plaintext
 31. "Pump‑It‑Up ML Pipeline v1.0 – Feature Engineering, Model Pool Construction, Cross‑Validated Stacking Ensemble, Optuna Hyperparameter Optimization & CLI‑Driven Experiment Tracking"
 ```
