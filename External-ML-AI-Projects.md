@@ -36,7 +36,7 @@
 29. [Project 28: PyTester GUI](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-28--pytester-gui---details)
 30. [Project 29: Bayesian Extraction of Hamilton Cycles](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-29--bayesian-extraction-of-hamiltonian-cycles-details)
 31. [Project 30: Test of the Presidio–SDV Anonymization Pipeline](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-30--test-of-the-presidiosdv-anonymization-pipeline-details)
-32. [Project 31: Pump‑It‑Up ML Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-30--test-of-the-presidiosdv-anonymization-pipeline-details)
+32. [Project 31: Pump‑It‑Up ML Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-31--pumpitup-ml-pipeline-v10-stacking-ensemble--optunadriven-model-tuning-details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -4046,7 +4046,7 @@ Project 30 combines **text anonymization, pseudonymization, synthetic‑data gen
 
 ---
 
-### 📌 **Project 31 – Pump‑It‑Up ML Pipeline v1.0: Stacking Ensemble & Optuna‑Driven Model Tuning** — [Details]()
+### 📌 **Project 31 – Pump‑It‑Up ML Pipeline v1.0: Stacking Ensemble & Optuna‑Driven Model Tuning** — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/553ed53bcf375331df9b9d1e6e1df9d144cd450c/DrivenData_Pumpit/project31.md)
 ```plaintext
 31. "Pump‑It‑Up ML Pipeline v1.0 – Feature Engineering, Model Pool Construction, Cross‑Validated Stacking Ensemble, Optuna Hyperparameter Optimization & CLI‑Driven Experiment Tracking"
 ```
@@ -4253,6 +4253,6 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 ✔ JSON‑based experiment tracking for governance  
 ✔ explainable, auditable predictive‑maintenance modeling  
 
-Project 31 combines **feature engineering, ensemble learning, hyperparameter optimization, and reproducible orchestration** into a unified, modern ML pipeline for infrastructure analytics. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+Project 31 combines **feature engineering, ensemble learning, hyperparameter optimization, and reproducible orchestration** into a unified, modern ML pipeline for infrastructure analytics.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
