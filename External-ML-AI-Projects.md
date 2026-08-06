@@ -3279,7 +3279,7 @@ Project 27 bridges **fractional quantum mechanics, fuzzy control, QKD, QEC, and 
 28. "PyTester GUI – Deterministic Code Analysis, Automated Test Generation, Coverage Visualization & Reproducible Execution Pipeline"
 ```
 
-># **Executive Summary**
+>## **Executive Summary**
 >
 >### **Modern Software Quality Problem**
 >
@@ -3547,7 +3547,7 @@ Project 28 molds **code analysis, inference, test generation, execution, and vis
 29. "Bayesian Extraction of Hamiltonian Cycles – Probabilistic Graph Reconstruction, Drift Detection, Cycle Stability Analysis & Reproducible Streaming Pipeline"
 ```
 
-># **Executive Summary**
+>## **Executive Summary**
 >
 >### **Modern Graph‑Dynamics Problem**
 >
@@ -3793,7 +3793,7 @@ Project 29 molds **Bayesian inference, drift detection, cycle extraction, and vi
 30. "Presidio–SDV Anonymization Pipeline – Text PII Detection, Deterministic Pseudonymization, Non‑Invertible Masking, Synthetic Table Generation & GDPR‑Aligned Evaluation"
 ```
 
-># **Executive Summary**
+>## **Executive Summary**
 >
 >### **Modern Data‑Privacy Problem**
 >
@@ -4051,7 +4051,7 @@ Project 30 combines **text anonymization, pseudonymization, synthetic‑data gen
 31. "Pump‑It‑Up ML Pipeline v1.0 – Feature Engineering, Model Pool Construction, Cross‑Validated Stacking Ensemble, Optuna Hyperparameter Optimization & CLI‑Driven Experiment Tracking"
 ```
 
-># **Executive Summary**
+>## **Executive Summary**
 >
 >### **Modern Predictive‑Maintenance Challenge**
 >
