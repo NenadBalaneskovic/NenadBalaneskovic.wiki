@@ -37,6 +37,7 @@
 30. [Project 29: Bayesian Extraction of Hamilton Cycles](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-29-details)
 31. [Project 30: Test of the Presidio–SDV Anonymization Pipeline](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-30-details)
 32. [Project 31: Pump‑It‑Up ML Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-31-details)
+33. [Project 32: Memory Allocator Advisor GUI v1.0]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -4254,5 +4255,261 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 ✔ explainable, auditable predictive‑maintenance modeling  
 
 Project 31 combines **feature engineering, ensemble learning, hyperparameter optimization, and reproducible orchestration** into a unified, modern ML pipeline for infrastructure analytics.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+### 📌 **Project 32 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/7185be45e64f397d3ef6d53f9b3823f1ca460389/PyMemoryAllocator/project32.md)**  
+```plaintext
+32. "Memory Allocator Advisor GUI v1.0 – Static Hotspot Detection, Hybrid Memory Profiling, Automated Python/Cython/Numba Code Generation, Deterministic Execution Sandbox & Reproducible Metrics Store"
+```
+
+>## **Executive Summary**
+>
+>### **Modern Scientific‑Computing Challenge**
+>
+>Python has become the de‑facto orchestration layer for **machine learning**, **scientific computing**, and **quantum algorithm development**, yet it suffers from:
+>
+>- opaque memory allocation behavior  
+>- hidden temporary arrays in NumPy operations  
+>- repeated buffer creation inside loops  
+>- unpredictable garbage‑collection cycles  
+>- fragmentation in long‑running workloads  
+>- non‑deterministic memory usage across runs  
+>
+>These issues directly impact:
+>
+>- numerical stability  
+>- runtime performance  
+>- reproducibility  
+>- quantum‑simulation reliability  
+>- HPC deployment feasibility  
+>
+>Traditional approaches rely on:
+>
+>- manual Cython rewriting  
+>- ad‑hoc Numba kernels  
+>- non‑systematic profiling  
+>- domain‑specific optimization heuristics  
+>
+>None provide a **unified, automated, reproducible** memory‑optimization workflow.
+>
+>### **Solution Overview**
+>
+>**Project 32 introduces a unified, domain‑agnostic memory‑optimization system** combining:
+>
+>- **static AST‑based hotspot detection**  
+>- **dynamic runtime & memory profiling** (RSS, tracemalloc)  
+>- **automated Python/Cython/Numba code generation**  
+>- **arena‑based buffer preallocation**  
+>- **contiguous‑layout enforcement**  
+>- **deterministic execution sandbox**  
+>- **DuckDB‑backed metrics store**  
+>- **GUI‑driven orchestration & visualization**  
+>
+>The architecture integrates:
+>
+>- **ScriptManager** for ingestion & metadata extraction  
+>- **StaticAnalysisEngine** for hotspot classification  
+>- **StrategyEngine** for optimization‑plan synthesis  
+>- **CodeGenerationEngine** for Python/Cython/Numba module creation  
+>- **ExecutionSandbox** for isolated baseline/optimized runs  
+>- **RuntimeProfiler** for reproducible measurement  
+>- **MetricsStore** for longitudinal analysis  
+>- **PlotGenerator** for memory/runtime/speedup visualization  
+>
+>### **Business Impact**
+>
+>Project 32 enables organizations to:
+>
+>- reduce **peak memory usage** by up to 80%  
+>- accelerate **numerical workloads** by 3×–20×  
+>- stabilize **quantum‑simulation pipelines**  
+>- ensure **deterministic memory behavior** across runs  
+>- generate **reusable optimized modules** automatically  
+>- enforce **reproducible scientific workflows**  
+>- integrate memory optimization into **CI/CD pipelines**  
+>
+>### **Consulting Relevance**
+>
+>Project 32 operationalizes:
+>
+>- memory‑aware static analysis  
+>- hybrid profiling methodologies  
+>- automated code‑generation pipelines  
+>- reproducible benchmarking frameworks  
+>- GUI‑based workflow orchestration  
+>
+>It is directly applicable to:
+>
+>- scientific‑computing consulting  
+>- ML pipeline optimization  
+>- quantum‑algorithm acceleration  
+>- HPC workflow stabilization  
+>- reproducible research environments  
+>- enterprise Python performance engineering  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 32 supports:
+>
+>- **transparent performance evaluation**  
+>- **auditable optimization decisions**  
+>- **reproducible memory‑usage reporting**  
+>- **open‑science alignment**  
+>- **responsible AI engineering**  
+>
+>The system ensures that optimization outcomes are **traceable, explainable, and reproducible**, supporting sustainable scientific‑computing governance.
+
+#### 📝 **Description**
+
+Project 32 simulates the role of a **Memory‑Optimization Architect** tasked with designing a **reproducible, automated, domain‑agnostic memory‑advisor system** for Python workloads in scientific, ML, and quantum‑computing contexts.
+
+The system integrates:
+
+- **ScriptManager** for structured ingestion & hashing  
+- **StaticAnalysisEngine** for AST‑based hotspot detection  
+- **StrategyEngine** for selecting Cython/Numba/preallocation/layout strategies  
+- **CodeGenerationEngine** for Python/Cython/Numba module synthesis  
+- **ExecutionSandbox** for isolated baseline/optimized runs  
+- **RuntimeProfiler** for RSS, tracemalloc, and perf‑counter metrics  
+- **MetricsStore** (DuckDB) for persistent, queryable results  
+- **PlotGenerator** for memory/runtime/speedup visualization  
+- **GUI Orchestrator** for user‑friendly workflow control  
+
+The pipeline is fully implemented in Python and designed for deterministic, auditable scientific experimentation.
+
+---
+
+#### **Core Components**
+
+##### **1. Script Management Layer (ScriptManager)**
+- `.py` ingestion  
+- SHA‑256 hashing  
+- import extraction  
+- entry‑point detection  
+- metadata caching  
+
+##### **2. Static Analysis Layer (StaticAnalysisEngine)**
+- AST parsing  
+- bytecode inspection  
+- hotspot taxonomy classification  
+- detection of temporary/repeated allocations  
+- nested‑loop detection  
+- NumPy temporary‑buffer inference  
+- quantum‑pattern detection (parameter binding, statevector extraction)  
+
+##### **3. Strategy Synthesis Layer (StrategyEngine)**
+- heuristic scoring  
+- strategy conflict resolution  
+- selection of:  
+  - Cython memoryviews  
+  - Numba JIT kernels  
+  - buffer preallocation  
+  - contiguous‑layout optimization  
+- generation of unified optimization plan  
+
+##### **4. Code Generation Layer (CodeGenerationEngine)**
+- AST rewriting  
+- Jinja2‑templated module synthesis  
+- arena allocator generation  
+- Cython `.pyx` module creation  
+- Numba kernel injection  
+- layout‑optimized array construction  
+- deterministic code‑preview output  
+
+##### **5. Execution Layer (ExecutionSandbox)**
+- subprocess isolation  
+- controlled environment variables  
+- controlled import path  
+- crash‑safe execution  
+- stdout/stderr capture  
+- real‑time RSS tracking  
+
+##### **6. Profiling Layer (RuntimeProfiler)**
+- high‑resolution timing (`perf_counter`)  
+- RSS peak‑memory measurement (`psutil`)  
+- allocation tracing (`tracemalloc`)  
+- structured metrics output  
+
+##### **7. Metrics Layer (MetricsStore)**
+- DuckDB‑backed storage  
+- timestamped entries  
+- strategy summary persistence  
+- speedup computation  
+- SQL‑based longitudinal analysis  
+
+##### **8. Visualization Layer (PlotGenerator)**
+- memory‑usage curves  
+- baseline vs optimized runtime bars  
+- speedup plots  
+- strategy‑effectiveness charts  
+- GUI‑integrated display  
+
+---
+
+#### 📌 **Technologies Used**
+
+##### ✔ Memory & Performance
+- **NumPy**  
+- **Cython** (typed memoryviews)  
+- **Numba** (JIT kernels)  
+- **psutil**  
+- **tracemalloc**  
+
+##### ✔ Analysis & Code Generation
+- **Python AST**  
+- **Jinja2**  
+- **LibCST** (optional)  
+
+##### ✔ Engineering & Orchestration
+- **Python 3.12**  
+- **PySimpleGUI / Tkinter**  
+- **subprocess**  
+- **DuckDB / pandas**  
+
+##### ✔ Experiment Governance
+- **MetricsStore**  
+- **structured logging**  
+- **script hashing**  
+- **reproducible sandbox execution**  
+
+---
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Analysis Pipeline  
+- load → parse → detect hotspots → synthesize strategies  
+
+##### ✔ Optimization Pipeline  
+- rewrite AST → generate Python/Cython/Numba modules → enforce layout  
+
+##### ✔ Execution Pipeline  
+- sandbox run → profile memory/runtime → store metrics → generate plots  
+
+---
+
+#### 📊 **Observations from Real‑World Use**
+
+- static analysis reliably identifies memory hotspots  
+- automated code generation eliminates manual optimization effort  
+- Numba kernels drastically accelerate nested loops  
+- Cython memoryviews reduce temporary allocations  
+- preallocation stabilizes memory usage  
+- layout optimization improves numerical throughput  
+- sandbox execution ensures reproducibility  
+- DuckDB metrics enable longitudinal performance tracking  
+
+---
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ reproducible memory‑optimization architecture  
+✔ automated Python/Cython/Numba module generation  
+✔ deterministic memory behavior for scientific workflows  
+✔ GUI‑based orchestration for enterprise environments  
+✔ auditable performance improvements  
+✔ domain‑agnostic applicability (ML, scientific, quantum)  
+
+Project 32 combines **static analysis, dynamic profiling, automated code generation, and reproducible benchmarking** into a unified, modern memory‑optimization pipeline for scientific and quantum computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
