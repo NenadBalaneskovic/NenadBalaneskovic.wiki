@@ -4258,7 +4258,7 @@ Project 31 combines **feature engineering, ensemble learning, hyperparameter o
 
 ---
 
-### 📌 **Project 32 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/7185be45e64f397d3ef6d53f9b3823f1ca460389/PyMemoryAllocator/project32.md)**  
+### 📌 **Project 32 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/e1bec70c98a45181259cea9a2eec9b05f3cd1df2/PyMemoryAllocator/project32.md)**  
 ```plaintext
 32. "Memory Allocator Advisor GUI v1.0 – Static Hotspot Detection, Hybrid Memory Profiling, Automated Python/Cython/Numba Code Generation, Deterministic Execution Sandbox & Reproducible Metrics Store"
 ```
