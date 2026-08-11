@@ -37,7 +37,7 @@
 30. [Project 29: Bayesian Extraction of Hamilton Cycles](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-29-details)
 31. [Project 30: Test of the Presidio–SDV Anonymization Pipeline](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-30-details)
 32. [Project 31: Pump‑It‑Up ML Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-31-details)
-33. [Project 32: Memory Allocator Advisor GUI v1.0]()
+33. [Project 32: Memory Allocator Advisor GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-32-details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
