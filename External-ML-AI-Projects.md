@@ -4378,8 +4378,6 @@ The system integrates:
 
 The pipeline is fully implemented in Python and designed for deterministic, auditable scientific experimentation.
 
----
-
 #### **Core Components**
 
 ##### **1. Script Management Layer (ScriptManager)**
@@ -4445,8 +4443,6 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 - strategy‑effectiveness charts  
 - GUI‑integrated display  
 
----
-
 #### 📌 **Technologies Used**
 
 ##### ✔ Memory & Performance
@@ -4473,8 +4469,6 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 - **script hashing**  
 - **reproducible sandbox execution**  
 
----
-
 #### 🧠 **Architecture Overview**
 
 ##### ✔ Analysis Pipeline  
@@ -4486,8 +4480,6 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 ##### ✔ Execution Pipeline  
 - sandbox run → profile memory/runtime → store metrics → generate plots  
 
----
-
 #### 📊 **Observations from Real‑World Use**
 
 - static analysis reliably identifies memory hotspots  
@@ -4498,8 +4490,6 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 - layout optimization improves numerical throughput  
 - sandbox execution ensures reproducibility  
 - DuckDB metrics enable longitudinal performance tracking  
-
----
 
 #### 🚀 **Deployment & Consulting Value**
 
