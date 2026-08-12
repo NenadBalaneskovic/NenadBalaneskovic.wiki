@@ -4258,7 +4258,7 @@ Project 31 combines **feature engineering, ensemble learning, hyperparameter o
 
 ---
 
-### 📌 **Project 32 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/9d46326a07621b83981c1e3ed52ce832015ecf5c/PyMemoryAllocator/project32.md)**  
+### 📌 Project 32 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/9d46326a07621b83981c1e3ed52ce832015ecf5c/PyMemoryAllocator/project32.md)  
 ```plaintext
 32. "Memory Allocator Advisor GUI v1.0 – Static Hotspot Detection, Hybrid Memory Profiling, Automated Python/Cython/Numba Code Generation, Deterministic Execution Sandbox & Reproducible Metrics Store"
 ```
@@ -4501,5 +4501,265 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 ✔ domain‑agnostic applicability (ML, scientific, quantum)  
 
 Project 32 combines **static analysis, dynamic profiling, automated code generation, and reproducible benchmarking** into a unified, modern memory‑optimization pipeline for scientific and quantum computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+### 📌 Project 33 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/f8f6992bdcbc3fcba7aede07b494538ef0edebf0/SlurmOrchestratorGUI/project33.md)  
+```plaintext
+33. "Slurm Orchestrator GUI v1.0 – Static Workflow Analysis, Hybrid HPC–QPU Classification, Deterministic Template Generation, Secure Credential Handling, Reproducible Slurm Execution & Scientific Traceability"
+```
+
+---
+
+>## **Executive Summary**
+>
+>### **Modern Hybrid‑Computing Challenge**
+>
+>Scientific workflows increasingly combine **classical HPC computation** with **quantum‑runtime execution**. Python has become the universal orchestration layer for:
+>
+>- quantum algorithms (VQE, QAOA, QML)  
+>- HPC‑driven numerical simulation  
+>- hybrid optimization loops  
+>- research pipelines requiring reproducibility  
+>
+>Yet hybrid workflows suffer from:
+>
+>- opaque structural patterns  
+>- implicit quantum‑runtime usage  
+>- non‑deterministic Slurm script generation  
+>- inconsistent environment activation  
+>- unsafe credential handling  
+>- missing audit trails  
+>- fragile HPC/QPU coordination  
+>
+>These issues directly impact:
+>
+>- scientific reproducibility  
+>- HPC cluster stability  
+>- quantum backend reliability  
+>- workflow auditability  
+>- enterprise governance  
+>
+>Traditional approaches rely on:
+>
+>- manual Slurm scripting  
+>- ad‑hoc environment activation  
+>- non‑systematic workflow inspection  
+>- implicit quantum‑runtime initialization  
+>- undocumented hybrid loops  
+>
+>None provide a **unified, automated, reproducible hybrid‑workflow orchestration system**.
+>
+>### **Solution Overview**
+>
+>**Project 33 introduces a deterministic, domain‑agnostic Slurm orchestration ecosystem** combining:
+>
+>- **static AST‑based workflow analysis**  
+>- **rule‑based HPC/Quantum/Hybrid classification**  
+>- **deterministic Slurm template generation**  
+>- **secure credential substitution & export**  
+>- **cluster‑safe environment activation**  
+>- **hybrid‑loop structural detection**  
+>- **QPU‑runtime initialization scaffolding**  
+>- **scientific logging & metadata traceability**  
+>- **GUI‑driven workflow orchestration**  
+>
+>The architecture integrates:
+>
+>- **WorkflowManager** for ingestion & hashing  
+>- **StaticAnalysisEngine** for structural detection  
+>- **ClassificationEngine** for HPC/Quantum/Hybrid decisions  
+>- **TemplateEngine** for deterministic Slurm generation  
+>- **CredentialManager** for safe API‑key handling  
+>- **ExecutionOrchestrator** for HPC/QPU coordination  
+>- **LoggingSubsystem** for reproducible traceability  
+>- **MetadataStore** for audit‑ready workflow records  
+>- **GUI Orchestrator** for user‑friendly control  
+>
+>### **Business Impact**
+>
+>Project 33 enables organizations to:
+>
+>- enforce **reproducible hybrid HPC–QPU workflows**  
+>- eliminate **manual Slurm scripting errors**  
+>- guarantee **secure quantum‑credential handling**  
+>- stabilize **hybrid algorithm execution**  
+>- ensure **deterministic environment activation**  
+>- provide **audit‑ready workflow metadata**  
+>- integrate hybrid orchestration into **CI/CD pipelines**  
+>
+>### **Consulting Relevance**
+>
+>Project 33 operationalizes:
+>
+>- hybrid workflow detection  
+>- deterministic Slurm generation  
+>- secure QPU‑runtime initialization  
+>- reproducible HPC/QPU coordination  
+>- GUI‑based scientific workflow governance  
+>
+>It is directly applicable to:
+>
+>- HPC consulting  
+>- quantum‑algorithm acceleration  
+>- hybrid‑workflow modernization  
+>- reproducible research environments  
+>- enterprise scientific‑computing governance  
+>- secure quantum‑runtime integration  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 33 supports:
+>
+>- **transparent workflow execution**  
+>- **auditable Slurm‑script generation**  
+>- **reproducible hybrid‑workflow metadata**  
+>- **secure credential handling**  
+>- **open‑science alignment**  
+>- **responsible quantum‑resource usage**  
+>
+>The system ensures that hybrid orchestration is **traceable, explainable, and reproducible**, supporting sustainable scientific‑computing governance.
+
+#### 📝 **Description**
+
+Project 33 simulates the role of a **Hybrid‑Workflow Architect** tasked with designing a **reproducible, deterministic, secure Slurm‑orchestration system** for classical, quantum, and hybrid Python workflows.
+
+The system integrates:
+
+- **WorkflowManager** for structured ingestion & SHA‑256 hashing  
+- **StaticAnalysisEngine** for AST‑based structural detection  
+- **ClassificationEngine** for HPC/Quantum/Hybrid workflow decisions  
+- **TemplateEngine** for deterministic Slurm generation  
+- **CredentialManager** for secure API‑key handling  
+- **ExecutionOrchestrator** for HPC/QPU coordination  
+- **LoggingSubsystem** for structured, deterministic logs  
+- **MetadataStore** for audit‑ready workflow records  
+- **GUI Orchestrator** for user‑friendly workflow control  
+
+The pipeline is fully implemented in Python and designed for deterministic, auditable hybrid computation.
+
+#### **Core Components**
+
+##### **1. Workflow Management Layer (WorkflowManager)**
+- `.py` ingestion  
+- SHA‑256 hashing  
+- import extraction  
+- structural metadata caching  
+- workflow‑type pre‑classification  
+
+##### **2. Static Analysis Layer (StaticAnalysisEngine)**
+- AST parsing  
+- quantum‑call detection (`Sampler.run`, `Estimator.run`)  
+- loop‑structure detection  
+- hybrid‑pattern inference  
+- import taxonomy classification  
+- structural anomaly detection  
+
+##### **3. Classification Layer (ClassificationEngine)**
+- rule‑based workflow classification  
+- HPC / Quantum / Hybrid decision logic  
+- quantum‑provider inference  
+- hybrid‑loop validation  
+- unsafe‑pattern rejection  
+
+##### **4. Template Generation Layer (TemplateEngine)**
+- deterministic Slurm template selection  
+- placeholder substitution (partition, nodes, CPUs, env paths)  
+- quantum‑runtime scaffolding injection  
+- hybrid‑loop execution scaffolding  
+- deterministic script preview  
+
+##### **5. Credential Handling Layer (CredentialManager)**
+- secure API‑key ingestion  
+- redaction in logs  
+- non‑persistent storage  
+- deterministic environment‑variable export  
+- safe runtime‑initialization scaffolding  
+
+##### **6. Execution Layer (ExecutionOrchestrator)**
+- HPC execution pipeline  
+- QPU‑runtime initialization  
+- hybrid‑loop coordination  
+- structured stdout/stderr capture  
+- deterministic execution behavior  
+
+##### **7. Logging Layer (LoggingSubsystem)**
+- static‑analysis logs  
+- classification logs  
+- template‑generation logs  
+- credential‑handling logs  
+- HPC/QPU execution logs  
+- hybrid‑iteration logs  
+- timestamped, deterministic output  
+
+##### **8. Metadata Layer (MetadataStore)**
+- workflow hash  
+- template version  
+- Slurm job metadata  
+- QPU backend metadata  
+- reproducible execution records  
+
+##### **9. GUI Layer (OrchestratorGUI)**
+- workflow selection  
+- HPC/QPU configuration  
+- credential input  
+- template preview  
+- execution control  
+- log visualization  
+
+#### 📌 **Technologies Used**
+
+##### ✔ HPC & Orchestration
+- **Slurm**  
+- **Miniforge/Mamba**  
+- **Python 3.12**  
+- **PySimpleGUI / Tkinter**
+
+##### ✔ Quantum Runtime
+- **Qiskit Runtime Service**  
+- **Sampler / Estimator APIs**
+
+##### ✔ Analysis & Governance
+- **Python AST**  
+- **structured logging**  
+- **SHA‑256 hashing**  
+- **metadata JSON stores**
+
+##### ✔ Security
+- **environment‑variable credential export**  
+- **redaction**  
+- **non‑persistent key handling**
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Analysis Pipeline  
+- load → parse → detect structure → classify workflow  
+
+##### ✔ Orchestration Pipeline  
+- select template → substitute placeholders → export credentials → generate Slurm script  
+
+##### ✔ Execution Pipeline  
+- HPC run → optional QPU runtime → hybrid coordination → structured logging → metadata persistence  
+
+#### 📊 **Observations from Real‑World Use**
+
+- static analysis reliably detects hybrid patterns  
+- classification is deterministic across workflow versions  
+- template generation eliminates manual Slurm errors  
+- secure credential handling prevents accidental leakage  
+- hybrid loops execute reproducibly  
+- logging provides full scientific traceability  
+- metadata enables audit‑ready workflow reconstruction  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ reproducible hybrid‑workflow orchestration  
+✔ deterministic Slurm script generation  
+✔ secure quantum‑credential handling  
+✔ GUI‑based scientific workflow governance  
+✔ audit‑ready metadata & logs  
+✔ domain‑agnostic applicability (HPC, quantum, hybrid research)  
+
+Project 33 unifies **static analysis, deterministic Slurm generation, secure credential handling, and reproducible hybrid execution** into a modern orchestration pipeline for scientific and quantum computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
