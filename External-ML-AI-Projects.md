@@ -4510,8 +4510,6 @@ Project 32 combines **static analysis, dynamic profiling, automated code gener
 33. "Slurm Orchestrator GUI v1.0 – Static Workflow Analysis, Hybrid HPC–QPU Classification, Deterministic Template Generation, Secure Credential Handling, Reproducible Slurm Execution & Scientific Traceability"
 ```
 
----
-
 >## **Executive Summary**
 >
 >### **Modern Hybrid‑Computing Challenge**
