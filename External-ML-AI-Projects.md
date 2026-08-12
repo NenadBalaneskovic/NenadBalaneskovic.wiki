@@ -4505,7 +4505,7 @@ Project 32 combines **static analysis, dynamic profiling, automated code gener
 
 ---
 
-### 📌 Project 33 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/f8f6992bdcbc3fcba7aede07b494538ef0edebf0/SlurmOrchestratorGUI/project33.md)  
+### 📌 Project 33 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/51b17aa36502e8f03c872f2f29033bcf04868c6e/SlurmOrchestratorGUI/project33.md)  
 ```plaintext
 33. "Slurm Orchestrator GUI v1.0 – Static Workflow Analysis, Hybrid HPC–QPU Classification, Deterministic Template Generation, Secure Credential Handling, Reproducible Slurm Execution & Scientific Traceability"
 ```
