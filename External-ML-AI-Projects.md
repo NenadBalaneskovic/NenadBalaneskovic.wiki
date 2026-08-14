@@ -39,6 +39,7 @@
 32. [Project 31: Pump‑It‑Up ML Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-31-details)
 33. [Project 32: Memory Allocator Advisor GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-32-details)
 34. [Project 33: Slurm Orchestrator GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-33-details)
+35. [Project 34: ONNX Model Generator GUI v1.0]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -4762,3 +4763,261 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 Project 33 unifies **static analysis, deterministic Slurm generation, secure credential handling, and reproducible hybrid execution** into a modern orchestration pipeline for scientific and quantum computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
+
+### 📌 Project 34 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/41df5e761c1362c1dc35e83a25d637d74fb8aded/Model_Generator/project34.md)  
+```plaintext
+34. "ONNX Model Generator GUI v1.0 – Deterministic ONNX Export, Backend‑Agnostic Conversion, Cloud‑Native Repository Generation, Environment Validation, GUI‑Driven Scientific Workflow Orchestration & Reproducible Model Lifecycle"
+```
+
+>## **Executive Summary**
+>
+>### **Modern Model‑Lifecycle Challenge**
+>
+>Scientific and enterprise ML workflows increasingly require **deterministic model export**, **backend‑agnostic conversion**, and **cloud‑native deployment pipelines**. Python has become the universal orchestration layer for:
+>
+>- ONNX‑exportable neural networks  
+>- classical ML pipelines (Sklearn)  
+>- graph‑theoretic models  
+>- hybrid HPC/QPU preprocessing  
+>- reproducible scientific workflows  
+>- containerized inference systems  
+>
+>Yet real‑world model‑lifecycle pipelines suffer from:
+>
+>- opaque ONNX‑export behavior  
+>- backend‑specific conversion failures  
+>- inconsistent opset handling  
+>- missing environment validation  
+>- non‑deterministic repository generation  
+>- fragile Triton/MLServer/KServe integration  
+>- incomplete metadata for scientific governance  
+>- lack of reproducible logs and audit trails  
+>
+>These issues directly impact:
+>
+>- scientific reproducibility  
+>- ML inference reliability  
+>- cloud‑native deployment stability  
+>- workflow auditability  
+>- enterprise model governance  
+>- hybrid HPC/QPU integration  
+>
+>Traditional approaches rely on:
+>
+>- manual ONNX export scripts  
+>- ad‑hoc environment activation  
+>- backend‑specific hacks  
+>- undocumented preprocessing steps  
+>- inconsistent metadata generation  
+>- fragile containerization workflows  
+>
+>None provide a **unified, deterministic, reproducible ONNX‑export and cloud‑native model‑lifecycle system**.
+>
+>### **Solution Overview**
+>
+>**Project 34 introduces a deterministic, backend‑agnostic ONNX‑export ecosystem** combining:
+>
+>- **dynamic module loading & safe execution**  
+>- **three‑tier dummy‑input inference**  
+>- **opset‑stable ONNX export semantics**  
+>- **backend‑specific repository generation (Triton/MLServer)**  
+>- **KServe‑ready model artifacts**  
+>- **environment validation & dependency installation**  
+>- **UTF‑8‑safe logging & deterministic error propagation**  
+>- **metadata generation for scientific traceability**  
+>- **GUI‑driven workflow orchestration**  
+>
+>The architecture integrates:
+>
+>- **ModelIngestionEngine** for structured module loading  
+>- **BackendConverterSuite** for Torch/Sklearn/Custom/Triton/MLServer  
+>- **DummyInputInferenceEngine** for deterministic shape inference  
+>- **ONNXExportEngine** for opset‑stable export  
+>- **RepositoryGenerator** for Triton/MLServer/KServe artifacts  
+>- **EnvironmentValidator** for dependency checks  
+>- **LoggingSubsystem** for structured logs  
+>- **MetadataStore** for audit‑ready model records  
+>- **GUI Orchestrator** for user‑friendly control  
+>
+>### **Business Impact**
+>
+>Project 34 enables organizations to:
+>
+>- enforce **deterministic ONNX export pipelines**  
+>- eliminate **backend‑specific conversion errors**  
+>- guarantee **environment stability across machines**  
+>- standardize **model‑repository generation**  
+>- integrate ONNX export into **CI/CD pipelines**  
+>- support **cloud‑native inference architectures**  
+>- provide **audit‑ready metadata & logs**  
+>- accelerate **hybrid HPC/QPU workflows**  
+>
+>### **Consulting Relevance**
+>
+>Project 34 operationalizes:
+>
+>- deterministic ONNX export  
+>- backend‑agnostic conversion  
+>- reproducible model‑repository generation  
+>- cloud‑native inference readiness  
+>- GUI‑based scientific workflow governance  
+>- metadata‑driven auditability  
+>
+>It is directly applicable to:
+>
+>- ML engineering consulting  
+>- HPC/QPU hybrid‑workflow modernization  
+>- cloud‑native inference deployment  
+>- reproducible research environments  
+>- enterprise model‑governance frameworks  
+>- scientific‑computing modernization  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 34 supports:
+>
+>- **transparent model‑export workflows**  
+>- **auditable ONNX‑graph generation**  
+>- **reproducible metadata stores**  
+>- **secure environment validation**  
+>- **open‑science alignment**  
+>- **responsible compute‑resource usage**  
+>
+>The system ensures that model‑lifecycle orchestration is **traceable, explainable, and reproducible**, supporting sustainable scientific‑computing governance.
+
+#### 📝 **Description**
+
+Project 34 simulates the role of a **Model‑Lifecycle Architect** tasked with designing a **deterministic, reproducible, backend‑agnostic ONNX‑export system** for classical, ML, graph‑theoretic, and hybrid HPC/QPU workflows.
+
+The system integrates:
+
+- **ModelIngestionEngine** for structured module loading  
+- **BackendConverterSuite** for Torch/Sklearn/Custom/Triton/MLServer  
+- **DummyInputInferenceEngine** for deterministic shape inference  
+- **ONNXExportEngine** for opset‑stable export  
+- **RepositoryGenerator** for Triton/MLServer/KServe artifacts  
+- **EnvironmentValidator** for dependency checks  
+- **LoggingSubsystem** for structured logs  
+- **MetadataStore** for audit‑ready records  
+- **GUI Orchestrator** for user‑friendly control  
+
+The pipeline is fully implemented in Python and designed for deterministic, auditable model‑lifecycle management.
+
+#### **Core Components**
+
+##### **1. Model Management Layer (ModelIngestionEngine)**
+- `.py` ingestion  
+- dynamic module loading  
+- isolated execution context  
+- deterministic entry‑point resolution  
+- structural metadata extraction  
+
+##### **2. Backend Conversion Layer (BackendConverterSuite)**
+- Torch ONNX export  
+- Sklearn → ONNX conversion  
+- Custom ONNX ingestion  
+- Triton repository generation  
+- MLServer repository generation  
+- KServe‑ready artifact generation  
+
+##### **3. Dummy‑Input Inference Layer (DummyInputInferenceEngine)**
+- user‑provided dummy input  
+- structural inference  
+- minimal fallback tensor  
+- deterministic shape resolution  
+
+##### **4. ONNX Export Layer (ONNXExportEngine)**
+- opset‑stable export  
+- constant folding  
+- deterministic input/output naming  
+- metadata generation  
+
+##### **5. Repository Generation Layer (RepositoryGenerator)**
+- Triton `config.pbtxt` generation  
+- MLServer `model-settings.json` generation  
+- KServe storage‑URI compatibility  
+- deterministic folder structure  
+
+##### **6. Environment Validation Layer (EnvironmentValidator)**
+- ONNX Runtime checks  
+- Torch/Sklearn/Triton/MLServer checks  
+- Podman/Docker checks  
+- UTF‑8 enforcement  
+- dependency installation  
+
+##### **7. Logging Layer (LoggingSubsystem)**
+- structured logs  
+- UTF‑8‑safe streaming  
+- backend‑specific messages  
+- deterministic error propagation  
+
+##### **8. Metadata Layer (MetadataStore)**
+- backend metadata  
+- opset metadata  
+- repository metadata  
+- reproducible export records  
+
+##### **9. GUI Layer (OrchestratorGUI)**
+- model selection  
+- backend selection  
+- environment validation  
+- log visualization  
+- export control  
+- repository preview  
+
+#### 📌 **Technologies Used**
+
+##### ✔ Model‑Lifecycle & ML
+- **ONNX**  
+- **ONNX Runtime**  
+- **PyTorch**  
+- **Scikit‑Learn**
+
+##### ✔ Cloud‑Native
+- **Triton Inference Server**  
+- **MLServer**  
+- **KServe**  
+- **Podman/Docker**
+
+##### ✔ Orchestration
+- **Python 3.12**  
+- **PySimpleGUI**  
+- **PowerShell UTF‑8 orchestration**
+
+##### ✔ Governance
+- **structured logging**  
+- **metadata JSON stores**  
+- **deterministic export semantics**
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Export Pipeline  
+- load → infer dummy input → convert → export ONNX → generate metadata  
+
+##### ✔ Repository Pipeline  
+- generate Triton/MLServer/KServe artifacts → validate structure → finalize repository  
+
+##### ✔ Orchestration Pipeline  
+- GUI → PowerShell → Python → ONNX → repository → cloud‑native deployment  
+
+#### 📊 **Observations from Real‑World Use**
+
+- ONNX export becomes deterministic across machines  
+- backend conversion is reproducible  
+- dummy‑input inference eliminates shape errors  
+- repository generation is stable and predictable  
+- environment validation prevents runtime failures  
+- logging provides full scientific traceability  
+- metadata enables audit‑ready model reconstruction  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ deterministic ONNX export  
+✔ backend‑agnostic conversion  
+✔ reproducible repository generation  
+✔ cloud‑native inference readiness  
+✔ GUI‑based scientific workflow governance  
+✔ audit‑ready metadata & logs  
+✔ domain‑agnostic applicability (ML, HPC, quantum, hybrid research)  
+
+Project 34 unifies **deterministic ONNX export, backend‑agnostic conversion, cloud‑native repository generation, and reproducible scientific governance** into a modern model‑lifecycle pipeline for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
