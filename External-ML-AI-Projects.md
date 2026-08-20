@@ -40,6 +40,7 @@
 33. [Project 32: Memory Allocator Advisor GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-32-details)
 34. [Project 33: Slurm Orchestrator GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-33-details)
 35. [Project 34: ONNX Model Generator GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-34-details)
+36. [Project 35: Crossplane Driven KServe Inference GUIv1.0 (BLUEPRINT)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-35--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -5024,7 +5025,7 @@ Project 34 unifies **deterministic ONNX export, backend‑agnostic conversion,
 
 ---
 
-# 📌 Project 35 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/CrossplaneKServeModelInferGUI/project35.md)  
+### 📌 Project 35 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/CrossplaneKServeModelInferGUI/project35.md)  
 ```plaintext
 35. "Crossplane‑Driven KServe Inference GUI v1.0 (BLUEPRINT) – Declarative Cloud‑Native Inference Orchestration, Crossplane Resource Automation, KServe Model Deployment, Environment Validation, Drift & Performance Monitoring, Metadata‑Driven Governance & Reproducible Scientific Inference Pipelines"
 ```
