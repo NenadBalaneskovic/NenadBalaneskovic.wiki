@@ -5021,3 +5021,260 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 ✔ domain‑agnostic applicability (ML, HPC, quantum, hybrid research)  
 
 Project 34 unifies **deterministic ONNX export, backend‑agnostic conversion, cloud‑native repository generation, and reproducible scientific governance** into a modern model‑lifecycle pipeline for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+# 📌 Project 35 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/CrossplaneKServeModelInferGUI/project35.md)  
+```plaintext
+35. "Crossplane‑Driven KServe Inference GUI v1.0 (BLUEPRINT) – Declarative Cloud‑Native Inference Orchestration, Crossplane Resource Automation, KServe Model Deployment, Environment Validation, Drift & Performance Monitoring, Metadata‑Driven Governance & Reproducible Scientific Inference Pipelines"
+```
+
+>## **Executive Summary**
+>
+>### **Modern Cloud‑Native Inference Challenge**
+>
+>Scientific and enterprise ML systems increasingly rely on **declarative cloud‑native orchestration**, **automated resource provisioning**, and **stable inference pipelines**.  
+>Crossplane and KServe together form a powerful foundation for:
+>
+>- ONNX/Torch/Sklearn inference workloads  
+>- declarative cloud resource management  
+>- multi‑backend inference services  
+>- reproducible scientific pipelines  
+>- hybrid HPC/QPU inference workflows  
+>- enterprise‑grade governance and auditability  
+>
+>Yet real‑world inference systems suffer from:
+>
+>- fragile manual KServe deployments  
+>- inconsistent Crossplane resource reconciliation  
+>- opaque inference‑pipeline behavior  
+>- missing environment validation  
+>- non‑deterministic preprocessing/postprocessing  
+>- incomplete drift/performance monitoring  
+>- missing metadata for scientific governance  
+>- lack of reproducible logs and audit trails  
+>
+>These issues directly impact:
+>
+>- inference reliability  
+>- cloud‑native deployment stability  
+>- scientific reproducibility  
+>- operational governance  
+>- hybrid HPC/QPU integration  
+>
+>Traditional approaches rely on:
+>
+>- manual YAML creation  
+>- ad‑hoc KServe deployments  
+>- inconsistent preprocessing scripts  
+>- fragile containerization workflows  
+>- missing drift/performance dashboards  
+>- no unified GUI for orchestration  
+>
+>None provide a **unified, declarative, reproducible Crossplane‑driven KServe inference system**.
+>
+>### **Solution Overview**
+>
+>**Project 35 introduces a declarative, GUI‑driven Crossplane‑KServe inference ecosystem** combining:
+>
+>- **Crossplane Account Generator** for declarative cloud resource provisioning  
+>- **KServe Inference Pipeline Engine** for deterministic inference execution  
+>- **Environment Inspection & Validation** for backend readiness  
+>- **Dataset Preprocessing & Postprocessing Engines**  
+>- **Drift & Performance Monitoring Dashboard**  
+>- **MetadataStore** for scientific traceability  
+>- **GUI‑driven orchestration** for user‑friendly control  
+>
+>The architecture integrates:
+>
+>- **CrossplaneResourceEngine** for declarative resource creation  
+>- **KServeDeploymentEngine** for model deployment  
+>- **InferencePipelineEngine** for preprocessing → inference → postprocessing  
+>- **EnvironmentValidator** for dependency checks  
+>- **DriftMonitor** for PSI/KS/JS metrics  
+>- **PerformanceMonitor** for latency/throughput curves  
+>- **LoggingSubsystem** for structured logs  
+>- **MetadataStore** for audit‑ready inference records  
+>- **GUI Orchestrator** for unified control  
+>
+>### **Business Impact**
+>
+>Project 35 enables organizations to:
+>
+>- automate **cloud‑native inference deployments**  
+>- enforce **declarative Crossplane resource provisioning**  
+>- guarantee **stable KServe inference pipelines**  
+>- integrate inference into **CI/CD pipelines**  
+>- provide **audit‑ready metadata & logs**  
+>- unify drift/performance monitoring  
+>- accelerate **hybrid HPC/QPU inference workflows**  
+>
+>### **Consulting Relevance**
+>
+>Project 35 operationalizes:
+>
+>- declarative cloud resource management  
+>- reproducible KServe inference pipelines  
+>- GUI‑based scientific workflow governance  
+>- metadata‑driven auditability  
+>- drift/performance monitoring  
+>- hybrid HPC/QPU inference readiness  
+>
+>It is directly applicable to:
+>
+>- ML engineering consulting  
+>- HPC/QPU hybrid‑workflow modernization  
+>- cloud‑native inference deployment  
+>- reproducible research environments  
+>- enterprise model‑governance frameworks  
+>- scientific‑computing modernization  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 35 supports:
+>
+>- **transparent inference workflows**  
+>- **auditable preprocessing/postprocessing**  
+>- **reproducible metadata stores**  
+>- **secure environment validation**  
+>- **open‑science alignment**  
+>- **responsible compute‑resource usage**  
+>
+>The system ensures that inference orchestration is **traceable, explainable, and reproducible**, supporting sustainable scientific‑computing governance.
+
+#### 📝 **Description**
+
+Project 35 simulates the role of a **Cloud‑Native Inference Architect** tasked with designing a **declarative, reproducible, Crossplane‑driven KServe inference system** for classical ML, deep learning, graph‑theoretic, and hybrid HPC/QPU workloads.
+
+The system integrates:
+
+- **CrossplaneResourceEngine** for declarative resource provisioning  
+- **KServeDeploymentEngine** for model deployment  
+- **InferencePipelineEngine** for deterministic inference  
+- **EnvironmentValidator** for backend readiness  
+- **DriftMonitor** for distributional stability  
+- **PerformanceMonitor** for latency/throughput stability  
+- **LoggingSubsystem** for structured logs  
+- **MetadataStore** for audit‑ready records  
+- **GUI Orchestrator** for user‑friendly control  
+
+The pipeline is fully implemented in Python and designed for deterministic, auditable inference management.
+
+#### **Core Components**
+
+##### **1. System Inspection Layer (EnvironmentValidator)**  
+- OS/kernel inspection  
+- GPU/CPU detection  
+- Python environment validation  
+- ONNX Runtime / Torch / Sklearn checks  
+- dependency installation  
+- UTF‑8 enforcement  
+
+##### **2. Crossplane Resource Layer (CrossplaneResourceEngine)**  
+- project metadata ingestion  
+- declarative YAML generation  
+- Crossplane account provisioning  
+- reconciliation checks  
+- resource‑status monitoring  
+
+##### **3. KServe Deployment Layer (KServeDeploymentEngine)**  
+- Docker image build  
+- InferenceService creation  
+- readiness checks  
+- storage‑URI validation  
+- backend selection (ONNX/Torch/Sklearn)  
+
+##### **4. Inference Pipeline Layer (InferencePipelineEngine)**  
+- dataset preprocessing  
+- deterministic inference execution  
+- postprocessing & scraping  
+- artifact storage  
+- structured logging  
+
+##### **5. Drift Monitoring Layer (DriftMonitor)**  
+- PSI/KS/JS metrics  
+- entropy drift  
+- feature‑distribution visualization  
+- drift severity classification  
+
+##### **6. Performance Monitoring Layer (PerformanceMonitor)**  
+- mean/p95/p99 latency  
+- jitter  
+- throughput curves  
+- CPU/GPU usage  
+- autoscaling readiness  
+
+##### **7. Metadata Layer (MetadataStore)**  
+- inference metadata  
+- drift metadata  
+- performance metadata  
+- deployment metadata  
+- reproducible inference records  
+
+##### **8. GUI Layer (OrchestratorGUI)**  
+- system inspection panel  
+- Crossplane account generator  
+- KServe inference pipeline  
+- drift/performance dashboard  
+- log viewer  
+- export (JSON/CSV/PDF)  
+
+#### 📌 **Technologies Used**
+
+##### ✔ Cloud‑Native  
+- **Crossplane**  
+- **KServe**  
+- **Kubernetes**  
+- **Podman/Docker**
+
+##### ✔ ML & Inference  
+- **ONNX Runtime**  
+- **PyTorch**  
+- **Scikit‑Learn**
+
+##### ✔ Orchestration  
+- **Python 3.12**  
+- **PySimpleGUI**  
+- **PowerShell UTF‑8 orchestration**
+
+##### ✔ Governance  
+- **structured logging**  
+- **metadata JSON stores**  
+- **deterministic inference semantics**
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Declarative Resource Pipeline  
+- generate YAML → apply → reconcile → validate  
+
+##### ✔ Deployment Pipeline  
+- build → deploy → ready → infer → store artifacts  
+
+##### ✔ Monitoring Pipeline  
+- drift → performance → metadata → dashboard  
+
+##### ✔ GUI Pipeline  
+- inspect → generate account → deploy → infer → visualize  
+
+#### 📊 **Observations from Real‑World Use**
+
+- Crossplane provisioning becomes deterministic  
+- KServe deployments stabilize across environments  
+- preprocessing/postprocessing becomes reproducible  
+- drift detection becomes transparent  
+- performance monitoring becomes actionable  
+- metadata enables audit‑ready inference reconstruction  
+- GUI unifies the entire workflow  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ declarative cloud resource provisioning  
+✔ reproducible KServe inference pipelines  
+✔ deterministic preprocessing/postprocessing  
+✔ drift/performance monitoring  
+✔ GUI‑based scientific workflow governance  
+✔ audit‑ready metadata & logs  
+✔ domain‑agnostic applicability (ML, HPC, quantum, hybrid research)  
+
+Project 35 unifies **Crossplane resource automation, KServe inference orchestration, drift/performance monitoring, and reproducible scientific governance** into a modern cloud‑native inference pipeline for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
