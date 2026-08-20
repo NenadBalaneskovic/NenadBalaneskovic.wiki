@@ -5279,3 +5279,5 @@ The pipeline is fully implemented in Python and designed for deterministic, audi
 
 Project 35 unifies **Crossplane resource automation, KServe inference orchestration, drift/performance monitoring, and reproducible scientific governance** into a modern cloud‑native inference pipeline for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
+---
+
