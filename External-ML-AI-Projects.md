@@ -5025,7 +5025,7 @@ Project 34 unifies **deterministic ONNX export, backend‑agnostic conversion,
 
 ---
 
-### 📌 Project 35 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/main/CrossplaneKServeModelInferGUI/project35.md)  
+### 📌 Project 35 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/145bd85b324c6dd579e9f8a8dcd3385625590df6/CrossplaneKServeModelInferGUI/project35.md)  
 ```plaintext
 35. "Crossplane‑Driven KServe Inference GUI v1.0 (BLUEPRINT) – Declarative Cloud‑Native Inference Orchestration, Crossplane Resource Automation, KServe Model Deployment, Environment Validation, Drift & Performance Monitoring, Metadata‑Driven Governance & Reproducible Scientific Inference Pipelines"
 ```
