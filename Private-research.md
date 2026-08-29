@@ -96,7 +96,7 @@ The second interpretation is particularly relevant in **optical design** and **m
 
 ### **4. Fractional Generalization**
 
-Fractional calculus extends the concept of differentiation and integration to non‑integer orders. A fractional derivative of order $\mu \in \mathbb{R} \setminus \{1\}$ introduces **nonlocality** and **memory effects**: the derivative at a point depends on the entire history of the function. Applying this idea to the Euler–Lagrange equations yields the **fractional Euler–Lagrange equations**
+Fractional calculus extends the concept of differentiation and integration to non‑integer orders. A fractional derivative of order $(\mu\neq 1) \in \mathbb{R}$ introduces **nonlocality** and **memory effects**: the derivative at a point depends on the entire history of the function. Applying this idea to the Euler–Lagrange equations yields the **fractional Euler–Lagrange equations**
 
 $\frac{d^\mu}{d\xi^\mu} \left( \frac{dL}{d\dot{r}_j} \right) - \frac{dL}{dr_j} = 0, \qquad \mu \in \mathbb{R}.$
 
