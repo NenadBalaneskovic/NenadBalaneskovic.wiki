@@ -235,14 +235,11 @@ Fractional Euler–Lagrange equations introduce several new features into this f
 
 If ray propagation obeys fractional dynamics, the ABCD matrices may need to incorporate fractional operators. Instead of scalar entries, one may obtain matrices of the form
 
-\[
-\begin{pmatrix}
-A(\mu) & B(\mu) \\
-C(\mu) & D(\mu)
-\end{pmatrix},
-\]
 
-where each entry depends on the fractional order \( \mu \). These matrices may represent:
+| A($\mu$)   B($\mu$) |  
+| C($\mu$)   D($\mu$) |
+
+where each entry depends on the fractional order $\mu$. These matrices may represent:
 
 - **nonlocal propagation**,  
 - **memory‑dependent focusing**,  
@@ -262,11 +259,9 @@ The paraxial approximation assumes small angles and slowly varying fields. Fract
 
 Optical elements such as lenses, mirrors, and interfaces may acquire fractional transfer functions. For example, a fractional lens might have a focal length that depends on the fractional order:
 
-\[
-f(\mu) = f_0 \, \lambda(\mu),
-\]
+$f(\mu) = f_0 \\, \lambda(\mu),$
 
-where \( \lambda(\mu) \) encodes nonlocal or memory effects.
+where $\lambda(\mu)$ encodes nonlocal or memory effects.
 
 #### **7.4 Fractional Ray Bundles**
 
