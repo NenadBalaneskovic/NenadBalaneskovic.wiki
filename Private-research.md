@@ -155,15 +155,13 @@ Such a mapping would imply that fractional differentiation modifies the effectiv
 
 To illustrate how a fractional derivative order $\mu^*$ might map one optical geometry to another, consider two distinct refractive‑index distributions represented by matrices $\hat{n}$ and $\hat{n}'$, with corresponding metrics
 
-$\hat{g} = (\hat{n})^2,
-\qquad
-\hat{g}' = (\hat{n}')^2.$
+$\hat{g} = (\hat{n})^2,\qquad \hat{g}' = (\hat{n}')^2.$
 
 Suppose that in the classical case $\mu = 1$, a ray path $\vec{r}(\xi)$ satisfies the Euler–Lagrange equations associated with $\hat{g}$. Now imagine that we apply a fractional Euler–Lagrange operator of order $\mu^*$ to the same Lagrangian structure. The resulting fractional ray equation may produce a new trajectory $\vec{r}'(\xi)$ that corresponds to the geometry $\hat{g}'$.
 
 This hypothetical mapping can be expressed symbolically as
 
-$\mathcal{E}_{\mu^*}[\hat{g}, \vec{r}] = \mathcal{E}_{1}[\hat{g}', \vec{r}'].$
+$E_{\mu*} [\hat{g}, r] = E_{1} [\hat{g}', r'].$
 
 Here, $\mathcal{E}_{\mu}$ denotes the Euler–Lagrange operator of order $\mu$. If such a relationship holds, then the fractional order $\mu^*$ acts as a **geometric transformer**, modifying the effective curvature or anisotropy of the optical space.
 
