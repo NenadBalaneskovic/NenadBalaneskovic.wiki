@@ -5282,12 +5282,10 @@ Project 35 unifies **Crossplane resource automation, KServe inference orchestr
 
 ---
 
-### 📌 **Project 36 — Details [(github.com in Bing)](https://www.bing.com/search?q="https%3A%2F%2Fgithub.com%2FNenadBalaneskovic%2FExternalProjects%2Fblob%2Fmain%2FPyDependencyInspector%2Fproject36.md")**  
+### 📌 **Project 36 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/86704078654d9bb270be569cfe3922ef1d4f8a98/GenericPyDependencyInspector/project36.md)  
 ```plaintext
 36. "Py‑Dependency Inspector GUI v1.0 (BLUEPRINT) – Deterministic Python Dependency Analysis, Wheel & Native‑Library Inspection, Platform Compatibility Evaluation, Documentation Retrieval, Build‑Report Generation, Reproducible Container Preparation & Scientific‑Grade Dependency Intelligence"
 ```
-
----
 
 >## **Executive Summary**
 >
