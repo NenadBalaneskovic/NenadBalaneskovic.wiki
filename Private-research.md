@@ -81,30 +81,24 @@ This dependence introduces nonlinearity into the ray equations, as the geometry 
 
 ### **3. Euler–Lagrange Equations in Optical Form**
 
-The extremization of the action \( S \) leads to the **Euler–Lagrange equations**
+The extremization of the action $S$ leads to the **Euler–Lagrange equations**
 
-\[
-\frac{d^\mu}{d\xi^\mu} \left( \frac{dL}{d\dot{r}_j} \right)
-- \frac{dL}{dr_j} = 0, \qquad j = 1,2,3.
-\]
+$\frac{d^\mu}{d\xi^\mu} \left( \frac{dL}{d\dot{r}_j} \right) - \frac{dL}{dr_j} = 0, \qquad j = 1,2,3.$
 
-In conventional mechanics, one chooses \( \mu = 1 \), corresponding to first‑order differentiation. These equations describe how the geometry \( \hat{g} \) determines the ray path \( \vec{r}(\xi) \). Because \( \hat{n} \) depends on \( \vec{r} \), the equations are nonlinear and must often be solved numerically.
+In conventional mechanics, one chooses $\mu = 1$, corresponding to first‑order differentiation. These equations describe how the geometry $\hat{g}$ determines the ray path $\vec{r}(\xi)$. Because $\hat{n}$ depends on $\vec{r}$, the equations are nonlinear and must often be solved numerically.
 
 The Euler–Lagrange equations can be interpreted in two complementary ways:
 
-1. **Forward problem:** Given a geometry \( \hat{g} \), compute the ray path \( \vec{r}(\xi) \).  
-2. **Inverse problem:** Given a ray path \( \vec{r}(\xi) \), deduce the geometry \( \hat{g} \) that produces it.
+1. **Forward problem:** Given a geometry $\hat{g}$, compute the ray path $\vec{r}(\xi)$.  
+2. **Inverse problem:** Given a ray path $\vec{r}(\xi)$, deduce the geometry $\hat{g}$ that produces it.
 
 The second interpretation is particularly relevant in **optical design** and **metamaterial engineering**, where one seeks to construct media that guide light along prescribed trajectories.
 
 ### **4. Fractional Generalization**
 
-Fractional calculus extends the concept of differentiation and integration to non‑integer orders. A fractional derivative of order \( \mu \in \mathbb{R} \setminus \{1\} \) introduces **nonlocality** and **memory effects**: the derivative at a point depends on the entire history of the function. Applying this idea to the Euler–Lagrange equations yields the **fractional Euler–Lagrange equations**
+Fractional calculus extends the concept of differentiation and integration to non‑integer orders. A fractional derivative of order $\mu \in \mathbb{R} \setminus \{1\}$ introduces **nonlocality** and **memory effects**: the derivative at a point depends on the entire history of the function. Applying this idea to the Euler–Lagrange equations yields the **fractional Euler–Lagrange equations**
 
-\[
-\frac{d^\mu}{d\xi^\mu} \left( \frac{dL}{d\dot{r}_j} \right)
-- \frac{dL}{dr_j} = 0, \qquad \mu \in \mathbb{R}.
-\]
+$\frac{d^\mu}{d\xi^\mu} \left( \frac{dL}{d\dot{r}_j} \right) - \frac{dL}{dr_j} = 0, \qquad \mu \in \mathbb{R}.$
 
 This generalization raises fundamental questions about the nature of light propagation in complex media.
 
