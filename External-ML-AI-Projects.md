@@ -5281,3 +5281,266 @@ Project 35 unifies **Crossplane resource automation, KServe inference orchestr
 
 ---
 
+### 📌 **Project 36 — Details [(github.com in Bing)](https://www.bing.com/search?q="https%3A%2F%2Fgithub.com%2FNenadBalaneskovic%2FExternalProjects%2Fblob%2Fmain%2FPyDependencyInspector%2Fproject36.md")**  
+```plaintext
+36. "Py‑Dependency Inspector GUI v1.0 (BLUEPRINT) – Deterministic Python Dependency Analysis, Wheel & Native‑Library Inspection, Platform Compatibility Evaluation, Documentation Retrieval, Build‑Report Generation, Reproducible Container Preparation & Scientific‑Grade Dependency Intelligence"
+```
+
+---
+
+>## **Executive Summary**
+>
+>### **The Modern Python Dependency Challenge**
+>
+>Python’s packaging ecosystem is powerful but notoriously fragmented.  
+>Real‑world scientific, enterprise, and containerized environments suffer from:
+>
+>- opaque transitive dependencies  
+>- missing wheels for critical platforms  
+>- native‑library incompatibilities  
+>- non‑deterministic resolver behavior  
+>- fragile container builds  
+>- inconsistent metadata across versions  
+>- incomplete documentation  
+>- unpredictable dependency trees  
+>
+>These issues directly impact:
+>
+>- reproducibility  
+>- container stability  
+>- scientific governance  
+>- enterprise compliance  
+>- cross‑platform portability  
+>- deterministic build pipelines  
+>
+>Traditional approaches rely on:
+>
+>- manual pip installs  
+>- ad‑hoc dependency inspection  
+>- trial‑and‑error wheel collection  
+>- inconsistent metadata parsing  
+>- fragile Dockerfile debugging  
+>- no unified GUI for dependency intelligence  
+>
+>None provide a **deterministic, GUI‑driven, static‑analysis‑based dependency intelligence system**.
+>
+>### **Solution Overview**
+>
+>**Project 36 introduces a deterministic, GUI‑driven Python dependency‑analysis ecosystem** combining:
+>
+>- **Dependency Analysis Engine** for hierarchical dependency resolution  
+>- **Wheel Inspector** for platform‑tag and Python‑ABI evaluation  
+>- **Native Library Detector** for `.so`/`.pyd`/`.dylib` identification  
+>- **Platform Compatibility Evaluator** for OS‑profile matching  
+>- **Documentation Retrieval System** for sanitized README/homepage extraction  
+>- **Build Report System** for reproducible dependency intelligence  
+>- **Export System** for requirements.txt, wheel lists, logs, and reports  
+>- **GUI Orchestrator** for unified, user‑friendly control  
+>
+>The architecture integrates:
+>
+>- **Metadata Extractor** for PyPI JSON metadata  
+>- **Dependency Resolver** for deterministic tree construction  
+>- **Wheel Inspector** for cross‑platform wheel analysis  
+>- **Native Library Detector** for compiled‑extension awareness  
+>- **Platform Evaluator** for OS‑profile compatibility  
+>- **Documentation Fetcher** for safe Markdown/HTML retrieval  
+>- **Report Aggregator** for structured build reports  
+>- **Log Aggregator** for transparent diagnostics  
+>- **GUI Panels** for dependency, documentation, logs, and export  
+>
+>### **Business Impact**
+>
+>Project 36 enables organizations to:
+>
+>- guarantee **deterministic dependency analysis**  
+>- prepare **reproducible container environments**  
+>- eliminate **dependency‑hell debugging cycles**  
+>- ensure **platform‑compatible wheel selection**  
+>- provide **audit‑ready dependency intelligence**  
+>- unify dependency inspection into a single GUI  
+>- accelerate **scientific and enterprise Python workflows**  
+>
+>### **Consulting Relevance**
+>
+>Project 36 operationalizes:
+>
+>- reproducible Python dependency management  
+>- deterministic wheel selection for containers  
+>- GUI‑based dependency governance  
+>- metadata‑driven scientific reproducibility  
+>- cross‑platform compatibility evaluation  
+>- enterprise dependency‑risk assessment  
+>
+>It is directly applicable to:
+>
+>- ML engineering consulting  
+>- containerization modernization  
+>- reproducible research environments  
+>- enterprise Python governance  
+>- scientific‑computing dependency analysis  
+>- HPC/ML hybrid‑workflow preparation  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 36 supports:
+>
+>- **transparent dependency workflows**  
+>- **auditable metadata & logs**  
+>- **reproducible build reports**  
+>- **secure documentation sanitization**  
+>- **open‑science alignment**  
+>- **responsible compute‑resource usage**  
+>
+>The system ensures that dependency analysis is **traceable, explainable, and reproducible**, supporting sustainable scientific‑computing governance.
+
+#### 📝 **Description**
+
+Project 36 simulates the role of a **Python Dependency Intelligence Architect** tasked with designing a **deterministic, reproducible, GUI‑driven dependency‑analysis system** for scientific, enterprise, ML, and containerized Python environments.
+
+The system integrates:
+
+- **Metadata Extractor** for PyPI JSON metadata  
+- **Dependency Resolver** for hierarchical dependency trees  
+- **Wheel Inspector** for ABI/platform compatibility  
+- **Native Library Detector** for compiled‑extension awareness  
+- **Platform Evaluator** for OS‑profile matching  
+- **Documentation Retrieval System** for sanitized README/homepage extraction  
+- **Build Report System** for structured dependency intelligence  
+- **Export System** for reproducible artifacts  
+- **GUI Orchestrator** for unified control  
+
+The pipeline is fully implemented in Python and designed for deterministic, auditable dependency analysis.
+
+#### **Core Components**
+
+##### **1. Dependency Analysis Layer (Dependency Resolver)**  
+- recursive dependency resolution  
+- cycle detection  
+- optional dependency identification  
+- PEP 440 version‑constraint parsing  
+- deterministic tree construction  
+
+##### **2. Metadata Layer (Metadata Extractor)**  
+- PyPI JSON metadata retrieval  
+- summary/license/homepage extraction  
+- dependency string normalization  
+- malformed‑metadata handling  
+
+##### **3. Wheel Analysis Layer (Wheel Inspector)**  
+- wheel filename parsing  
+- Python‑ABI tag extraction  
+- platform‑tag evaluation  
+- wheel availability mapping  
+- source‑only detection  
+
+##### **4. Native Library Layer (Native Library Detector)**  
+- `.so` / `.pyd` / `.dylib` detection  
+- compiled‑extension flagging  
+- container‑compatibility warnings  
+
+##### **5. Platform Compatibility Layer (Platform Evaluator)**  
+- OS‑profile matching  
+- Python‑version compatibility  
+- wheel‑availability scoring  
+- compatibility matrix generation  
+
+##### **6. Documentation Layer (Documentation Retrieval System)**  
+- README extraction  
+- homepage fallback  
+- HTML sanitization  
+- Markdown rendering  
+- documentation caching  
+
+##### **7. Build Report Layer (Build Report System)**  
+- metadata section  
+- dependency summary  
+- wheel summary  
+- native‑library summary  
+- compatibility matrix  
+- documentation overview  
+- diagnostic summary  
+
+##### **8. Export Layer (Export System)**  
+- requirements.txt generation  
+- wheel list export  
+- build report export  
+- log export  
+- documentation bundle export  
+
+##### **9. GUI Layer (OrchestratorGUI)**  
+- dependency panel  
+- documentation panel  
+- log panel  
+- export dialog  
+- OS‑profile selector  
+- scan orchestrator  
+
+#### 📌 **Technologies Used**
+
+##### ✔ Python Packaging  
+- **PyPI JSON API**  
+- **PEP 440 / PEP 508 / PEP 427**  
+- **packaging** library  
+- **wheel** metadata  
+
+##### ✔ Static Analysis  
+- **Python 3.12**  
+- **packaging.specifiers**  
+- **HTML sanitization**  
+- **deterministic parsing**  
+
+##### ✔ GUI  
+- **PyQt5 / PySide6**  
+- **Qt signals/slots**  
+- **incremental rendering**  
+
+##### ✔ Container Preparation  
+- **Docker / Podman**  
+- **manylinux / win_amd64 wheel tags**  
+- **native‑library awareness**  
+
+##### ✔ Governance  
+- **structured logs**  
+- **audit‑ready build reports**  
+- **metadata‑driven reproducibility**  
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Analysis Pipeline  
+- metadata → dependencies → wheels → native libs → compatibility  
+
+##### ✔ Documentation Pipeline  
+- fetch → sanitize → render → cache  
+
+##### ✔ Report Pipeline  
+- aggregate → structure → export  
+
+##### ✔ GUI Pipeline  
+- scan → inspect → document → log → export  
+
+#### 📊 **Observations from Real‑World Use**
+
+- dependency trees become transparent  
+- wheel availability becomes predictable  
+- native‑library risks become visible  
+- container builds become reproducible  
+- documentation becomes accessible  
+- diagnostics become actionable  
+- build reports become audit‑ready  
+- GUI unifies the entire workflow  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ deterministic dependency analysis  
+✔ reproducible container preparation  
+✔ platform‑aware wheel selection  
+✔ native‑library risk mitigation  
+✔ GUI‑based dependency governance  
+✔ audit‑ready metadata & logs  
+✔ domain‑agnostic applicability (ML, HPC, enterprise, scientific research)  
+
+Project 36 combines **dependency analysis, wheel inspection, documentation retrieval, compatibility evaluation, and reproducible build‑report generation** into a modern Python dependency‑intelligence pipeline for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
