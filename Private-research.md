@@ -106,7 +106,7 @@ This generalization raises fundamental questions about the nature of light propa
 
 #### **5.1 Conceptual Implications**
 
-Allowing \( \mu \neq 1 \) modifies the local character of the ray equations. Fractional derivatives are inherently nonlocal, meaning that the ray’s evolution at a given point depends on its entire past trajectory. Physically, this could correspond to light interacting with a medium that exhibits **long‑range correlations**, **memory**, or **fractal structure**.
+Allowing $\mu \neq 1$ modifies the local character of the ray equations. Fractional derivatives are inherently nonlocal, meaning that the ray’s evolution at a given point depends on its entire past trajectory. Physically, this could correspond to light interacting with a medium that exhibits **long‑range correlations**, **memory**, or **fractal structure**.
 
 #### **5.2 Mathematical Consequences**
 
@@ -115,14 +115,14 @@ The fractional derivative can be defined in several ways, such as the **Riemann�
 - **Riemann–Liouville derivative:** emphasizes historical dependence, suitable for media with cumulative memory.  
 - **Caputo derivative:** better suited for initial‑value problems, as it allows standard boundary conditions.
 
-The fractional Euler–Lagrange equations become **integro‑differential equations**, where the ray path \( \vec{r}(\xi) \) depends on an integral over its previous states. This introduces damping‑like or dispersive effects even in purely geometric optics.
+The fractional Euler–Lagrange equations become **integro‑differential equations**, where the ray path $\vec{r}(\xi)$ depends on an integral over its previous states. This introduces damping‑like or dispersive effects even in purely geometric optics.
 
 #### **5.3 Physical Interpretation**
 
 Fractional derivatives may represent:
 
 - **Nonlocal optical response:** The refractive index at a point depends on the field distribution over a finite region.  
-- **Anomalous refraction:** Rays bend in ways not predicted by local gradients of \( n(\vec{r}) \).  
+- **Anomalous refraction:** Rays bend in ways not predicted by local gradients of $n(\vec{r})$.  
 - **Effective medium behavior:** Fractional order corresponds to propagation through a medium with sub‑wavelength structure or fractal geometry.  
 - **Generalized Fermat principle:** The extremization of the action involves fractional variations, leading to new classes of stationary paths.
 
@@ -132,17 +132,15 @@ In such systems, the ray path may no longer minimize the optical path length in 
 
 #### **6.1 The Hypothesis**
 
-Is there a special fractional order \( \mu^* \) such that a ray path \( \vec{r}(\xi) \) associated with a metric \( \hat{g} \) can be mapped to another ray path \( \vec{r}'(\xi) \) associated with a different metric \( \hat{g}' \)? This question explores whether fractional calculus can serve as a **transformative bridge** between distinct optical geometries.
+Is there a special fractional order $\mu^*$ such that a ray path $\vec{r}(\xi)$ associated with a metric $\hat{g}$ can be mapped to another ray path $\vec{r}'(\xi)$ associated with a different metric $\hat{g}'$? This question explores whether fractional calculus can serve as a **transformative bridge** between distinct optical geometries.
 
 #### **6.2 Mathematical Framework**
 
-Let the classical Euler–Lagrange operator be \( \mathcal{E}_1 \) and its fractional counterpart \( \mathcal{E}_\mu \). If there exists a \( \mu^* \) such that
+Let the classical Euler–Lagrange operator be $\mathcal{E}_1$ and its fractional counterpart $\mathcal{E}_\mu$. If there exists a $\mu^*$ such that
 
-\[
-\mathcal{E}_{\mu^*}[\hat{g}] = \mathcal{E}_1[\hat{g}'],
-\]
+$\mathcal{E}_{\mu^*}[\hat{g}] = \mathcal{E}_1[\hat{g}'],$
 
-then the fractional order effectively **transforms** the geometry \( \hat{g} \) into \( \hat{g}' \). This could be interpreted as a **fractional conformal transformation**, where the metric is rescaled or deformed by the fractional operator.
+then the fractional order effectively **transforms** the geometry $\hat{g}$ into $\hat{g}'$. This could be interpreted as a **fractional conformal transformation**, where the metric is rescaled or deformed by the fractional operator.
 
 #### **6.3 Physical Interpretation**
 
@@ -150,28 +148,24 @@ Such a mapping would imply that fractional differentiation modifies the effectiv
 
 - **Metric deformation:** Fractional order changes the curvature, producing equivalent ray paths in different geometries.  
 - **Optical duality:** A ray in a local medium could correspond to a different ray in a nonlocal medium.  
-- **Metamaterial analogy:** Adjusting \( \mu \) mimics the effect of designing materials with tailored anisotropy or dispersion.  
+- **Metamaterial analogy:** Adjusting $\mu$ mimics the effect of designing materials with tailored anisotropy or dispersion.  
 - **Conformal invariance:** Fractional operators may preserve certain optical invariants (e.g., phase or polarization) while altering spatial scaling.
 
 #### **6.4 Example Scenario: Fractional Mapping Between Optical Geometries**
 
-To illustrate how a fractional derivative order \( \mu^* \) might map one optical geometry to another, consider two distinct refractive‑index distributions represented by matrices \( \hat{n} \) and \( \hat{n}' \), with corresponding metrics
+To illustrate how a fractional derivative order $\mu^*$ might map one optical geometry to another, consider two distinct refractive‑index distributions represented by matrices $\hat{n}$ and $\hat{n}'$, with corresponding metrics
 
-\[
-\hat{g} = (\hat{n})^2,
+$\hat{g} = (\hat{n})^2,
 \qquad
-\hat{g}' = (\hat{n}')^2.
-\]
+\hat{g}' = (\hat{n}')^2.$
 
-Suppose that in the classical case \( \mu = 1 \), a ray path \( \vec{r}(\xi) \) satisfies the Euler–Lagrange equations associated with \( \hat{g} \). Now imagine that we apply a fractional Euler–Lagrange operator of order \( \mu^* \) to the same Lagrangian structure. The resulting fractional ray equation may produce a new trajectory \( \vec{r}'(\xi) \) that corresponds to the geometry \( \hat{g}' \).
+Suppose that in the classical case $\mu = 1$, a ray path $\vec{r}(\xi)$ satisfies the Euler–Lagrange equations associated with $\hat{g}$. Now imagine that we apply a fractional Euler–Lagrange operator of order $\mu^*$ to the same Lagrangian structure. The resulting fractional ray equation may produce a new trajectory $\vec{r}'(\xi)$ that corresponds to the geometry $\hat{g}'$.
 
 This hypothetical mapping can be expressed symbolically as
 
-\[
-\mathcal{E}_{\mu^*}[\hat{g}, \vec{r}] = \mathcal{E}_{1}[\hat{g}', \vec{r}'].
-\]
+$\mathcal{E}_{\mu^*}[\hat{g}, \vec{r}] = \mathcal{E}_{1}[\hat{g}', \vec{r}'].$
 
-Here, \( \mathcal{E}_{\mu} \) denotes the Euler–Lagrange operator of order \( \mu \). If such a relationship holds, then the fractional order \( \mu^* \) acts as a **geometric transformer**, modifying the effective curvature or anisotropy of the optical space.
+Here, $\mathcal{E}_{\mu}$ denotes the Euler–Lagrange operator of order $\mu$. If such a relationship holds, then the fractional order $\mu^*$ acts as a **geometric transformer**, modifying the effective curvature or anisotropy of the optical space.
 
 ##### **6.4.1 Fractional Curvature Deformation**
 
@@ -188,37 +182,33 @@ Thus, a ray that appears curved in one geometry may appear straight in another w
 
 Conformal transformations preserve angles but not distances. Fractional operators may produce analogous transformations in optical space. For example, a fractional derivative could rescale the metric as
 
-\[
-\hat{g}' = \lambda(\mu^*) \, \hat{g},
-\]
+$\hat{g}' = \lambda(\mu^*) \, \hat{g},$
 
-where \( \lambda(\mu^*) \) is a scalar or matrix‑valued function depending on the fractional order. This would preserve the directional structure of rays while altering their spatial scaling.
+where $\lambda(\mu^*)$ is a scalar or matrix‑valued function depending on the fractional order. This would preserve the directional structure of rays while altering their spatial scaling.
 
 ##### **6.4.3 Fractional Effective Media**
 
-In metamaterials, effective medium theory describes how microstructured materials behave like continuous media with exotic properties. Fractional calculus may provide a mathematical mechanism for describing such effective media. A fractional order \( \mu^* \) could correspond to:
+In metamaterials, effective medium theory describes how microstructured materials behave like continuous media with exotic properties. Fractional calculus may provide a mathematical mechanism for describing such effective media. A fractional order $\mu^*$ could correspond to:
 
 - **sub‑wavelength structuring**,  
 - **fractal microgeometry**,  
 - **nonlocal electromagnetic response**,  
 - **memory‑dependent refractive behavior**.
 
-In this interpretation, the mapping between \( \hat{g} \) and \( \hat{g}' \) reflects how fractional calculus captures the transition from a classical medium to a metamaterial.
+In this interpretation, the mapping between $\hat{g}$ and $\hat{g}'$ reflects how fractional calculus captures the transition from a classical medium to a metamaterial.
 
 ##### **6.4.4 Ray Equivalence Under Fractional Dynamics**
 
-Consider a ray path \( \vec{r}(\xi) \) that solves the classical Euler–Lagrange equations for a metric \( \hat{g} \). If a fractional order \( \mu^* \) exists such that the same path solves the fractional Euler–Lagrange equations for a different metric \( \hat{g}' \), then the ray is **fractionally equivalent** between the two geometries.
+Consider a ray path $\vec{r}(\xi)$ that solves the classical Euler–Lagrange equations for a metric $\hat{g}$. If a fractional order $\mu^*$ exists such that the same path solves the fractional Euler–Lagrange equations for a different metric $\hat{g}'$, then the ray is **fractionally equivalent** between the two geometries.
 
 This equivalence could be expressed as
 
-\[
-\vec{r}(\xi) \in \mathcal{R}(\hat{g}) 
+$\vec{r}(\xi) \in \mathcal{R}(\hat{g}) 
 \quad \Longleftrightarrow \quad
-\vec{r}(\xi) \in \mathcal{R}_{\mu^*}(\hat{g}'),
-\]
+\vec{r}(\xi) \in \mathcal{R}_{\mu^*}(\hat{g}'),$
 
-where \( \mathcal{R}(\hat{g}) \) denotes the set of classical ray paths and  
-\( \mathcal{R}_{\mu^*}(\hat{g}') \) denotes the set of fractional ray paths.
+where $\mathcal{R}(\hat{g})$ denotes the set of classical ray paths and  
+$\mathcal{R}_{\mu^*}(\hat{g}')$ denotes the set of fractional ray paths.
 
 Such a relationship would be profound: it would imply that fractional calculus can **simulate** the optical behavior of one geometry within another.
 
@@ -229,7 +219,7 @@ If a fractional mapping exists, optical designers could:
 - **simulate curved‑space optics** using fractional operators in flat media,  
 - **design metamaterials that mimic gravitational lensing**,  
 - **engineer fractional lenses** whose behavior interpolates between classical geometries,  
-- **create optical systems with tunable geometry** by adjusting \( \mu \).
+- **create optical systems with tunable geometry** by adjusting $\mu$.
 
 This opens the door to a new class of optical devices where geometry is not fixed by material structure alone but can be dynamically tuned through fractional dynamics.
 
