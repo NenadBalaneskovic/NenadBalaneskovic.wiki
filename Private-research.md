@@ -61,29 +61,23 @@ Here, $\vec{r}(\xi) = (r_1(\xi), r_2(\xi), r_3(\xi))^T$ denotes the position vec
 
 ### **2. Geometry and the Refractive‑Index Matrix**
 
-The refractive‑index matrix \( \hat{n} \) is intimately connected to the **metric tensor** \( \hat{g} \) of the optical space through the relation
+The refractive‑index matrix \( \hat{n} \) is intimately connected to the **metric tensor** $\hat{g}$ of the optical space through the relation
 
-\[
-(\hat{n})^2 = \hat{g}.
-\]
+$(\hat{n})^2 = \hat{g}.$
 
-This equation establishes a bridge between optical properties and geometry. In isotropic media, \( \hat{n} = n \mathbf{I} \) and \( \hat{g} = n^2 \mathbf{I} \), where \( \mathbf{I} \) is the identity matrix. In anisotropic or engineered materials, however, \( \hat{g} \) may deviate from the Euclidean metric, producing curved light trajectories analogous to **geodesics** in general relativity.
+This equation establishes a bridge between optical properties and geometry. In isotropic media, $\hat{n} = n \mathbf{I}$ and $\hat{g} = n^2 \mathbf{I} $, where $\mathbf{I}$ is the identity matrix. In anisotropic or engineered materials, however, $\hat{g}$ may deviate from the Euclidean metric, producing curved light trajectories analogous to **geodesics** in general relativity.
 
-The ray path \( \vec{r}(\xi) \) and its derivative with respect to the arc‑length parameter are given by
+The ray path $\vec{r}(\xi)$ and its derivative with respect to the arc‑length parameter are given by
 
-\[
-\vec{r}' = \frac{d\vec{r}}{d\xi}
+$\vec{r}' = \frac{d\vec{r}}{d\xi}
 = \left( \frac{dr_1}{d\xi}, \frac{dr_2}{d\xi}, \frac{dr_3}{d\xi} \right)^T
-= (\dot{r}_1, \dot{r}_2, \dot{r}_3)^T.
-\]
+= (\dot{r}_1, \dot{r}_2, \dot{r}_3)^T.$
 
-Because the refractive index depends on position, and position depends on \( \xi \), the refractive‑index matrix is implicitly a function of \( \xi \):
+Because the refractive index depends on position, and position depends on $\xi$, the refractive‑index matrix is implicitly a function of $\xi$:
 
-\[
-\hat{n} = \hat{n}(\vec{r}(\xi)).
-\]
+$\hat{n} = \hat{n}(\vec{r}(\xi)).$
 
-This dependence introduces nonlinearity into the ray equations, as the geometry of space and the trajectory of light are coupled through \( \hat{n} \).
+This dependence introduces nonlinearity into the ray equations, as the geometry of space and the trajectory of light are coupled through $\hat{n}$.
 
 ### **3. Euler–Lagrange Equations in Optical Form**
 
