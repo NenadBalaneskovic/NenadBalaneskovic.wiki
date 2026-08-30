@@ -38,7 +38,7 @@ In the following I will describe some research projects that I tend to pursue in
 > [9] Cinlar, E.: "_Introduction to Stochastic Processes_", Dover Books (2013), 1st Ed.
 
 ## II. Fractional calculus and (quantum) Optics
-#### [**Fractional Lagrangian Optics — A Scientific Expansion**]()  
+#### [**Fractional Lagrangian Optics — A Scientific Expansion**](https://github.com/NenadBalaneskovic/NenadBalaneskovic/blob/7b7901eaa46986096dbd047239743cab4e87de99/fractional_QuantumOptics_project_text.pdf)  
 
 > __Literature__:  
 > [1] Leonhardt, U. / Philbin, T.: »_Geometry and Light - The Science of Invisibility_«, Dover Publications Inc. (2010), 1st Ed.  
