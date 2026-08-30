@@ -23,6 +23,7 @@ In the following I will describe some research projects that I tend to pursue in
 # Projects
 
 ## I. Forecasting of Time Series — Scientific Expansion
+#### **Modern Extrapolation Methodology — A Scientific Expansion**
 
 
 
