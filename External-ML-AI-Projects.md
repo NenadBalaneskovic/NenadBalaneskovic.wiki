@@ -88,7 +88,7 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 ## ML/AI Seasonal Reviews
 
 <p align="center">
-    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/b812ddd9bd3cad415c4e8518add2315af2f23031/SeasonalReviewsImage.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
+    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/88b2054f8ba678395be6d5e5451cc7a8e93fe3da/SeasonalReviewsImage2.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
     <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ece17ac177b3199206b8ddd4f920184f4678de6c/linux_detective.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
 </p>   
 
