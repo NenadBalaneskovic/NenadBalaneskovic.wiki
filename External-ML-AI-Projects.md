@@ -5749,6 +5749,6 @@ inspect → build → deploy → test → visualize
 ✔ audit‑ready operational transparency  
 ✔ domain‑agnostic applicability (ML, HPC, enterprise, scientific research)  
 
-Project 37 combines **GUI‑based orchestration, Streamlit‑based visualization, and API‑driven deployment automation** into a modern, reproducible container‑management ecosystem for scientific and enterprise computing.
+Project 37 combines **GUI‑based orchestration, Streamlit‑based visualization, and API‑driven deployment automation** into a modern, reproducible container‑management ecosystem for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
