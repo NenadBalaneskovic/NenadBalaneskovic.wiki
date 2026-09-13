@@ -41,7 +41,8 @@
 34. [Project 33: Slurm Orchestrator GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-33-details)
 35. [Project 34: ONNX Model Generator GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-34-details)
 36. [Project 35: Crossplane Driven KServe Inference GUIv1.0 (BLUEPRINT)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-35--details)
-37. [Project 36: Py-Dependency Inspector GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-36--details)
+37. [Project 36: Py-Dependency Inspector GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-36--details)  
+38. [Project 37: Container‑Orchestration GUI v1.0 (BLUEPRINT)]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -5285,7 +5286,7 @@ Project 35 unifies **Crossplane resource automation, KServe inference orchestr
 
 ### 📌 Project 36 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/86704078654d9bb270be569cfe3922ef1d4f8a98/GenericPyDependencyInspector/project36.md)  
 ```plaintext
-36. "Py‑Dependency Inspector GUI v1.0 (BLUEPRINT) – Deterministic Python Dependency Analysis, Wheel & Native‑Library Inspection, Platform Compatibility Evaluation, Documentation Retrieval, Build‑Report Generation, Reproducible Container Preparation & Scientific‑Grade Dependency Intelligence"
+36. "Py‑Dependency Inspector GUI v1.0 – Deterministic Python Dependency Analysis, Wheel & Native‑Library Inspection, Platform Compatibility Evaluation, Documentation Retrieval, Build‑Report Generation, Reproducible Container Preparation & Scientific‑Grade Dependency Intelligence"
 ```
 
 >## **Executive Summary**
@@ -5544,3 +5545,210 @@ Project 36 combines **dependency analysis, wheel inspection, documentation ret
 
 ---
 
+### 📌 Project 37 — [Details]() 
+```plaintext
+37. "Container‑Orchestration GUI v1.0 (BLUEPRINT) – Unified Developer and Customer Interface for API‑Driven Deployment, Registry Management, Service Lifecycle Control, and Streamlit‑Based Operational Visualization of Containerized Microservices"
+```
+
+>## **Executive Summary**
+>
+>### **The Modern Container Deployment Challenge**
+>
+>Enterprise and research clusters increasingly depend on **containerized microservices**.  
+>Yet, deployment pipelines remain fragmented and opaque:
+>
+>| **Pain Point** | **Impact** |
+>|----------------|------------|
+>| Manual YAML editing | Version drift, human error |
+>| CLI‑only workflows | Poor reproducibility |
+>| Registry tag inconsistency | Broken promotion paths |
+>| Limited visibility | Difficult debugging |
+>| No unified GUI | Disconnected developer & customer experience |
+>
+>These issues undermine:
+>
+>- reproducibility  
+>- auditability  
+>- operational transparency  
+>- customer onboarding  
+>- compliance readiness  
+>
+>### **Solution Overview**
+>
+>**Project 37 introduces a dual‑interface ecosystem**:
+>
+>- **Developer GUI** for deterministic image builds, registry pushes, YAML generation, and deployment orchestration  
+>- **Streamlit Portal** for customer‑facing service interaction, anonymization, inference, and AutoML workflows  
+>- **API Orchestrator** connecting both layers through hardened REST endpoints  
+>
+>The system unifies:
+>
+>| **Subsystem** | **Functionality** |
+>|---------------|------------------|
+>| Build Engine | Deterministic image creation |
+>| Registry Manager | Tag/version governance |
+>| Deployment API | YAML application & pod verification |
+>| Service Controller | Runtime health & observability |
+>| Streamlit Frontend | Customer operations & visualization |
+>| Presidio Module | Text/table anonymization |
+>| AutoML Module | Model training & inference |
+>| Metrics Collector | Structured logs & correlation IDs |
+>
+>### **Business Impact**
+>
+>Project 37 enables organizations to:
+>
+>- automate **API‑driven deployments**  
+>- unify **developer and customer workflows**  
+>- guarantee **registry and tag consistency**  
+>- provide **real‑time service visibility**  
+>- accelerate **customer onboarding**  
+>- ensure **audit‑ready operational transparency**  
+>
+>### **Consulting Relevance**
+>
+>Project 37 operationalizes:
+>
+>- reproducible container deployment pipelines  
+>- GUI‑based orchestration for Kubernetes and Docker environments  
+>- metadata‑driven service governance  
+>- privacy‑preserving customer interaction via Streamlit  
+>- deterministic promotion lifecycle management  
+>
+>Applicable to:
+>
+>- ML engineering consulting  
+>- enterprise container modernization  
+>- reproducible research environments  
+>- hybrid‑cloud orchestration  
+>- scientific‑computing service deployment  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 37 supports:
+>
+>- **transparent deployment workflows**  
+>- **auditable registry metadata**  
+>- **reproducible build reports**  
+>- **secure anonymization of customer data**  
+>- **responsible compute‑resource usage**  
+>
+>The system ensures that container deployment and service interaction are **traceable, explainable, and reproducible**, aligning with sustainable compute governance.
+
+#### 📝 **Description**
+
+Project 37 simulates the role of a **Container Deployment Architect** designing a **deterministic, GUI‑driven, API‑orchestrated deployment system** for scientific, enterprise, and hybrid‑cloud environments.
+
+The system integrates:
+
+- **Build Engine** for deterministic image creation  
+- **Registry Client** for tag/version management  
+- **Deployment API** for YAML generation and application  
+- **Service API** for runtime interaction and health checks  
+- **Streamlit Frontend** for customer operations  
+- **Presidio Module** for anonymization workflows  
+- **AutoML Module** for model training and inference  
+- **Metrics Collector** for structured logs and correlation IDs  
+- **GUI Orchestrator** for unified control  
+
+#### **Core Components**
+
+##### **1. Build Layer (Image Builder)**
+- multi‑stage Dockerfile generation  
+- wheel embedding & SBOM creation  
+- CVE scanning & tag assignment  
+- registry push automation  
+
+##### **2. Registry Layer (Registry Manager)**
+- semantic versioning  
+- tag consistency enforcement  
+- promotion gate validation  
+- audit‑log generation  
+
+##### **3. Deployment Layer (Deployment API)**
+- YAML generation (Deployment, Service, PDB)  
+- mesh annotation injection  
+- resource‑limit validation  
+- pod‑status monitoring  
+
+##### **4. Service Layer (Service Controller)**
+- health & readiness probes  
+- correlation‑ID propagation  
+- structured‑log aggregation  
+- metrics collection  
+
+##### **5. Streamlit Layer (Customer Portal)**
+- Presidio anonymization (text & tables)  
+- inference workflows  
+- AutoML training & prediction  
+- batch job orchestration  
+- correlation‑ID visualization  
+
+##### **6. Workflow Integration Layer**
+- Airflow‑like operator support  
+- Jupyter notebook clients  
+- REST‑based orchestration  
+
+##### **7. Observability Layer**
+- structured logs  
+- latency metrics  
+- error‑rate dashboards  
+- audit‑trail persistence  
+
+##### **8. GUI Layer (Developer Cockpit)**
+- environment inspection  
+- dependency graph visualization  
+- image build orchestration  
+- registry push control  
+- YAML deployment management  
+- service testing panel  
+
+#### 📌 **Technologies Used**
+
+| Domain | Technologies |
+|--------|---------------|
+| **Containerization** | Docker, Podman, Kubernetes |
+| **APIs** | FastAPI, REST, JSON |
+| **GUI** | PyQt6 / Tkinter |
+| **Frontend** | Streamlit |
+| **Security** | mTLS, CVE scanning |
+| **Observability** | Prometheus, structured logs |
+| **Workflow** | Airflow, Jupyter |
+| **Governance** | SBOM, audit logs |
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Deployment Pipeline  
+build → tag → push → generate YAML → deploy → test  
+
+##### ✔ Customer Pipeline  
+anonymize → infer → train → monitor  
+
+##### ✔ Observability Pipeline  
+log → metric → trace → audit  
+
+##### ✔ GUI Pipeline  
+inspect → build → deploy → test → visualize  
+
+#### 📊 **Observations from Real‑World Use**
+
+- deployments become reproducible  
+- registry tags remain consistent  
+- service health becomes transparent  
+- customer workflows become interactive  
+- anonymization becomes privacy‑safe  
+- metrics become actionable  
+- audit trails become complete  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ deterministic container deployment  
+✔ unified developer & customer interfaces  
+✔ reproducible promotion lifecycle  
+✔ privacy‑preserving service interaction  
+✔ audit‑ready operational transparency  
+✔ domain‑agnostic applicability (ML, HPC, enterprise, scientific research)  
+
+Project 37 combines **GUI‑based orchestration, Streamlit‑based visualization, and API‑driven deployment automation** into a modern, reproducible container‑management ecosystem for scientific and enterprise computing.
+
+---
