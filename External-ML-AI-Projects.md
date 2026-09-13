@@ -5545,7 +5545,7 @@ Project 36 combines **dependency analysis, wheel inspection, documentation ret
 
 ---
 
-### 📌 Project 37 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/6499b42b9b1c1e835c00b7b8f44c5460f94b5ff0/CVE_free_ImageBuilds_Concept/Project37.md) 
+### 📌 Project 37 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/00e3c090ec4edacf1826f822c895db2a6915c548/CVE_free_ImageBuilds_Concept/Project37.md) 
 ```plaintext
 37. "Container‑Orchestration GUI v1.0 (BLUEPRINT) – Unified Developer and Customer Interface for API‑Driven Deployment, Registry Management, Service Lifecycle Control, and Streamlit‑Based Operational Visualization of Containerized Microservices"
 ```
