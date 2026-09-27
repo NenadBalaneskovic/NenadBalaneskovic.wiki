@@ -42,7 +42,8 @@
 35. [Project 34: ONNX Model Generator GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-34-details)
 36. [Project 35: Crossplane Driven KServe Inference GUIv1.0 (BLUEPRINT)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-35--details)
 37. [Project 36: Py-Dependency Inspector GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-36--details)  
-38. [Project 37: Container‑Orchestration GUI v1.0 (BLUEPRINT)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project37details)
+38. [Project 37: Container‑Orchestration GUI v1.0 (BLUEPRINT)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project37details)  
+39. [Project 38: PQC Signature Lab & Crypto‑Agility v1.0]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -5750,5 +5751,195 @@ inspect → build → deploy → test → visualize
 ✔ domain‑agnostic applicability (ML, HPC, enterprise, scientific research)  
 
 Project 37 combines **GUI‑based orchestration, Streamlit‑based visualization, and API‑driven deployment automation** into a modern, reproducible container‑management ecosystem for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
+### 📌 Project 38 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/4a1ce7de1aecc6d88583184fe62f33d4a08b79af/PQC_SignatureLab/project38.md)
+```plaintext
+38. "PQC Signature Lab & Crypto‑Agility v1.0 – Benchmarking, Algorithm‑Agnostic Abstraction, and Live‑Service Demonstration of Post‑Quantum Digital Signatures (ECDSA vs. ML‑DSA‑65 vs. Falcon‑512) on Fedora Linux"
+```
+
+>## **Executive Summary**
+>
+>### **The Post-Quantum Migration Challenge**
+>
+>Organizations relying on classical public-key signatures face an approaching, but poorly operationalized, transition:
+>
+>| **Pain Point** | **Impact** |
+>|----------------|------------|
+>| Hard-coded signature algorithms | No path to swap ECDSA/RSA for PQC without a rewrite |
+>| Fragmented toolchains (`liboqs`, OS package managers, Python interpreters) | Build failures, silent linker misconfiguration |
+>| Pre-standardization naming drift (e.g. "Dilithium3" → "ML-DSA-65") | Broken integrations once NIST finalizes a standard |
+>| No empirical performance baseline | Migration decisions made on assumption, not measurement |
+>| Undocumented failure modes | Repeated debugging effort across teams and projects |
+>
+>These issues undermine:
+>
+>- migration readiness  
+>- reproducibility of benchmark claims  
+>- interoperability during hybrid classical/PQC transition periods  
+>- operational trust in "PQC is production-ready" claims  
+>- knowledge transfer across engineering teams  
+>
+>### **Solution Overview**
+>
+>**Project 38 introduces an end-to-end, reproducible PQC signature lab**:
+>
+>- **Benchmark Harness** for direct, apples-to-apples measurement of ECDSA, ML-DSA-65, and Falcon-512  
+>- **Crypto-Agility Layer** exposing a single algorithm-parameterized `sign()`/`verify()` interface  
+>- **Live Mini-Service** (FastAPI) demonstrating algorithm switching over a real HTTP boundary  
+>- **Presentation Notebook** unifying every artifact into one autonomous, fallback-capable live-demo narrative  
+>
+>The system unifies:
+>
+>| **Subsystem** | **Functionality** |
+>|---------------|------------------|
+>| Environment Setup Notebook | Toolchain validation, `liboqs` build/linker registration, shared utility module generation |
+>| Signature Lab Notebook | Keygen/sign/verify benchmarking across three algorithms |
+>| Crypto-Agility Module | Algorithm-agnostic signing interface with persistent, correctly-scoped keys |
+>| Mini-Service Notebook | FastAPI endpoints, request-logging middleware, HTTP latency measurement |
+>| Presentation Notebook | Artifact fallback/regeneration, live in-process and live HTTP demos |
+>| Documentation Series | 13-post + appendix written record of architecture, math, results, and debugging history |
+>
+>### **Business Impact**
+>
+>Project 38 enables organizations to:
+>
+>- **quantify** the real performance trade-offs of PQC signature migration before committing to one  
+>- **decouple** application code from any single signature algorithm  
+>- **demonstrate**, live, that crypto-agility carries no measurable "switching tax"  
+>- **de-risk** PQC pilots by front-loading environment and toolchain failures into a documented, one-time setup phase  
+>- **accelerate** onboarding of engineers new to PQC via a fully narrated debugging and mathematics record  
+>
+>### **Consulting Relevance**
+>
+>Project 38 operationalizes:
+>
+>- reproducible, algorithm-parameterized signature benchmarking  
+>- crypto-agile abstraction-layer design patterns applicable beyond signatures (KEMs, hybrid handshakes)  
+>- toolchain and environment risk isolation for native-dependency Python projects  
+>- honest, artifact-based technical documentation as a deliverable in its own right  
+>
+>Applicable to:
+>
+>- PQC migration readiness assessments  
+>- cryptographic engineering consulting  
+>- TLS/PKI modernization planning  
+>- security architecture training and onboarding  
+>- reproducible research environments  
+>
+>### **Compliance / ESG / Risk Management**
+>
+>Project 38 supports:
+>
+>- **traceable migration evidence** ahead of NIST IR 8547 deprecation timelines (RSA/ECC deprecated after 2030, disallowed after 2035)  
+>- **auditable benchmark artifacts** (JSON/CSV logs, versioned plots) rather than unverifiable performance claims  
+>- **explicit documentation of unresolved design gaps** (e.g. the `/verify` endpoint, fallback drift) rather than silent risk  
+>- **algorithm-diversity readiness**, positioning the codebase to add SLH-DSA or hybrid schemes without architectural rework  
+>
+>The system ensures that post-quantum signature adoption is **measured, reproducible, and explainable**, aligning with responsible cryptographic migration governance.
+
+#### 📝 **Description**
+
+Project 38 simulates the role of a **Post-Quantum Migration Engineer** designing a **reproducible, benchmarked, crypto-agile digital signature framework** for a Fedora Linux environment, intended as both a working reference implementation and a fully documented teaching artifact.
+
+The system integrates:
+
+- **Setup & Toolchain Layer** for `liboqs` build, dynamic linker registration, and interpreter validation  
+- **Signature Lab** for direct ECDSA / ML-DSA-65 / Falcon-512 benchmarking  
+- **Crypto-Agility Module** for algorithm-agnostic signing and verification  
+- **Mini-Service Layer** (FastAPI) for HTTP-exposed signing with request observability  
+- **Presentation Layer** for a single, autonomous, live-demo-ready notebook  
+- **Documentation Layer** (13-post series + references appendix) for architecture, mathematics, results, and lessons learned  
+
+#### **Core Components**
+
+##### **1. Environment Layer (`00_setup_environment`)**
+- native toolchain validation (`cmake`, `gcc`, `ninja-build`)  
+- `liboqs` source build & dynamic linker registration  
+- multi-interpreter `pip`/kernel mismatch resolution  
+- shared `utils.py` module generation  
+
+##### **2. Benchmark Layer (`01_signature_lab`)**
+- keygen / sign / verify timing across three algorithms  
+- signature-size measurement  
+- artifact export (`sizes.csv`, `timings.csv`, `signatures.pkl`)  
+
+##### **3. Crypto-Agility Layer (`02_crypto_agility`)**
+- unified `sign()` / `verify()` interface  
+- module-level, import-time key persistence  
+- algorithm-switching cost measurement  
+
+##### **4. Service Layer (`03_service_demo`)**
+- FastAPI `/sign`, `/verify`, `/requests` endpoints  
+- request-logging middleware  
+- end-to-end HTTP latency measurement  
+
+##### **5. Presentation Layer (`99_presentation`)**
+- artifact load-or-regenerate fallback logic  
+- live in-process signing demo  
+- independent, port-isolated live service demo  
+
+##### **6. Documentation Layer**
+- 13-part written series (architecture, math, results, debugging history)  
+- references & further-reading appendix  
+
+##### **7. Observability Layer**
+- structured request logs  
+- latency and signature-size plots  
+- environment/version snapshot (`pqc_libs.json`)  
+
+##### **8. Mathematical Foundation Layer**
+- Module-LWE / Module-SIS derivation (ML-DSA)  
+- NTRU lattice / GPV sampler derivation (Falcon)  
+- ring $R_q = \mathbb{Z}_q[x]/(x^n+1)$ algebra with worked example  
+
+#### 📌 **Technologies Used**
+
+| Domain | Technologies |
+|--------|---------------|
+| **PQC Cryptography** | liboqs, liboqs-python (ML-DSA-65, Falcon-512) |
+| **Classical Cryptography** | Python `cryptography` (ECDSA-P256) |
+| **APIs** | FastAPI, Uvicorn, REST, JSON |
+| **Data & Plotting** | pandas, Matplotlib |
+| **Environment** | Fedora Linux, `dnf`, `ldconfig`, Python venv |
+| **Notebooks** | Jupyter (`00`–`03`, `99`) |
+| **Documentation** | Markdown, Mermaid diagrams, LaTeX/Beamer |
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Setup Pipeline  
+validate toolchain → build liboqs → register linker → generate `utils.py`  
+
+##### ✔ Benchmark Pipeline  
+keygen → sign → verify → export sizes/timings → plot  
+
+##### ✔ Agility Pipeline  
+generate keys once → dispatch by algorithm label → sign/verify → measure switch cost  
+
+##### ✔ Service Pipeline  
+request → middleware log → `crypto_agility` → response → `/requests` audit  
+
+##### ✔ Presentation Pipeline  
+check artifact → load or regenerate → live demo → live service → consolidated report  
+
+#### 📊 **Observations from Real-World Use**
+
+- signature size is deterministic and fully reproducible across every measurement context  
+- PQC signing/verification outperformed ECDSA on this hardware, contrary to common assumption  
+- Falcon's key-generation cost is directly explained by its NTRU trapdoor construction  
+- HTTP/ASGI overhead dominates service latency for both PQC algorithms (~94–95% of total)  
+- crypto-agility introduces no measurable dispatch overhead  
+- fallback/regeneration code paths silently drift from fixed primary implementations unless structurally synchronized  
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ reproducible, algorithm-agnostic signature benchmarking  
+✔ zero-switching-tax crypto-agility architecture  
+✔ live, HTTP-exposed PQC signing demonstration  
+✔ fully documented toolchain and correctness-bug resolution history  
+✔ domain-agnostic applicability (TLS/PKI, code signing, firmware, certificate infrastructure)  
+
+Project 38 combines **reproducible benchmarking, algorithm-agnostic abstraction, and live-service demonstration** into a documented, teachable post-quantum signature migration reference for security engineering and consulting contexts.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
