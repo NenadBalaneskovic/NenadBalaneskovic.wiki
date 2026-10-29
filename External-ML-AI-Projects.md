@@ -43,7 +43,8 @@
 36. [Project 35: Crossplane Driven KServe Inference GUIv1.0 (BLUEPRINT)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-35--details)
 37. [Project 36: Py-Dependency Inspector GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-36--details)  
 38. [Project 37: Container‑Orchestration GUI v1.0 (BLUEPRINT)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project37details)  
-39. [Project 38: PQC Signature Lab & Crypto‑Agility v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-38--details)
+39. [Project 38: PQC Signature Lab & Crypto‑Agility v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-38--details)  
+40. [Project 39: Universal CI/CD GitHub Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-39--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
