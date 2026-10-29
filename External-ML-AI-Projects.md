@@ -6177,4 +6177,6 @@ By redirecting the Pip cache into the shared GitHub workspace, the pipeline avoi
 - Extend Mypy enforcement with library-specific plugins
 - Add artifact retention for test reports, coverage data, and build outputs
 
-Project 39 offers a robust, comprehensive and reliable CICD Gitlab pipeline structure that could be published as an organization-wide reusable GitHub repository template.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+Project 39 offers a robust, comprehensive and reliable CICD Gitlab pipeline structure that could be published as an organization-wide reusable GitHub repository template.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)  
+
+---
