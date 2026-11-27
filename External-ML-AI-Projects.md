@@ -6579,6 +6579,6 @@ Prompt Submission → Exact Prompt Lookup in SQLite → Reuse Existing Session (
 * Evaluate Wasserstein distance alongside regularized diagonal KL divergence and optionally design a transparent, user-visible failover policy
 * Generalize provider registration and endpoint configuration so additional providers can be added without hardcoding four integrations
 
-Project 41 delivers a working PyQt6 routing and multi-sample self-consistency diagnostic application that pairs official free-tier API transport and SQLite trajectory tracking with honest documentation of its operational trade-offs and calibration path.[[<<]](https://www.google.com/search?q=https://github.com/NenadBalaneskovic/ExternalProjects/wiki/External-ML-AI-Projects%23table-of-contents)
+Project 41 delivers a working PyQt6 routing and multi-sample self-consistency diagnostic application that pairs official free-tier API transport and SQLite trajectory tracking with honest documentation of its operational trade-offs and calibration path.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
