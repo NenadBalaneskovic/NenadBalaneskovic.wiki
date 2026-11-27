@@ -6180,3 +6180,210 @@ By redirecting the Pip cache into the shared GitHub workspace, the pipeline avoi
 Project 39 offers a robust, comprehensive and reliable CICD Gitlab pipeline structure that could be published as an organization-wide reusable GitHub repository template.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)  
 
 ---
+
+### 📌 Project 40 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/6e979ab75280bcecbdd211b5be52917f50519707/SemanticQuantumDrift/Project40_HallucinationSandbox.md)
+
+```plaintext
+40. "Physical Hallucination Sandbox & GUI Backend Blueprint v1.0 – Semantic Quantum Drift (SQD), Renormalization Group (RG) Coarse-Graining Instability, Token Co-Occurrence Graph Entropy, and Telemetry-Ready Phase-Space Evaluation"
+
+```
+
+> ## **Executive Summary**
+> 
+> 
+> ### **The Semantic & Structural Drift Challenge**
+> 
+> 
+> Organizations evaluating multi-step AI-agent responses against paradoxical or iterative prompts face a growing diagnostic gap between black-box accuracy checks and dynamical drift analysis:
+> | **Pain Point** | **Impact** |
+> | --- | --- |
+> | Uncalibrated live API and UI execution loops | High token cost, rate-limit friction, and slow experimentation cycles |
+> | Single-point or unregularized embedding drift checks | Numerically ill-conditioned covariance estimates and missed structural shifts |
+> | Small-sample high-dimensional estimation noise | Saturated scalar scores (`H_Score` near `1.0`) that obscure true stability differences |
+> | Embedding-only metrics ignoring token sequence order | Repetitive or looping text degeneracies going undetected in vector averages |
+> | Tight coupling between simulation loops and UI layers | Blocked interface threads and duplicated scientific logic across views |
+> 
+> 
+> These issues undermine:
+> * reproducible calibration across dynamical regimes
+> * clear separation between bounded, cyclic, and runaway trajectories
+> * numerical stability on small ensembles and high-dimensional spaces
+> * early detection of token-level repetition and structural disorder
+> * clean promotion of sandbox telemetry into a future GUI backend
+> 
+> 
+> ### **Solution Overview**
+> 
+> 
+> **Project 40 introduces a modular, telemetry-ready experimental sandbox** for measuring and visualizing semantic and structural drift in AI-agent trajectories:
+> * **Controlled Sandbox & GUI Backend Boundary** decoupling numerical diagnostics and orchestration from UI concerns
+> * **Regularized Diagonal KL Divergence (`SQD`)** measuring distributional shift with variance-floor conditioning (`epsilon_floor`)
+> * **Renormalization Group Coarse-Graining (`RG Instability`)** comparing full-space (`Lambda_0`) and dynamic-PCA (`Lambda_1`) KL divergence ratios
+> * **Sliding-Window Graph Entropy** tracking PageRank stationary entropy over directed token co-occurrence graphs (`window_size = 3`)
+> * **Dual-Track Experiment Orchestrator** sweeping `T = 0.0` and `T = 0.7` across `QM_PARADOX`, `SELF_REF_PARADOX`, and synthetic attractor regimes
+> * **Bounded Scalar `H_Score` & Phase-Space Telemetry** producing `H_Score` in `[0, 1)`, `definitive_flag`, CSV exports, and JSON payloads
+> 
+> 
+> The system unifies:
+> | **Subsystem** | **Functionality** |
+> | --- | --- |
+> | Configuration Layer | Declarative YAML schema (`configs/sandbox_defaults.yaml`) with zero hardcoded secrets |
+> | Embedding Layer | Deterministic SHA-256 ensemble generator (`DeterministicEmbeddingProvider`) and pluggable backend protocol |
+> | Numerical Metrics Engine | `QuantumRGDriftAnalyzer` computing `sqd_value`, `rg_instability`, `graph_entropy_drift`, `mean_drift`, and `trace_covariance` |
+> | Synthetic Agent Layer | `SyntheticAIAgent` modeling `stable_attractor`, `limit_cycle`, `dissipative_divergence`, `QM_PARADOX`, and `SELF_REF_PARADOX` |
+> | Guarded Live Bridge | `RealAIAgentBridge` wrapping `litellm` behind an explicit `allow_live_api=False` opt-in guard |
+> | Orchestration Layer | `ExperimentOrchestrator` running dual-temperature multi-step sweeps with baseline reference tracking |
+> | Evaluation & Export Layer | `HeterogeneousHallucinationEvaluator` and `export_experiment_to_csv` for `agent_responses.csv` and `phase_space_metrics.csv` |
+> | Visualization & Telemetry Layer | `PhaseSpacePlotter` generating headless `Agg` plots and structured JSON GUI telemetry payloads |
+> | Verification & CLI Layer | Pytest regression suite (`tests/test_metrics_and_evaluator.py`) and end-to-end runner (`run_sandbox.py`) |
+> 
+> 
+> ### **Business Impact**
+> 
+> 
+> Project 40 enables organizations to:
+> * **calibrate hallucination metrics offline** without burning live API quota or hitting rate limits during tuning
+> * **isolate numerical failure modes** such as small-sample high-dimensional variance noise and score saturation
+> * **detect structural text degradation** alongside vector-space displacement using token co-occurrence graph entropy
+> * **prepare a clean GUI backend contract** with structured `run_id`, summary stats, series arrays, and CSV/JSON artifacts
+> * **enforce safe live-model opt-in** through explicit configuration flags and environment-variable credential handling
+> * **verify mathematical invariants** automatically via unit tests covering PCA rank bounds, entropy edge cases, and `[0, 1)` bounds
+> 
+> 
+> ### **Consulting Relevance**
+> 
+> 
+> Project 40 operationalizes:
+> * physics- and information-inspired drift diagnostics for AI agents
+> * sandbox-to-GUI backend decoupling and telemetry schema design
+> * numerical stability guardrails for statistical estimators
+> * reproducible benchmark harnesses across paradoxical and synthetic regimes
+> * safe integration boundaries for optional external LLM bridges
+> * quantitative and visual phase-space trajectory analysis
+> 
+> 
+> Applicable to:
+> * AI reliability and hallucination research engineering
+> * backend telemetry architecture for interactive AI diagnostic GUIs
+> * model evaluation and threshold calibration workflows
+> * multi-temperature stability and sensitivity benchmarking
+> * defensive numerical Python and scientific pipeline engineering
+> * structured artifact export (`CSV` / `JSON`) for downstream analytics
+> 
+> 
+> ### **Compliance / ESG / Risk Management**
+> 
+> 
+> Project 40 supports:
+> * **secret hygiene** by keeping API credentials out of source files and YAML defaults via environment resolution
+> * **controlled external execution** by defaulting `RealAIAgentBridge` to `allow_live_api=False`
+> * **reproducible audit trails** through seeded runs, versioned schemas, `run_summary.json`, and exported CSV datasets
+> * **defensive numerical bounds** via positive variance floors, dynamic PCA component clamping, and strictly bounded `H_Score` in `[0, 1)`
+> * **testable reliability gates** through automated Pytest checks on edge cases, threshold logic, and end-to-end sweeps
+> * **clear epistemic boundaries** by distinguishing metaphorical physics intuition from formal mathematical guarantees
+> 
+> 
+> The system ensures that hallucination experimentation is **reproducible, numerically guarded, observable, and GUI-ready**, aligning with disciplined AI engineering and risk governance.
+
+#### 📝 **Description**
+
+Project 40 designs the role of an **AI Systems / Applied Research Engineer** building a **standalone Physical Hallucination Sandbox and GUI-ready telemetry backend** to test, calibrate, and benchmark semantic and structural drift metrics before exposing them to an interactive user interface.
+
+The architecture bridges offline research calibration with future GUI integration. It pairs deterministic ensemble embeddings, regularized diagonal KL divergence, PCA-based coarse-graining instability, and PageRank token-graph entropy with a dual-track experiment orchestrator, CSV exporters, and JSON telemetry builders.
+
+The system integrates:
+
+* **Configuration Layer** for centralized YAML settings across embeddings, graph entropy, evaluation thresholds, sweeps, and outputs
+* **Embedding Layer** for deterministic SHA-256 ensemble generation and pluggable vector backends
+* **Numerical Metrics Layer** for regularized diagonal KL divergence (`SQD`), coarse-grained PCA `RG instability`, and directed 3-gram graph entropy
+* **Synthetic Agent Layer** for controllable `stable_attractor`, `limit_cycle`, `dissipative_divergence`, `QM_PARADOX`, and `SELF_REF_PARADOX` trajectories
+* **Live Bridge Layer** for guarded `litellm.completion` access controlled by `allow_live_api=False`
+* **Orchestration Layer** for dual-temperature (`T = 0.0`, `T = 0.7`) multi-step sweeps relative to `step = 0` baselines
+* **Evaluation Layer** for bounded `H_Score` in `[0, 1)`, `definitive_flag` triage, and lossless CSV serialization
+* **Telemetry & Plotting Layer** for headless phase-space plots and structured GUI telemetry payloads
+* **Automation & CLI Layer** for Pytest invariant checks and single-command execution via `run_sandbox.py`
+
+#### **Core Components**
+
+##### **1. Configuration & Embedding Layer**
+
+* Declarative `configs/sandbox_defaults.yaml` with `schema_version`, `seed`, `ambient_dim`, thresholds, and file paths
+* `DeterministicEmbeddingProvider` generating reproducible `(N, ambient_dim)` ensembles via SHA-256 seeded RNG
+* Explicit `allow_live_api=False` default in `RealAIAgentBridge` with environment-variable credential lookup
+
+##### **2. Numerical Metrics Engine (`QuantumRGDriftAnalyzer`)**
+
+* Regularized diagonal Gaussian KL divergence (`calculate_diagonal_kl`) with Tikhonov-style `epsilon_floor` (`1e-6`)
+* Coarse-graining instability (`compute_rg_instability`) comparing PCA-projected (`dynamic_k`) macro KL against micro KL
+* Directed token co-occurrence graph (`window_size = 3`) with PageRank stationary entropy (`compute_graph_entropy`) and uniform fallback
+* Phase-space coordinates (`mean_drift` and `trace_covariance`) computed per step against `step = 0` baselines
+
+##### **3. Agent & Dual-Track Orchestration Layer**
+
+* Uniform `SandboxAgent` protocol and `AgentStepOutput` contract across synthetic and live bridges
+* `SyntheticAIAgent` modeling `stable_attractor`, `limit_cycle`, `dissipative_divergence`, `QM_PARADOX`, and `SELF_REF_PARADOX`
+* `ExperimentOrchestrator` executing multi-step sweeps across `temperatures` (`0.0`, `0.7`) and collecting `responses` and `metrics` rows
+
+##### **4. Evaluation, CSV Export & GUI Telemetry Layer**
+
+* `HeterogeneousHallucinationEvaluator` mapping weighted normalized drift through `1 - exp(-s)` into `H_Score` in `[0, 1)`
+* Configurable `definitive_flag` evaluation in `"any"` or `"all"` mode across `sqd_threshold`, `rg_threshold`, and `graph_entropy_drift_threshold`
+* `export_experiment_to_csv` writing `agent_responses.csv` and `phase_space_metrics.csv` with JSON-serialized nested fields
+* `PhaseSpacePlotter` producing headless `Agg` scatter/trajectory plots and `build_gui_telemetry_payload` dictionaries
+
+##### **5. Verification & Entry-Point Layer**
+
+* `tests/test_metrics_and_evaluator.py` testing KL stability, dynamic PCA rank bounds, graph entropy edge cases, `H_Score < 1.0`, bridge guards, and CSV/JSON outputs
+* `run_sandbox.py` orchestrating full YAML-driven sweeps and writing `phase_space.png` and `run_summary.json`
+
+#### 📌 **Technologies Used**
+
+| Domain | Technologies |
+| --- | --- |
+| **Programming Language** | Python 3, `dataclasses`, `typing` (`Protocol`, `Mapping`, `Sequence`) |
+| **Numerical & Scientific Stack** | NumPy, SciPy, scikit-learn (`PCA`) |
+| **Graph & Sequence Analysis** | NetworkX (`DiGraph`, `pagerank`), regular-expression tokenization |
+| **Data & Serialization** | pandas, PyYAML, JSON, CSV |
+| **Visualization & Telemetry** | Matplotlib (`Agg` backend), structured JSON telemetry payloads |
+| **Optional Live Bridge** | `litellm` (guarded behind explicit opt-in and environment variables) |
+| **Testing & Execution** | Pytest, `argparse` CLI runner (`run_sandbox.py`) |
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Sandbox-to-GUI Data Flow
+
+Config / Prompt Payloads → `ExperimentOrchestrator` (`T=0.0`, `T=0.7`) → `QuantumRGDriftAnalyzer` & `HeterogeneousHallucinationEvaluator` → CSV / JSON / Telemetry Payloads → Future GUI Backend Service
+
+##### ✔ Embedding & Coarse-Graining Pipeline
+
+Response / Window Texts → `DeterministicEmbeddingProvider` → `(mu_0, Sig_0)` & `(mu_t, Sig_t)` → Regularized Diagonal KL (`SQD`) + Dynamic PCA Subspace → `RG Instability` Ratio
+
+##### ✔ Token Graph & Entropy Pipeline
+
+Response Text → Lowercase Word Tokens → Sliding-Window (`w=3`) Directed Graph → PageRank Stationary Distribution → Shannon Entropy & `graph_entropy_drift`
+
+##### ✔ Evaluation & Artifact Pipeline
+
+Raw Step Metrics (`sqd_value`, `rg_instability`, `graph_entropy_drift`) → `HeterogeneousHallucinationEvaluator` → Bounded `H_Score` in `[0, 1)` & `definitive_flag` → `agent_responses.csv`, `phase_space_metrics.csv`, `run_summary.json`, `phase_space.png`
+
+#### 📈 **Performance & Calibration Characteristics**
+
+| Evaluation Dimension | Observed Behavior / Design Property | Practical Implication |
+| --- | --- | --- |
+| **Offline Execution Cost** | Zero external API calls when using `SyntheticAIAgent` + `DeterministicEmbeddingProvider` | Enables fast, free, repeatable calibration sweeps across regimes and temperatures |
+| **Small-Sample High-Dim KL** | Small ensembles (`n = 5`) in high dimensions (`d = 1536`) can saturate `tanh`-based `H_Score` near `1.0` | Pair `H_Score` with `definitive_flag` and raw sub-metrics; use `1 - exp(-s)` or tune scale/ensemble size |
+| **PCA Rank Clamping** | `_dynamic_pca_k` caps components by `max_pca_components`, `n_samples - 1`, and `n_features` | Prevents `sklearn` rank errors on small ensembles while preserving non-negative `rg_instability` |
+| **Graph Entropy Edge Cases** | Empty, single-token, or uniform-repeat texts return `0.0` entropy; PageRank falls back cleanly | Avoids division-by-zero or non-convergence crashes on short or degenerate responses |
+| **GUI Backend Readiness** | Headless `Agg` plotting plus `build_gui_telemetry_payload` (`summary`, `phase_space_points`, `series`) | Lets a GUI consume structured telemetry without embedding raw simulation loops in UI code |
+
+#### 🏆 **Next Architectural Milestones**
+
+* Add a dedicated GUI backend service layer (`run_benchmark`, `get_trajectory_table`, `get_phase_space_series`, `export_run_artifacts`) with background worker execution
+* Calibrate regime thresholds (`sqd_value`, `rg_instability`, `graph_entropy_drift`) and `saturation_scale` across empirical benchmark datasets
+* Benchmark alternative distributional distances (such as Wasserstein distance) alongside regularized diagonal KL divergence
+* Add formatting/markdown stripping before token-graph construction so markup does not skew structural entropy
+* Wire guarded live LLM and embedding providers for controlled comparison against synthetic attractor baselines
+
+Project 40 provides a modular, well-tested physical hallucination sandbox and telemetry blueprint that prepares drift metrics, CSV/JSON artifacts, and phase-space diagnostics for clean promotion into a future GUI backend.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
