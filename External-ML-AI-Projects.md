@@ -47,6 +47,7 @@
 40. [Project 39: Universal CI/CD GitHub Pipeline v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-39--details)
 41. [Project 40: Physical Hallucination Sandbox](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-40--details)
 42. [Project 41: AI-Agent Orchestration GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-41--details)
+43. [Project 42: GMX Email Downloader GUI v1.0]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -6582,3 +6583,236 @@ Prompt Submission → Exact Prompt Lookup in SQLite → Reuse Existing Session (
 Project 41 delivers a working PyQt6 routing and multi-sample self-consistency diagnostic application that pairs official free-tier API transport and SQLite trajectory tracking with honest documentation of its operational trade-offs and calibration path.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
 ---
+
+### 📌 Project 42 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/571b6c0dd38c769c997c5d64a883e40d7af2a866/GMX_Downloader/project_42_gmx_downloader_gui.md)
+
+```plaintext
+42. "GMX Email Downloader GUI v1.0 – Secure IMAP4_SSL Mailbox Archiving, Multi-Format .EML/.XML/.PDF Conversion Pipeline, PyQt5 Telemetry & Bar-Plot Dashboard, and PyInstaller Desktop Packaging"
+
+```
+
+> ## **Executive Summary**
+> 
+> 
+> ### **The Email Archiving & Multi-Format Export Challenge**
+> 
+> 
+> Users and engineers managing local backups of GMX mailboxes face recurring friction between raw IMAP protocol handling, structured document archiving, and desktop usability:
+> | **Pain Point** | **Impact** |
+> | --- | --- |
+> | Manual webmail export or fragile IMAP scripts | Tedious, error-prone backups with risk of incomplete attachment extraction or missed folders |
+> | Unstructured raw `.eml` storage alone | Difficult to inspect, audit, or share messages without a dedicated mail client |
+> | Missing character-encoding and filename sanitization | Decoding failures (`UTF-8` vs. `Latin-1`) and OS path errors on special characters in subjects or attachments |
+> | Opaque batch processing and server status | Lack of real-time progress feedback, unread/folder statistics, and persistent diagnostic logs |
+> | Python environment & `PATH` friction for end users | Dependency mismatches and packaging hurdles when distributing standalone desktop executables |
+> 
+> 
+> These issues undermine:
+> * reliable local archiving of emails and MIME attachments over encrypted IMAP
+> * standardized conversion from raw `.eml` messages to structured XML and readable A4 PDFs
+> * clear visibility into mailbox volume, unread counts, and live execution logs
+> * cross-machine reproducibility via pinned dependencies and PyInstaller resource resolution
+> * clean separation between UI presentation, logging, utilities, and mail-processing logic
+> 
+> 
+> ### **Solution Overview**
+> 
+> 
+> **Project 42 introduces a PyQt5 desktop email archiving and conversion application** that connects securely to GMX over `IMAP4_SSL` (`imap.gmx.com:993`), browses folder hierarchies, exports messages and attachments, and converts emails through an `.eml` → `.xml` → `.pdf` pipeline:
+> * **Centralized Configuration (`config.py`)** defining application metadata, `imap.gmx.com:993` endpoints, log filenames, progress bounds, and `ABOUT_TEXT`
+> * **Encrypted IMAP4_SSL Client & Mail Engine (`functions.py`, `GMX_Downloader_v1_0.py`)** handling credential login, folder hierarchy discovery (`LIST`), header/body previewing, and full `RFC822` retrieval
+> * **Multi-Format Archiving & Conversion Pipeline (`eml_to_xml`, `xml_to_pdf`)** saving raw `.eml` files, structured UTF-8 XML (`lxml` + `BeautifulSoup`), A4 wrapped PDFs (`ReportLab`), attachments, and `email_titles.json`
+> * **Multi-Sink Logging Architecture (`logger.py`)** routing `DEBUG` logs to UTF-8 `gmx_mail_downloader.log`, `INFO` logs to console, and real-time formatted entries to `QTextEditHandler`
+> * **PyQt5 GUI & Interactive Folder Analytics (`gui.py`, `GMX_Downloader_v1_0.py`)** combining `Fusion` azure-blue styling, `QTreeWidget`/`QListWidget` navigation, progress tracking, and a `Matplotlib` horizontal bar chart (`StatsPlotWidget`) with hover tooltips
+> * **Runtime & Packaging Utilities (`utilities.py`, `requirements.txt`, `main.py`)** providing `sys._MEIPASS`-aware `resource_path`, `sanitize_filepath`, dependency checks, and pinned package versions
+> 
+> 
+> The system unifies:
+> | **Subsystem** | **Functionality** |
+> | --- | --- |
+> | Entry Point & Lifecycle (`main.py`) | Initializes `QApplication`, configures root logging via `setup_logger()`, launches `GMXMailDownloader`, and manages clean exit |
+> | Configuration Module (`config.py`) | Centralizes `APP_NAME`, `APP_VERSION`, `IMAP_SERVER`, `IMAP_PORT`, `LOG_FILE`, `REQUIRED_PACKAGES`, and HTML `ABOUT_TEXT` |
+> | Core Mail & Export Engine (`functions.py`) | Implements `connect_to_gmx`, `load_folders`, `display_emails`, `email_selected`, `download_emails`, `eml_to_xml`, `xml_to_pdf`, `convert_to_pdf`, and `load_stats` |
+> | PyQt5 Desktop Interface (`gui.py`) | Renders the `Fusion`-styled window, `File`/`Manuals`/`About` menu bar, folder tree, email list, action buttons, `QProgressBar`, and live log pane |
+> | Multi-Target Logger (`logger.py`) | Configures UTF-8 file logging, console stream logging, and auto-scrolling `QTextEditHandler` for real-time GUI telemetry |
+> | Portability & Path Helpers (`utilities.py`) | Provides PyInstaller-compatible `resource_path()`, `sanitize_filepath()`, and `check_and_install_packages()` |
+> | Integrated Prototype & Plot View (`GMX_Downloader_v1_0.py`) | Adds modal `CustomInputDialog` login prompts, center `emailContent` reader, folder selection markers (`•`), and `StatsPlotWidget` hover tooltips |
+> | Dependency Manifest (`requirements.txt`) | Pins exact versions for `PyQt5`, `pdfkit`, `pypdf2`, `unidecode`, `lxml`, `reportlab`, `beautifulsoup4`, and `matplotlib` |
+> 
+> 
+> ### **Business Impact**
+> 
+> 
+> Project 42 enables users and small teams to:
+> * **archive GMX mailboxes locally in multiple formats** by exporting raw `.eml`, structured `.xml`, A4 `.pdf`, extracted attachments, and JSON subject indexes in unified workflows
+> * **monitor mailbox structure at a glance** through hierarchical folder trees with per-folder counts, total/unread counters, and interactive `Matplotlib` bar charts
+> * **maintain full operational transparency** via simultaneous UTF-8 file logs, console output, and live auto-scrolling GUI log panels
+> * **ensure cross-environment portability** using `PyInstaller`-aware resource resolution (`sys._MEIPASS`), filename character sanitization, and pinned `requirements.txt` versions
+> * **evolve cleanly from prototype to modular codebase** by separating configuration, logging, utilities, mail logic, and GUI presentation into dedicated modules
+> 
+> 
+> ### **Consulting Relevance**
+> 
+> 
+> Project 42 operationalizes:
+> * encrypted `IMAP4_SSL` client integration and RFC 822 / MIME multipart parsing in Python
+> * deterministic document transformation pipelines (`.eml` → `.xml` → `.pdf`) with fallback character decoding
+> * modular `PyQt5` desktop architecture separating UI widgets from mail-handling and logging services
+> * embedded `Matplotlib` (`FigureCanvasQTAgg`) data visualization with interactive mouse-hover annotations
+> * desktop packaging readiness (`PyInstaller` bundle path handling and dependency pinning)
+> * honest engineering documentation of architectural trade-offs and refactoring milestones
+> 
+> 
+> Applicable to:
+> * desktop email backup, compliance archiving, and document-conversion utilities
+> * `PyQt5` internal tools requiring live log streaming and embedded analytics charts
+> * legacy-to-structured data ingestion pipelines (`MIME`/`XML`/`PDF`/`JSON`)
+> * standalone Windows desktop distribution via `PyInstaller`
+> * modular refactoring of monolithic Python GUI prototypes
+> 
+> 
+> ### **Compliance / ESG / Risk Management**
+> 
+> 
+> Project 42 supports:
+> * **encrypted transport security** by connecting exclusively over SSL/TLS (`imaplib.IMAP4_SSL` on port `993`) rather than plaintext IMAP
+> * **local-first data sovereignty** by storing exported `.eml`, `.xml`, `.pdf`, attachment directories, `email_titles.json`, and logs directly on the user's local filesystem with zero third-party cloud relays
+> * **credential & encoding hygiene** through masked password dialogs (`QLineEdit.Password`), avoidance of hardcoded credentials in `config.py`, and `UTF-8`/`Latin-1` fallback decoding
+> * **auditability & error traceability** via structured timestamped logging across file (`gmx_mail_downloader.log`), console, and GUI sinks
+> * **explicit technical risk awareness** by documenting signal-signature alignment, background `QThread` offloading, XML tag sanitization, and external `wkhtmltopdf` binary requirements
+> 
+> 
+> The system ensures that mailbox retrieval, format conversion, and desktop reporting remain **secure, auditable, portable, and structured**, aligning with sound desktop software engineering practice.
+
+#### 📝 **Description**
+
+Project 42 designs the role of a **Python Desktop & Systems Engineer** building **GMX Email Downloader GUI v1.0**, a `PyQt5` desktop application that connects to GMX over `IMAP4_SSL`, navigates hierarchical mail folders, displays message previews and mailbox statistics, downloads emails with attachments, and converts `.eml` archives into structured `.xml` and A4 `.pdf` documents.
+
+The application pairs an iterative single-file implementation (`GMX_Downloader_v1_0.py`) with a modular multi-file architecture (`main.py`, `config.py`, `gui.py`, `functions.py`, `logger.py`, `utilities.py`, and `requirements.txt`).
+
+The system integrates:
+
+* **Entry Point & Configuration (`main.py`, `config.py`, `requirements.txt`)** for `QApplication` initialization, global constants (`imap.gmx.com:993`), and pinned dependency management
+
+
+* **IMAP4_SSL Client & Mail Operations (`functions.py`)** for authentication, folder listing, header/body retrieval, batch downloading, and attachment extraction
+
+
+* **Document Conversion Pipeline (`eml_to_xml`, `xml_to_pdf`, `convert_to_pdf`)** for parsing MIME parts into UTF-8 XML and generating line-wrapped A4 PDFs via `ReportLab`
+
+
+* **Multi-Destination Logging (`logger.py`)** for UTF-8 file persistence, console logging, and live `QTextEditHandler` updates in the GUI
+
+
+* **PyQt5 Interface & Interactive Analytics (`gui.py`, `GMX_Downloader_v1_0.py`)** for `Fusion`-styled layouts, credential dialogs, progress tracking, and `Matplotlib` folder charts
+
+
+* **Portability & Packaging Helpers (`utilities.py`)** for `PyInstaller` `sys._MEIPASS` resource paths, filename sanitization, and runtime package verification
+
+
+
+#### **Core Components**
+
+##### **1. Entry Point, Configuration & Dependency Pinning (`main.py`, `config.py`, `requirements.txt`)**
+
+* `main.py` initializes `QApplication(sys.argv)`, activates root logging via `setup_logger()`, displays `GMXMailDownloader`, and manages clean shutdown via `sys.exit(app.exec_())`
+
+
+* `config.py` centralizes `APP_NAME`, `APP_VERSION` (`"1.0"`), `IMAP_SERVER` (`"imap.gmx.com"`), `IMAP_PORT` (`993`), `LOG_FILE`, `ICON_PATH`, progress bar bounds, and HTML `ABOUT_TEXT`
+
+
+* `requirements.txt` pins exact versions for reproducible builds: `PyQt5==5.15.7`, `pdfkit==1.0.0`, `pypdf2==3.0.1`, `unidecode==1.3.6`, `lxml==4.9.3`, `reportlab==3.6.12`, `beautifulsoup4==4.12.2`, and `matplotlib==3.7.1`
+
+
+
+##### **2. IMAP Retrieval, Archiving & Conversion Engine (`functions.py`)**
+
+* `connect_to_gmx`, `load_folders`, `display_emails`, and `email_selected` establish `IMAP4_SSL` sessions, map IMAP folder paths, list `RFC822.HEADER` subjects, and render `text/plain` bodies
+
+
+* `download_emails` saves sequential `Email_{n}.eml` and `Email_{n}.xml` files, extracts MIME attachments into `Email_{n}_Attachments/`, updates `QProgressBar`, and writes `email_titles.json`
+
+
+* `eml_to_xml`, `xml_to_pdf`, and `convert_to_pdf` strip HTML tags with `BeautifulSoup`, serialize XML with `lxml.etree`, and paginate wrapped text onto `A4` pages using `ReportLab`
+
+
+
+##### **3. Logging & Portability Layer (`logger.py`, `utilities.py`)**
+
+* `setup_logger` configures the root logger at `DEBUG` level with a UTF-8 `FileHandler` (`gmx_mail_downloader.log`) and an `INFO`-level `StreamHandler`
+
+
+* `QTextEditHandler` subclasses `logging.Handler` to append formatted records directly into `self.log_display` and auto-scroll with `ensureCursorVisible()`
+
+
+* `utilities.py` supplies `resource_path` (supporting `sys._MEIPASS` for `PyInstaller`), `sanitize_filepath` (stripping OS-invalid characters), and `check_and_install_packages`
+
+
+
+##### **4. PyQt5 Desktop GUI & Telemetry Visualization (`gui.py`, `GMX_Downloader_v1_0.py`)**
+
+* `GMXMailDownloader` configures the `Fusion` style with an azure-blue palette (`QColor(0, 122, 204)`), `File`/`Manuals`/`About` menu actions, folder tree, message list, and log panel
+
+
+* `GMX_Downloader_v1_0.py` integrates `CustomInputDialog` for startup email/password prompts, a central read-only `emailContent` viewer, and `StatsPlotWidget` (`FigureCanvasQTAgg`) displaying sorted horizontal bar charts with mouse-hover folder tooltips
+
+
+
+#### 📌 **Technologies Used**
+
+| Domain | Technologies |
+| --- | --- |
+| **Desktop GUI Framework** | `PyQt5` (`5.15.7` — `QApplication`, `QWidget`, `QDialog`, `QTreeWidget`, `QListWidget`, `QTextEdit`, `QProgressBar`, `QMenuBar`, `Fusion` style) |
+| **Mail & MIME Protocols** | Python `imaplib` (`IMAP4_SSL` on port `993`), `email` (`BytesParser`, multipart traversal, `RFC822` / `RFC822.HEADER`) |
+| **XML, HTML & Text Parsing** | `lxml` (`4.9.3` — `etree`), `beautifulsoup4` (`4.12.2`), `unidecode` (`1.3.6`) |
+| **PDF Generation & Tooling** | `reportlab` (`3.6.12` — `A4` canvas & line wrapping), `pypdf2` (`3.0.1`), `pdfkit` (`1.0.0`) |
+| **Data Visualization & Export** | `matplotlib` (`3.7.1` — `FigureCanvasQTAgg` bar plot with hover annotations), UTF-8 `json` index export |
+| **Logging & Packaging** | Python `logging` (`FileHandler`, `StreamHandler`, custom `QTextEditHandler`), `PyInstaller` (`sys._MEIPASS` resource resolution) |
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Authentication & Mailbox Discovery Flow
+
+Startup (`main.py`) → `CustomInputDialog` (GMX Email & Masked Password) → `imaplib.IMAP4_SSL("imap.gmx.com", 993)` → `IMAP LIST` Hierarchy (`QTreeWidget`) & `load_stats()` (`Total` / `Unread` + `StatsPlotWidget`)
+
+##### ✔ Interactive Browsing & Preview Pipeline
+
+Select Folder (`folderTree` + `•` marker) → `IMAP SELECT` & `SEARCH ALL` → Fetch `RFC822.HEADER` (`emailList`) → Select Message → Fetch `RFC822` & Decode `text/plain` (`emailContent`)
+
+##### ✔ Batch Download & Archiving Pipeline
+
+Selected Folders + Target Directory (`QFileDialog`) → `FETCH (RFC822)` Loop with `QProgressBar` → Save `Email_{n}.eml` + `Email_{n}.xml` + `Email_{n}_Attachments/` → Export `email_titles.json`
+
+##### ✔ Document Conversion & Telemetry Pipeline
+
+`.eml` Files → `eml_to_xml` (`BytesParser` + `BeautifulSoup` + `lxml.etree`) → `xml_to_pdf` (`ReportLab` `A4` Canvas with 1-Inch Margins) → Multi-Sink `logging` (`gmx_mail_downloader.log`, Console, `QTextEditHandler`)
+
+#### 📈 **Performance & Engineering Characteristics**
+
+| Evaluation Dimension | Observed Behavior / Design Property | Practical Implication |
+| --- | --- | --- |
+| **Modular vs. Monolithic Structure** | Codebase spans both a modular package (`config.py`, `functions.py`, `gui.py`, `logger.py`, `utilities.py`, `main.py`) and an integrated prototype (`GMX_Downloader_v1_0.py`) | Aligning method signatures (`self` vs. explicit parameters) and consolidating duplicated UI/helper code will unify both tracks cleanly|
+| **UI Responsiveness** | IMAP fetches and `.eml` → `.xml` → `.pdf` loops currently execute on the main Qt thread with `QProgressBar` updates | Offloading `download_emails`, `load_stats`, and `convert_to_pdf` to `QThread` workers with signals will prevent UI blocking on large mailboxes|
+| **XML & Filename Sanitization** | `eml_to_xml` uses raw email header names as XML element tags, and `sanitize_filepath` strips `/` and `\` | Sanitizing header names into valid XML tag identifiers and applying `sanitize_filepath` strictly to filenames prevents edge-case errors|
+| **Character Decoding & Text Wrapping** | `eml_to_xml` falls back from `UTF-8` to `Latin-1`, while `xml_to_pdf` wraps lines by `Helvetica` string width (`split_index == 0` guard in `GMX_Downloader_v1_0.py`) | Handles mixed-encoding European emails and long unbroken strings reliably during PDF export|
+| **Packaging & Dependency Hygiene** | `requirements.txt` pins exact versions (`PyQt5==5.15.7`, etc.) and `resource_path` checks `sys._MEIPASS` | Enables reproducible builds and PyInstaller packaging, while noting `pdfkit` requires an external `wkhtmltopdf` binary if invoked|
+
+#### 🏆 **Next Architectural Milestones**
+
+* Unify the modular codebase (`gui.py` + `functions.py` + `config.py`) with the integrated features in `GMX_Downloader_v1_0.py` (`CustomInputDialog`, center `emailContent` viewer, `StatsPlotWidget`, and `ABOUT_TEXT` reuse)
+
+
+* Move network-bound and batch-conversion workflows (`download_emails`, `load_stats`, `convert_to_pdf`) onto `QThread` workers emitting Qt signals so `QProgressBar`, `QTextEditHandler`, and dialogs remain completely non-blocking
+
+
+* Harden XML and attachment handling by sanitizing non-XML-compliant header names, deduplicating attachment filenames, and resolving `split(" - ", 1)` or `Qt.UserRole` IDs in `emailList`
+
+
+* Add persistent deduplication (`Message-ID` tracking) and read-only folder selection (`readonly=True`) so incremental backups preserve server `\Seen` flags
+
+
+* Replace runtime `pip install` loops with pre-build environment verification and load credentials securely via `.env` or OS keyring storage
+
+
+
+Project 42 delivers a complete `PyQt5` GMX email archiving and document conversion desktop application combining encrypted `IMAP4_SSL` retrieval, `.eml`/`.xml`/`.pdf` export pipelines, real-time multi-sink logging, and interactive folder telemetry.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
