@@ -6873,9 +6873,7 @@ Project 42 delivers a complete `PyQt5` GMX email archiving and document conversi
 > | Airflow DAG (`dags/drift_dag.py`) | Defines `evidentlyAI_data_drift_poc` with lazy imports inside `_execute_drift_job()` and returns `/opt/project/outputs/drift_report.md` via XCom |
 > | Podman Stack (`podman/compose.yaml`) | Runs Postgres 16 + Airflow 2.10.2 (`LocalExecutor`) with `D:/EvidentlyAI_Tests/drift-poc` bind-mounted to `/opt/project` |
 > | DAG Discovery Hygiene (`dags/.airflowignore`) | Excludes `.ipynb_checkpoints` so Jupyter autosaves are never parsed or executed as duplicate Airflow DAGs |
-> | Interactive Sandbox (`EvidentlAI_Tests.ipynb`) | Tests standalone report generation, raw metric inspection, Airflow CLI triggers, and Podman startup/teardown workflows
-> 
->  |
+> | Interactive Sandbox (`EvidentlAI_Tests.ipynb`) | Tests standalone report generation, raw metric inspection, Airflow CLI triggers, and Podman startup/teardown workflows|
 > 
 > 
 > ### **Business Impact**
@@ -6986,9 +6984,7 @@ The system integrates:
 | **Workflow Orchestration** | Apache Airflow (`2.10.2`, `LocalExecutor`, `PythonOperator`, XCom, `.airflowignore`) |
 | **Containerization & DB** | Podman (`podman-compose`, WSL2 VM on Windows 11), PostgreSQL (`16-alpine`) |
 | **Data & Serialization** | Python `3.12`, pandas (`2.3.3`, `< 3.0.0`), NumPy, GitHub-Flavored Markdown (`.md`) |
-| **Interactive Tooling** | Jupyter Notebook (`EvidentlAI_Tests.ipynb`), PowerShell CLI
-
- |
+| **Interactive Tooling** | Jupyter Notebook (`EvidentlAI_Tests.ipynb`), PowerShell CLI|
 
 #### 🧠 **Architecture Overview**
 
@@ -7011,21 +7007,11 @@ Windows Host (`D:\EvidentlyAI_Tests\drift-poc`) $\xrightarrow{\text{bind mount}}
 
 | Evaluation Dimension | Observed Behavior / Empirical Result | Practical Implication |
 | --- | --- | --- |
-| **Dataset-Level Drift** | `6 of 8` features (`75.00%`) flagged under normed Wasserstein (`>= 0.10`), exceeding `drift_share = 0.50` | Confirms reliable detection of spatial covariate shift (`Latitude`, `Longitude`) and synthetic `MedInc` shift
-
- |
-| **KS Large-Sample Power** | `ks` flagged all `8/8` features (`p <= 0.0001`), even where `Wasserstein < 0.045` and `PSI < 0.025` (`AveBedrms`, `AveOccup`) | Unadjusted KS p-values trigger false alarms at $N \approx 20.6\text{k}$; pair with `PSI`/`JSD` to filter noise
-
- |
-| **PSI & JSD Consensus** | `psi` and `jensenshannon` agreed on every feature (`4/8` drifted: `MedInc`, `HouseAge`, `Latitude`, `Longitude`) | Acts as a conservative, high-signal filter against minor tail fluctuations in `AveRooms` and `Population`
-
- |
-| **Airflow Execution Latency** | Task `run_evidently_drift_report` completed in `7.82s` (`0.19s` queued; `8–9s` wall-clock) | Lightweight enough for frequent batch monitoring once dependencies are pre-baked into the image
-
- |
-| **Container & Package Hygiene** | `pandas 3.1.2` broke `evidently 0.7.23`; `.ipynb_checkpoints` broke `PROJECT_ROOT` path resolution | Pin `pandas < 3` (`2.3.3`) in a custom `Containerfile` and enforce `.airflowignore` in `dags/`
-
- |
+| **Dataset-Level Drift** | `6 of 8` features (`75.00%`) flagged under normed Wasserstein (`>= 0.10`), exceeding `drift_share = 0.50` | Confirms reliable detection of spatial covariate shift (`Latitude`, `Longitude`) and synthetic `MedInc` shift|
+| **KS Large-Sample Power** | `ks` flagged all `8/8` features (`p <= 0.0001`), even where `Wasserstein < 0.045` and `PSI < 0.025` (`AveBedrms`, `AveOccup`) | Unadjusted KS p-values trigger false alarms at $N \approx 20.6\text{k}$; pair with `PSI`/`JSD` to filter noise|
+| **PSI & JSD Consensus** | `psi` and `jensenshannon` agreed on every feature (`4/8` drifted: `MedInc`, `HouseAge`, `Latitude`, `Longitude`) | Acts as a conservative, high-signal filter against minor tail fluctuations in `AveRooms` and `Population`|
+| **Airflow Execution Latency** | Task `run_evidently_drift_report` completed in `7.82s` (`0.19s` queued; `8–9s` wall-clock) | Lightweight enough for frequent batch monitoring once dependencies are pre-baked into the image|
+| **Container & Package Hygiene** | `pandas 3.1.2` broke `evidently 0.7.23`; `.ipynb_checkpoints` broke `PROJECT_ROOT` path resolution | Pin `pandas < 3` (`2.3.3`) in a custom `Containerfile` and enforce `.airflowignore` in `dags/`|
 
 #### 🏆 **Next Architectural Milestones**
 
