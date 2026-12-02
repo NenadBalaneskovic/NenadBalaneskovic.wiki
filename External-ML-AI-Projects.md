@@ -48,7 +48,7 @@
 41. [Project 40: Physical Hallucination Sandbox](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-40--details)
 42. [Project 41: AI-Agent Orchestration GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-41--details)
 43. [Project 42: GMX Email Downloader GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-42--details)
-44. [Project 43: Tests of EvidentlyAI's Data Drift Detection]()
+44. [Project 43: Tests of EvidentlyAI's Data Drift Detection](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-43--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -6823,7 +6823,6 @@ Project 42 delivers a complete `PyQt5` GMX email archiving and document conversi
 
 ```plaintext
 43. "Tests of EvidentlyAI's Data Drift Detection – Multi-Method Statistical Drift Benchmarking, Podman-Orchestrated Apache Airflow Pipeline, and Automated Markdown Telemetry Reporting"
-
 ```
 
 > ## **Executive Summary**
