@@ -6831,7 +6831,7 @@ Project 42 delivers a complete `PyQt5` GMX email archiving and document conversi
 > ### **The Covariate Shift, Large-Sample Sensitivity & Container Parity Challenge**
 > 
 > 
-> MLOps engineers validating automated data drift monitoring across local Windows workstations and Linux target servers (`vpc23`) face a growing operational gap between ad-hoc notebook experiments and production-ready scheduled pipelines:
+> MLOps engineers validating automated data drift monitoring across local Windows workstations and Linux target servers (in air-gapped environments) face a growing operational gap between ad-hoc notebook experiments and production-ready scheduled pipelines:
 > | **Pain Point** | **Impact** |
 > | --- | --- |
 > | Drift logic locked inside interactive Jupyter cells | Code duplication and divergence between notebook experiments and scheduled Airflow tasks |
@@ -6843,7 +6843,7 @@ Project 42 delivers a complete `PyQt5` GMX email archiving and document conversi
 > 
 > These issues undermine:
 > * statistical precision when separating true covariate shift from negligible distributional noise
-> * environment parity between local Windows 11 PoCs and target Linux hosts (`vpc23`)
+> * environment parity between local Windows 11 PoCs and target Linux hosts (in air-gapped environments)
 > * deterministic container startup and dependency resolution
 > * clean DAG discovery free of hidden Jupyter checkpoint artifacts
 > * auditable, shareable drift reporting across interactive and scheduled runs
@@ -6884,7 +6884,7 @@ Project 42 delivers a complete `PyQt5` GMX email archiving and document conversi
 > * **reduce false-positive drift alerts on large datasets** by triangulating KS p-values against effect-size metrics (`PSI`, `JSD`, and normed `Wasserstein` distance)
 > * **validate Linux Airflow DAGs locally on Windows 11** using Podman containers without installing `apache-airflow` into the host Conda environment
 > * **achieve bidirectional host-container artifact sync** so reports written to `/opt/project/outputs/drift_report.md` appear immediately on the Windows host
-> * **de-risk server rollouts (`vpc23`)** by surfacing dependency pinning (`pandas < 3`) and `.airflowignore` hygiene issues in an isolated sandbox first
+> * **de-risk server rollouts (in air-gapped environments)** by surfacing dependency pinning (`pandas < 3`) and `.airflowignore` hygiene issues in an isolated sandbox first
 > 
 > 
 > 
@@ -6898,7 +6898,7 @@ Project 42 delivers a complete `PyQt5` GMX email archiving and document conversi
 > * container-based Airflow local development (`Podman` + `LocalExecutor` + `PostgreSQL`) on Windows/WSL2
 > * XCom artifact path tracking and structured Markdown telemetry reporting
 > * empirical diagnosis of large-sample statistical power vs. practical significance
-> * pre-deployment hardening checklists for target Linux infrastructure (`vpc23`)
+> * pre-deployment hardening checklists for target Linux infrastructure (in air-gapped environments)
 > 
 > 
 > 
@@ -6930,7 +6930,7 @@ Project 42 delivers a complete `PyQt5` GMX email archiving and document conversi
 
 #### 📝 **Description**
 
-Project 43 designs the role of an **MLOps / Data Engineering Specialist** building a **containerized data drift detection pipeline** with **EvidentlyAI (`0.7.23`)** and **Apache Airflow (`2.10.2`)** orchestrated via **Podman Compose** on Windows 11 in preparation for deployment to `vpc23`.
+Project 43 designs the role of an **MLOps / Data Engineering Specialist** building a **containerized data drift detection pipeline** with **EvidentlyAI (`0.7.23`)** and **Apache Airflow (`2.10.2`)** orchestrated via **Podman Compose** on Windows 11 in preparation for deployment to air-gapped environments.
 
 The solution decouples the statistical computation and Markdown reporting engine (`drift_job.py`) from both interactive notebook experimentation (`EvidentlAI_Tests.ipynb`) and scheduled DAG execution (`dags/drift_dag.py`), validating end-to-end execution (~8–9 seconds runtime) through the Airflow UI, XCom telemetry, and host-synced Markdown reports.
 
@@ -7019,7 +7019,7 @@ Windows Host (`D:\EvidentlyAI_Tests\drift-poc`) $\xrightarrow{\text{bind mount}}
 * Parameterize `drift_job.py` and `dags/drift_dag.py` to ingest dynamic reference/current datasets (PostgreSQL, Parquet/S3, or feature stores) via `dag_run.conf` or Airflow `Variable`s
 * Implement run-scoped report archival (`drift_report_{{ ds_nodash }}_{{ run_id }}.md`) alongside a `latest` report so historical drift trajectories are preserved
 * Separate `DataDriftPreset` summary metrics from explicit per-method `ValueDrift` checks to eliminate duplicate Wasserstein rows (`40` vs. `32` entries) in `drift_report.md`
-* Add downstream branching/alerting tasks (`ShortCircuitOperator` / webhook or email notifications) and extend monitoring to categorical features, data quality, and concept drift on `vpc23`
+* Add downstream branching/alerting tasks (`ShortCircuitOperator` / webhook or email notifications) and extend monitoring to categorical features, data quality, and concept drift in air-gapped environments
 
 
 
