@@ -48,7 +48,8 @@
 41. [Project 40: Physical Hallucination Sandbox](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-40--details)
 42. [Project 41: AI-Agent Orchestration GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-41--details)
 43. [Project 42: GMX Email Downloader GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-42--details)
-44. [Project 43: Tests of EvidentlyAI's Data Drift Detection](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-43--details)
+44. [Project 43: Tests of EvidentlyAI's Data Drift Detection](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-43--details)  
+45. [Project 44: Tests of NannyML's Drift Detection]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -7023,4 +7024,198 @@ Windows Host (`D:\EvidentlyAI_Tests\drift-poc`) $\xrightarrow{\text{bind mount}}
 
 
 
-Project 43 delivers a validated, container-isolated EvidentlyAI and Apache Airflow data drift pipeline that combines multi-method statistical triangulation with practical Windows-to-Linux operational hardening for production deployment.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+Project 43 delivers a validated, container-isolated EvidentlyAI and Apache Airflow data drift pipeline that combines multi-method statistical triangulation with practical Windows-to-Linux operational hardening for production deployment.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)  
+
+---
+
+### 📌 Project 44 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/f7929f8e2314449080f24f7b635fc75f77fee599/NannyML_Tests/Project_44_NannyML_Report.md)
+
+```plaintext
+44. "Tests of NannyML's Drift Detection & Label-Free Performance Estimation – Chunk-Based Statistical Monitoring, Multivariate PCA Reconstruction, Direct Loss Estimation (DLE), and Podman-Orchestrated Airflow Pipeline"
+```
+
+> ## **Executive Summary**
+> 
+> 
+> ### **The Label Latency, Temporal Granularity & Multivariate Shift Challenge**
+> 
+> 
+> MLOps engineers validating automated drift and performance monitoring across local Windows workstations and Linux target servers (in air-gapped environments) face critical blind spots when relying solely on static batch checks or waiting for delayed ground-truth labels:
+> | **Pain Point** | **Impact** |
+> | --- | --- |
+> | Delayed or unavailable ground-truth labels (`MedHouseVal`) in production | Realized regression error metrics (`RMSE`, `MAE`) cannot be computed during live inference windows |
+> | Single-window snapshot comparisons masking regime onset | Averaging pre- and post-shift batches hides the exact temporal boundary (`Chunk 4`) where covariate shift begins |
+> | Univariate drift tests missing cross-feature correlation breakdowns | Marginal feature distributions can remain within bounds while joint feature relationships (`MedInc` × `Latitude` × `HouseAge`) degrade |
+> | Manual static threshold tuning across heterogeneous feature scales | Global cutoffs over-alert on high-variance columns (`Population`) or miss subtle shifts on tight scales |
+> | Unpinned container dependencies (`pandas 3.x` vs. `nannyml 0.13.x`) & checkpoint discovery | Runtime import breakages (`statsmodels` / `pandas`) and Airflow DAG scanner execution of `.ipynb_checkpoints` |
+> 
+> 
+> These issues undermine:
+> * timely detection of silent model performance degradation before ground-truth labels arrive
+> * temporal localization of covariate shift onset across continuous inference streams
+> * visibility into multi-feature correlation and subspace geometry breakdowns
+> * adaptive, reference-calibrated statistical alerting without manual cutoff guesswork
+> * clean, reproducible Podman + Airflow execution parity for air-gapped server rollouts
+> 
+> 
+> 
+> 
+> ### **Solution Overview**
+> 
+> 
+> **Project 44 introduces a decoupled, chunk-based drift detection and label-free performance estimation proof-of-concept** that pairs **NannyML (`0.13.x`)** with **Apache Airflow (`2.10.2`)** inside a **Podman Compose** stack on Windows 11:
+> * **Shared Monitoring & Estimation Core (`nannyml_job.py`)** centralizing leakage-free 3-way dataset splitting (`Train` / `Reference` / `Analysis`), `HistGradientBoostingRegressor` inference, chunked NannyML calculators (`chunk_size = 1000`), and Markdown report serialization
+> * **Three-Pillar Statistical & Performance Triangulation** combining `UnivariateDriftCalculator` (`jensen_shannon`, `wasserstein`, `kolmogorov_smirnov`), `DataReconstructionDriftCalculator` (PCA reconstruction error), and `DLE` (*Direct Loss Estimation* for label-free `RMSE` and `MAE`)
+> * **Reference-Calibrated Control Limits (`StandardDeviationThreshold`)** deriving feature- and metric-specific alert bounds ($`\mu_{\mathrm{ref}} \pm 3\sigma_{\mathrm{ref}}`$) directly from baseline reference chunks
+> * **Hardened Podman Compose Stack (`podman/compose.yaml`)** orchestrating `postgres:16-alpine` (internal-only networking) plus `airflow-init`, `airflow-scheduler` (`LocalExecutor`), and `airflow-webserver` (`localhost:8080`) with long-syntax Windows bind mounts and pinned `pandas<3` dependencies
+> * **Airflow Orchestration DAG (`dags/nannyml_dag.py`) & Regex Hygiene (`dags/.airflowignore`)** invoking `run_nannyml_job()` via `PythonOperator` in **`7.18s`** with zero import errors (`Has import errors: false`), pushing `/opt/project/outputs/nannyml_report.md` to XCom, and filtering `.ipynb_checkpoints` and `__pycache__`
+> * **Interactive Verification Notebook (`NannyML_Tests.ipynb`)** validating standalone NannyML execution, multi-regime temporal expectations (`Chunk 0`–`Chunk 8`), CLI/UI DAG triggers, and Podman troubleshooting workflows
+> 
+> 
+> 
+> 
+> The system unifies:
+> | **Subsystem** | **Functionality** |
+> | --- | --- |
+> | Leakage-Free Data & Model Pipeline (`load_demo_datasets_with_predictions`) | Splits California Housing (`20,640` rows) into `Train` (`6,000`), `Reference` (`6,000`), and `Analysis` (`8,640` rows across 9 chunks), injects shift at index `4320` (`Chunk 4`), and drops `y_true` in production |
+> | Univariate Drift Calculator (`UnivariateDriftCalculator`) | Tracks per-feature marginal divergence across `jensen_shannon`, `wasserstein`, and `kolmogorov_smirnov` over sequential hourly chunks |
+> | Multivariate PCA Calculator (`DataReconstructionDriftCalculator`) | Projects standardized 8-feature vectors onto reference eigenvectors to detect joint covariance breakdowns via Euclidean reconstruction error $`E_{\mathrm{rec}}(C_t)`$ |
+> | Direct Loss Estimator (`DLE`) | Fits an auxiliary gradient-boosted meta-learner on out-of-sample reference residuals to estimate chunk-level `RMSE` and `MAE` without `y_true` |
+> | Markdown Report Serializer (`write_markdown_report`) | Unpacks NannyML `MultiIndex` DataFrames into three diagnostic tables (`DLE` performance, `PCA` reconstruction error, and univariate alert summary) in `outputs/nannyml_report.md` |
+> | Airflow DAG & Regex Ignore (`dags/nannyml_dag.py`, `dags/.airflowignore`) | Runs `nannyml_drift_and_perf_poc` (`UTC`-aware `start_date`, lazy imports, XCom artifact path tracking) while excluding `.ipynb_checkpoints` and Python cache files |
+> | Podman Stack & Interactive Sandbox (`compose.yaml`, `NannyML_Tests.ipynb`) | Delivers sub-8-second containerized execution (`7.18s` median duration, `0.22s` queued) with bidirectional host-container report sync and comprehensive Windows/WSL2 troubleshooting coverage |
+> 
+> 
+> ### **Business Impact**
+> 
+> 
+> Project 44 enables MLOps and data science teams to:
+> * **detect silent model accuracy degradation without ground-truth labels** using `DLE` estimated `RMSE` and `MAE` alerts during delayed-feedback windows
+> * **pinpoint exact drift onset boundaries (`Chunk 4`)** through chronological chunking (`chunk_size = 1000`) rather than averaging over coarse batch snapshots
+> * **uncover multi-feature correlation shifts** via PCA reconstruction error alongside univariate marginal drift metrics
+> * **eliminate manual threshold guesswork** by calibrating $`\mu_{\mathrm{ref}} \pm 3\sigma_{\mathrm{ref}}`$ alert limits automatically from reference chunks
+> * **achieve zero-friction first-run container deployments** on Windows 11 / WSL2 and air-gapped Linux targets by applying preventative `.airflowignore` regex rules and `pandas<3` dependency pinning
+> 
+> 
+> 
+> 
+> ### **Consulting Relevance**
+> 
+> 
+> Project 44 operationalizes:
+> * label-free regression performance monitoring (`DLE`) and classification readiness (`CBPE`) for delayed-label ML systems
+> * sequential chunk-based drift detection (`UnivariateDriftCalculator` + `DataReconstructionDriftCalculator`)
+> * leakage-free three-way data partitioning (`Train` vs. `Reference` vs. `Analysis`) for out-of-sample error calibration
+> * hardened Podman + Apache Airflow (`2.10.2`, `LocalExecutor`) orchestration with internal-only database networking and regex `.airflowignore` hygiene
+> * comparative MLOps architecture selection between snapshot auditing (`EvidentlyAI`, Project 43) and temporal stream monitoring (`NannyML`, Project 44)
+> 
+> 
+> 
+> 
+> Applicable to:
+> * production regression and classification monitoring with delayed or costly ground-truth labels
+> * continuous inference stream observability and automated retraining trigger pipelines
+> * air-gapped enterprise MLOps deployments requiring self-contained container stacks
+> * high-dimensional tabular pipelines vulnerable to multi-feature covariance drift
+> * audit-ready, automated Markdown telemetry reporting in Airflow
+> 
+> 
+> 
+> 
+> ### **Compliance / ESG / Risk Management**
+> 
+> 
+> Project 44 supports:
+> * **proactive algorithmic risk & model governance** by estimating `RMSE` and `MAE` degradation (`Chunk 4`–`Chunk 8`) prior to ground-truth label availability
+> * **anti-leakage statistical governance** by calibrating `DLE` meta-models strictly on out-of-sample reference predictions (`rows 6000–11999`) separate from model training data
+> * **auditable execution & artifact lineage** via Airflow `Event Log` trails, XCom output path tracking (`/opt/project/outputs/nannyml_report.md`), and UTC-stamped Markdown reports
+> * **dependency & build determinism** by pinning `nannyml>=0.13.0,<0.14.0` with `pandas>=2.0.0,<3.0.0` to prevent upstream ABI breakages
+> * **network & container hardening** by removing host port exposure on PostgreSQL (`5432`), running Airflow daemons inside isolated Podman containers as non-root `airflow`, and enforcing regex `.airflowignore` rules
+> 
+> 
+> 
+> 
+> The system ensures that production ML monitoring remains **temporally granular, label-free, container-reproducible, and operationally transparent**, aligning with enterprise MLOps governance standards.
+
+#### 📝 **Description**
+
+Project 44 designs the role of an **MLOps / Data Engineering Specialist** building a **chunk-based data drift and label-free performance estimation pipeline** with **NannyML (`0.13.x`)** and **Apache Airflow (`2.10.2`)** orchestrated via **Podman Compose** on Windows 11 in preparation for deployment to air-gapped environments.
+
+The solution decouples the statistical evaluation and Markdown reporting engine (`nannyml_job.py`) from both interactive notebook experimentation (`NannyML_Tests.ipynb`) and scheduled DAG execution (`dags/nannyml_dag.py`), validating end-to-end execution (`7.18s` median duration, `0.22s` queued) through the Airflow UI (`SchedulerJob`, `LocalTaskJob`, `Cluster Activity`), XCom telemetry, and host-synced Markdown reports.
+
+The system integrates:
+
+* **Dependency & Environment Specification (`requirements.txt`, `podman/compose.yaml`)** pinning `nannyml>=0.13.0,<0.14.0`, `pandas>=2.0.0,<3.0.0`, `lightgbm>=4.0.0`, `scikit-learn`, and `scipy` across a four-container Postgres + Airflow stack with internal-only database networking
+* **Shared Drift & Performance Estimation Engine (`nannyml_job.py`)** executing a leakage-free 3-way chronological split on California Housing (`6,000` train / `6,000` reference / `8,640` analysis rows across `9` chunks), running `UnivariateDriftCalculator`, `DataReconstructionDriftCalculator`, and `DLE`, and writing `outputs/nannyml_report.md`
+* **Airflow Orchestration Layer (`dags/nannyml_dag.py`, `dags/.airflowignore`)** defining `nannyml_drift_and_perf_poc` with `UTC`-aware `start_date`, lazy task imports, `PythonOperator` execution, XCom output path logging, and regex-based exclusion of `.ipynb_checkpoints` and `__pycache__`
+* **Interactive Verification Notebook & Runbook (`NannyML_Tests.ipynb`)** executing standalone report runs, evaluating three-regime temporal behavior (`Chunk 0`–`Chunk 8`), and documenting Podman/WSL2 troubleshooting procedures
+
+#### **Core Components**
+
+##### **1. Hardened Containerized Infrastructure (`podman/compose.yaml`, `requirements.txt`)**
+
+* Four-service Compose topology (`postgres:16-alpine`, `airflow-init`, `airflow-scheduler`, `airflow-webserver`) running `apache/airflow:2.10.2-python3.12` with `LocalExecutor`
+* Healthcheck-gated database migration (`pg_isready`), idempotent admin user provisioning (`admin` / `admin`), and internal-only PostgreSQL networking (removing unnecessary host port `5432` exposure)
+* Explicit long-syntax bind mounts (`type: bind`) mapping `D:/NannyML_Tests/nannyml-poc` to `/opt/project` with pinned `pandas<3` dependencies so DAGs and output reports synchronize seamlessly between host and container
+
+##### **2. Three-Pillar Statistical & Label-Free Estimation Core (`nannyml_job.py`)**
+
+* Leakage-free 3-way chronological dataset split (`rows 0–5,999` training `HistGradientBoostingRegressor`, `rows 6,000–11,999` out-of-sample reference calibration, `rows 12,000–20,639` unlabeled analysis stream with `y_true` dropped)
+* Synthetic multi-feature covariate shift injected at relative index `4320` (`Chunk 4` onward) across `MedInc` (`* 1.40 + 1.1`), `Latitude` (`+ 1.5`), and `HouseAge` (`* 1.25` clipped to `[1, 52]`)
+* Unified evaluation across `UnivariateDriftCalculator` (`jensen_shannon`, `wasserstein`, `kolmogorov_smirnov`), `DataReconstructionDriftCalculator` (PCA reconstruction error), and `DLE` (label-free `RMSE` and `MAE`), serialized from `MultiIndex` DataFrames into `outputs/nannyml_report.md`
+
+##### **3. Airflow DAG & Regex Discovery Hygiene (`dags/nannyml_dag.py`, `dags/.airflowignore`)**
+
+* Dynamic `PROJECT_ROOT` resolution (`Path(__file__).resolve().parent.parent`) and idempotent `sys.path` injection paired with lazy `run_nannyml_job` import inside `_execute_nannyml_job()`
+* Explicit `UTC`-aware scheduling (`start_date=datetime(2026, 12, 14, tzinfo=timezone.utc)`, `schedule=None`, `catchup=False`) pushing `/opt/project/outputs/nannyml_report.md` to XCom `return_value`
+* Preventative Python-regex `.airflowignore` (`\.ipynb_checkpoints/`, `.*-checkpoint\.py$`, `__pycache__/`, `.*\.py[cod]$`) guaranteeing zero import errors (`Has import errors: false`) on first run
+
+##### **4. Interactive Notebook, UI Telemetry & Troubleshooting (`NannyML_Tests.ipynb`, Airflow UI)**
+
+* Notebook cells verifying `nannyml 0.13.x`, standalone `run_nannyml_job()` report generation, and multi-regime chunk expectations (`Pre-Shift Baseline`, `Transition Boundary`, `Post-Shift Regime`)
+* Full Airflow localhost UI (`http://127.0.0.1:8080`) verification across Sign-In, DAG Details, Graph, Task Duration (`7.18s` median total / `0.22s` queued), Cluster Activity (`100%` healthy/success), and Event Log audit trails, paired with a dedicated Windows/WSL2 Podman troubleshooting guide
+
+#### 📌 **Technologies Used**
+
+| Domain | Technologies |
+| --- | --- |
+| **Drift & Performance Estimation** | NannyML (`0.13.x`: `UnivariateDriftCalculator`, `DataReconstructionDriftCalculator`, `DLE`, `StandardDeviationThreshold`), LightGBM, SciPy, scikit-learn (`HistGradientBoostingRegressor`) |
+| **Workflow Orchestration** | Apache Airflow (`2.10.2`, `LocalExecutor`, `PythonOperator`, XCom, regex `.airflowignore`) |
+| **Containerization & DB** | Podman (`podman-compose`, WSL2 VM on Windows 11), PostgreSQL (`16-alpine`) |
+| **Data & Serialization** | Python `3.12`, pandas (`2.3.3`, `< 3.0.0`, `MultiIndex`), NumPy, GitHub-Flavored Markdown (`.md`) |
+| **Interactive Tooling** | Jupyter Notebook (`NannyML_Tests.ipynb`), PowerShell CLI |
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Three-Pillar Chunked Drift & Label-Free Loss Pipeline
+
+`fetch_california_housing` + Hourly Timestamps → 3-Way Split (`6,000` train / `6,000` ref / `8,640` analysis) + Shift at Index `4320` + Drop `y_true` → `UnivariateDriftCalculator` (`JSD`, `Wasserstein`, `KS`) + `DataReconstructionDriftCalculator` (PCA) + `DLE` (Label-Free `RMSE`/`MAE`) → `outputs/nannyml_report.md`
+
+##### ✔ Containerized Airflow Orchestration Flow
+
+Windows Host (`D:\NannyML_Tests\nannyml-poc`) $\xrightarrow{\text{bind mount}}$ `/opt/project` → `airflow-scheduler` (`LocalExecutor`) runs `nannyml_drift_and_perf_poc` → `_execute_nannyml_job()` invokes `nannyml_job.run_nannyml_job()` → Writes `/opt/project/outputs/nannyml_report.md` & pushes path to XCom
+
+##### ✔ Dual-Entrypoint Execution Model
+
+* **Interactive Mode (`NannyML_Tests.ipynb`):** Direct Python import of `nannyml_job` for rapid chunk DataFrame inspection and CLI testing
+* **Scheduled / UI Mode (`dags/nannyml_dag.py`):** Airflow `PythonOperator` execution monitored via `http://127.0.0.1:8080` (Details, Graph, Task Duration, Cluster Activity, Event Log, XCom)
+
+#### 📈 **Performance & Calibration Characteristics**
+
+| Evaluation Dimension | Observed Behavior / Empirical Result | Practical Implication |
+| --- | --- | --- |
+| **Temporal Regime Localization** | `Chunk 0`–`Chunk 3` remain within baseline limits; `Chunk 4` (`320` unshifted + `680` shifted rows) flags sharp onset; `Chunk 5`–`Chunk 8` sustain alerts | Pinpoints exact 1,000-row window where covariate shift begins rather than averaging across an entire batch |
+| **Multivariate PCA Sensitivity** | `DataReconstructionDriftCalculator` detects joint shift across `MedInc`, `Latitude`, and `HouseAge` via Euclidean reconstruction error $`E_{\mathrm{rec}}(C_t)`$ | Captures cross-feature correlation breakdowns off the reference manifold in a single holistic signal |
+| **Label-Free Performance (`DLE`)** | Auxiliary meta-learner elevates estimated `RMSE` and `MAE` above $`\mu_{\mathrm{ref}} + 3\sigma_{\mathrm{ref}}`$ across `Chunk 4`–`Chunk 8` without `y_true` | Provides actionable accuracy degradation alerts when ground-truth labels are delayed or unavailable |
+| **Airflow Execution Latency** | Task `run_nannyml_drift_and_dle_report` completed in **`7.18s`** median duration (`0.22s` queued; `8s` wall-clock) | Matches Project 43's sub-8-second runtime footprint while executing univariate, PCA, and `DLE` meta-models |
+| **First-Run Container Hygiene** | Zero import errors (`Has import errors: false`) and `100%` first-attempt run success (`manual__2026-12-14T22:25:03.321546+00:00`) | Preventative regex `.airflowignore` and pinned `pandas<3` eliminated all Project 43 setup friction |
+
+#### 🏆 **Next Architectural Milestones**
+
+* Bake a custom `Containerfile` / `Dockerfile` extending `apache/airflow:2.10.2-python3.12` with pre-installed `nannyml>=0.13.0,<0.14.0`, `pandas>=2.0.0,<3.0.0`, `lightgbm`, `statsmodels`, `scikit-learn`, and `scipy` for offline air-gapped registries
+* Add a secondary scheduled task using `nml.PerformanceCalculator` to backfill realized `RMSE` and `MAE` once delayed ground-truth labels arrive, enabling continuous `DLE` calibration audits
+* Extend `nannyml_job.py` with `nml.CBPE` (*Confidence-Based Performance Estimation*) and categorical drift methods (`chi2`, `l_infinity`) for classification workloads
+* Implement run-scoped report archival (`nannyml_report_{{ ds_nodash }}_{{ run_id }}.md`) alongside a `latest` report to maintain historical audit trails
+* Add downstream branching/alerting tasks (`BranchPythonOperator` / `ShortCircuitOperator`) triggered whenever `DLE` `RMSE`/`MAE` or multivariate PCA reconstruction alerts fire
+
+Project 44 delivers a validated, container-isolated NannyML and Apache Airflow monitoring pipeline that combines chunk-based statistical drift detection, multivariate PCA reconstruction, and label-free performance estimation with hardened Windows-to-Linux deployment hygiene.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
