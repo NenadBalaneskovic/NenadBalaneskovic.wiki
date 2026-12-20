@@ -50,7 +50,7 @@
 43. [Project 42: GMX Email Downloader GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-42--details)
 44. [Project 43: Tests of EvidentlyAI's Data Drift Detection](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-43--details)  
 45. [Project 44: Tests of NannyML's Drift Detection](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-44--details)  
-46. [Project 45: MLflow-Airflow-ISVC-Pipeline (KServe-like)]()
+46. [Project 45: MLflow-Airflow-ISVC-Pipeline (KServe-like)](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-45--details)
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
