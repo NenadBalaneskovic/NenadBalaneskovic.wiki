@@ -49,7 +49,8 @@
 42. [Project 41: AI-Agent Orchestration GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-41--details)
 43. [Project 42: GMX Email Downloader GUI v1.0](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-42--details)
 44. [Project 43: Tests of EvidentlyAI's Data Drift Detection](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-43--details)  
-45. [Project 44: Tests of NannyML's Drift Detection](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-44--details)
+45. [Project 44: Tests of NannyML's Drift Detection](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#-project-44--details)  
+46. [Project 45: MLflow-Airflow-ISVC-Pipeline (KServe-like)]()
 
 # External Machine Learning and AI driven  <br> Data Analysis Projects [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
 
@@ -7218,4 +7219,133 @@ Windows Host (`D:\NannyML_Tests\nannyml-poc`) $\xrightarrow{\text{bind mount}}$ 
 * Implement run-scoped report archival (`nannyml_report_{{ ds_nodash }}_{{ run_id }}.md`) alongside a `latest` report to maintain historical audit trails
 * Add downstream branching/alerting tasks (`BranchPythonOperator` / `ShortCircuitOperator`) triggered whenever `DLE` `RMSE`/`MAE` or multivariate PCA reconstruction alerts fire
 
-Project 44 delivers a validated, container-isolated NannyML and Apache Airflow monitoring pipeline that combines chunk-based statistical drift detection, multivariate PCA reconstruction, and label-free performance estimation with hardened Windows-to-Linux deployment hygiene.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+Project 44 delivers a validated, container-isolated NannyML and Apache Airflow monitoring pipeline that combines chunk-based statistical drift detection, multivariate PCA reconstruction, and label-free performance estimation with hardened Windows-to-Linux deployment hygiene.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)  
+
+---
+
+### 📌 Project 45 — [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/5de0b28d656cf36061a4ba5446c1f2a53f2fd4b4/MLflow_ISVC_Airflow_PipelineTests/Project45_MLflow_Airflow_KServe_Inference_Pipeline_Report.md)
+
+```plaintext
+45. "MLflow-Airflow-ISVC-Pipeline (KServe-like) – End-to-End Automated Model Lifecycle, Metric-Gated Registry Alias Promotion, Hot-Reload Inference API, and Rootless Podman Container Stack"
+```
+
+> ## **Executive Summary**
+>
+> ### **The Manual Lifecycle, Dependency Collision & Serving Continuity Challenge**
+>
+> MLOps teams running end-to-end model pipelines across local workstations and air-gapped Linux servers face recurring bottlenecks when transitioning from manual notebook steps to automated production workflows:
+> * **Fragmented manual steps across training, tracking, and serving** leave parameters and artifacts untraced while newly trained models fail to reach live endpoints.
+> * **Shared local artifact directories across containers** break invisibly when paths exist only inside one container's filesystem.
+> * **Dependency clashes between Airflow and ML libraries** trigger runtime failures when both share one Python interpreter or rely on unpinned transitive packages (`SQLAlchemy` vs. `MLflow`).
+> * **Deprecated registry stages and unguarded promotions** risk replacing healthy production models with inferior candidates or crashing inference servers before a first model exists.
+> * **Windows VM port-proxy instability and SELinux mount denials** disrupt multi-service container networking during local validation.
+>
+> These issues undermine:
+> * full traceability from inference predictions back to training hyperparameters and evaluation metrics
+> * safe, metric-gated model promotion without manual intervention
+> * zero-downtime model updates in live serving processes
+> * deterministic container builds free of transitive dependency regressions
+> * seamless portability toward Kubernetes `InferenceService` (KServe) deployments
+>
+> ### **Solution Overview**
+>
+> **Project 45 delivers a containerized, single-command MLOps lifecycle platform** running three rootless Podman services on Fedora Linux (`MLflow 2.17.2`, `Apache Airflow 2.9.3`, and a KServe-compatible `FastAPI` predictor):
+> * **Four-Stage Automated Promotion Loop (`iris_mlops_end_to_end`)** orchestrating model training, registry versioning, accuracy-gated alias assignment (`@production`), and hot API reload in **17 seconds**.
+> * **HTTP Artifact Proxy (`--serve-artifacts`)** routing artifact uploads and downloads over HTTP (`mlflow-artifacts:/`) so containers require no shared filesystem.
+> * **Isolated ML Virtual Environment (`/home/airflow/mlenv`)** decoupling ML library dependencies (`mlflow`, `scikit-learn`, `pandas`, `numpy`) from Airflow's core runtime via `BashOperator` tasks and XCom value passing.
+> * **Resilient KServe-Contract Inference Service (`model_server.py`)** exposing `/health`, `/predict`, and thread-safe `/reload` endpoints that start cleanly even before any model is registered.
+> * **Rootless Podman Compose Stack (`docker-compose.yml`, `Makefile`)** with SELinux `:Z` volume relabeling, named persistent volumes, and pinned `sqlalchemy==2.0.36` builds.
+>
+> ### **Business Impact**
+>
+> Project 45 enables MLOps and data science teams to:
+> * **automate the full Train → Track → Register → Promote → Serve loop** with a single `make up` and `make trigger` workflow
+> * **prevent silent model regressions in production** by enforcing an accuracy gate before reassigning the `@production` registry alias
+> * **update live inference endpoints without container restarts** via thread-safe hot-reloading (`POST /reload`)
+> * **eliminate Airflow-to-ML dependency conflicts** through isolated virtual environments and strict transitive version pinning
+> * **prepare a clean migration path to Kubernetes KServe** by matching KServe's predictor API contract today
+>
+> ### **Consulting Relevance**
+>
+> Project 45 operationalizes:
+> * modern MLflow model registry governance using **aliases** (`@production`) instead of deprecated stages
+> * deterministic XCom handoffs (`run_id` and `version`) across Airflow `BashOperator` tasks
+> * rootless Podman + SELinux (`:Z`) container engineering on Fedora Linux
+> * defensive serving design (empty-state startup readiness, `503` guardrails, and thread-locked model swaps)
+> * empirical root-cause debugging of transitive dependency failures (`SQLAlchemy` pool import errors)
+>
+> Applicable to:
+> * end-to-end MLOps reference platforms and automated retraining pipelines
+> * regulated or air-gapped Linux environments requiring rootless container orchestration
+> * staging-to-production model governance and automated promotion gates
+> * teams preparing local or VM-based serving workflows for future Kubernetes/KServe migration
+>
+> ### **Compliance / ESG / Risk Management**
+>
+> Project 45 supports:
+> * **algorithmic quality governance** by blocking promotion of candidate models whose test accuracy falls below the active `@production` version
+> * **end-to-end model lineage and auditability** linking every `/predict` response (`model_version`) back to immutable MLflow runs, parameters, artifacts, and Airflow audit logs
+> * **build determinism and supply-chain stability** via exact version pins across MLflow (`2.17.2`), Airflow (`2.9.3`), scikit-learn (`1.5.2`), and SQLAlchemy (`2.0.36`)
+> * **least-privilege container execution** using rootless Podman on native Linux with named state volumes and SELinux enforcement
+>
+> The platform ensures that automated model delivery remains **traceable, regression-guarded, container-reproducible, and ready for KServe evolution**.
+
+#### 📝 **Description**
+
+Project 45 implements the role of an **MLOps / Platform Engineering Specialist** building an **automated end-to-end ML lifecycle pipeline** with **MLflow (`2.17.2`)**, **Apache Airflow (`2.9.3`)**, and a **KServe-compatible FastAPI inference service** orchestrated across three rootless **Podman** containers on Fedora Linux.
+
+The system automates the complete **Train → Track → Register → Promote → Serve** cycle: an Airflow DAG (`iris_mlops_end_to_end`) trains a `RandomForestClassifier` on the Iris dataset, logs parameters and metrics to MLflow, registers an immutable model version, promotes it to the `@production` alias only if accuracy is at least equal to the incumbent version, and triggers a zero-downtime model swap via `POST /reload`—completing all four tasks in **17 seconds**.
+
+#### **Core Components**
+
+##### **1. Rootless Podman Container Stack (`docker-compose.yml`, `Makefile`, Dockerfiles)**
+* Three-service Compose topology (`mlflow`, `model-server`, `airflow`) communicating over internal DNS (`http://mlflow:5000`, `http://model-server:9000`) with host ports `5000`, `8080`, and `9000`.
+* Named volumes (`mlflow_data`, `airflow_db`, `airflow_logs`) preserve state across `make down` restarts, while `:Z` bind-mount flags ensure compatibility with enforcing SELinux.
+* Dedicated `airflow/Dockerfile` isolates ML dependencies inside `/home/airflow/mlenv`, and `mlflow_server/Dockerfile` enables `--serve-artifacts` for HTTP artifact proxying.
+
+##### **2. Airflow Orchestration DAG (`dags/iris_mlops_dag.py`)**
+* Schedules `iris_mlops_end_to_end` (`@daily`, `catchup=False`) across four sequential `BashOperator` tasks (`train_model >> register_model >> promote_model >> reload_model_server`) with `retries=2` and `20s` retry delay.
+* Passes deterministic `run_id` and `version` identifiers via XCom (capturing the final stdout line of each script) to eliminate race conditions.
+
+##### **3. Metric-Gated Lifecycle Scripts (`scripts/*.py`)**
+* `common.py` centralizes environment-driven configuration (`MLFLOW_TRACKING_URI`, `IrisModel`, `iris`, `production`).
+* `train_model.py` and `register_model.py` log hyperparameters (`n_estimators=100`, `max_depth=5`), evaluate test accuracy (`0.9333`), and poll until the registered artifact reaches `READY` status.
+* `promote_model.py` compares candidate accuracy against the active `@production` version before updating the alias, and `reload_server.py` invokes `POST /reload` with retry handling.
+
+##### **4. KServe-Contract Inference Service (`model_server/model_server.py`)**
+* Exposes `/health`, `/predict`, `/reload`, and interactive OpenAPI docs (`/docs`) on port `9000`.
+* Starts cleanly even when no `@production` model exists yet (returning `503` on `/predict` with diagnostic state in `/health`) and uses a `threading.Lock` to swap models atomically on `/reload`.
+
+#### 📌 **Technologies Used**
+
+* **Experiment Tracking & Registry:** MLflow (`2.17.2`, `--serve-artifacts` HTTP proxy, Model Aliases `@production`, `MlflowClient`, `pyfunc`)
+* **Workflow Orchestration:** Apache Airflow (`2.9.3`, `SequentialExecutor`, `BashOperator`, XCom Jinja templates, Audit Log)
+* **Model Serving & API:** FastAPI (`0.115.4`), Uvicorn (`0.32.0`), Pydantic, OpenAPI (`/docs`)
+* **ML & Data Stack:** Python `3.11`, scikit-learn (`1.5.2`, `RandomForestClassifier`), NumPy (`1.26.4`), pandas (`2.2.3`), SQLAlchemy (`2.0.36`)
+* **Runtime & Tooling:** Rootless Podman & `podman-compose` on Fedora Linux (SELinux `:Z`), SQLite, GNU `Makefile`, Bash (`smoke_test.sh`)
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Four-Stage Automated MLOps Promotion Loop
+`train_model.py` (logs params, metrics, model to MLflow) -> `run_id` (XCom) -> `register_model.py` (creates `IrisModel v<N>`) -> `version` (XCom) -> `promote_model.py` (assigns `@production` if `acc >= current`) -> `reload_server.py` (`POST /reload` swaps `models:/IrisModel@production` in memory)
+
+##### ✔ Three-Container Podman Topology
+Host Ports (`:8080` Airflow UI, `:5000` MLflow UI, `:9000` FastAPI Predictor) <-> Rootless Podman Network (`airflow` + isolated `/home/airflow/mlenv`, `mlflow` with HTTP artifact proxy, `model-server` with thread-safe hot reload) + Persistent Named Volumes (`mlflow_data`, `airflow_db`, `airflow_logs`)
+
+#### 📈 **Performance & Calibration Characteristics**
+
+* **End-to-End Pipeline Latency:** Full DAG execution finishes in **17 seconds** wall-clock time (`4s` for training/logging and `~1s` each for registration, promotion, and server reload).
+* **Baseline Model Telemetry:** `RandomForestClassifier` (`n_estimators=100`, `max_depth=5`) achieves **`0.9333`** test accuracy (`28/30` samples) and serves integer class predictions with active `model_version` metadata.
+* **Transitive Dependency Determinism:** Pinning `sqlalchemy==2.0.36` across all three images resolved startup `ImportError` crash loops in MLflow's SQLite backend store.
+* **Statistical & Concurrency Boundaries:** The unseeded 30-sample test split exhibits `3.3%` step granularity per sample, and SQLite + `SequentialExecutor` targets single-user laptop validation rather than multi-worker concurrency.
+
+#### 🏆 **Next Architectural Milestones**
+
+* **Native KServe Migration:** Replace the FastAPI predictor with a Kubernetes KServe `InferenceService` reading directly from MLflow storage (`storageUri`) while keeping the registry and promotion scripts unchanged.
+* **Production Storage & Executors:** Upgrade SQLite to PostgreSQL, switch Airflow to `LocalExecutor` or `KubernetesExecutor`, and back MLflow artifacts with S3/MinIO object storage.
+* **Statistically Grounded Promotion & Data Validation:** Introduce seeded cross-validation on fixed held-out benchmarks, confidence-interval promotion thresholds, and upstream schema/data checks.
+* **Live Drift Monitoring & Safe Rollouts:** Export Prometheus metrics from the predictor, trigger retraining on drift alerts, and add canary traffic splitting with automated alias rollback.
+* **Security & CI Automation:** Externalize secrets, place services behind an authenticating reverse proxy bound to `127.0.0.1`, and add automated `DagBag` and smoke tests in CI.
+
+Project 45 delivers a reproducible, single-command MLflow, Airflow, and KServe-contract inference platform on rootless Podman that bridges local MLOps experimentation with production-ready promotion and serving patterns.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
+
