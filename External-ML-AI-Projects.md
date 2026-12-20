@@ -7347,5 +7347,5 @@ Host Ports (`:8080` Airflow UI, `:5000` MLflow UI, `:9000` FastAPI Predictor) <-
 * **Live Drift Monitoring & Safe Rollouts:** Export Prometheus metrics from the predictor, trigger retraining on drift alerts, and add canary traffic splitting with automated alias rollback.
 * **Security & CI Automation:** Externalize secrets, place services behind an authenticating reverse proxy bound to `127.0.0.1`, and add automated `DagBag` and smoke tests in CI.
 
-Project 45 delivers a reproducible, single-command MLflow, Airflow, and KServe-contract inference platform on rootless Podman that bridges local MLOps experimentation with production-ready promotion and serving patterns.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
+Project 45 delivers a reproducible, single-command MLflow, Airflow, and KServe-contract inference platform on rootless Podman that bridges local MLOps experimentation with production-ready promotion and serving patterns.[[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
 
