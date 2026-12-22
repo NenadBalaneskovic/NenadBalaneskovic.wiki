@@ -102,6 +102,10 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
     <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/6e979ab75280bcecbdd211b5be52917f50519707/linux_detective.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
 </p>   
 
+### 2026–2027 Season Chronicle - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/6e979ab75280bcecbdd211b5be52917f50519707/ML_AI_Season_2025_2026_Review.md)
+This section contains high‑level, chronological, and cross‑project analyses of the ML/AI engineering work conducted between February 2026 and February 2027. 
+These reviews provide scientific, technological, practical, and stakeholder‑oriented insights into the evolution of the portfolio, culminating in the Cloud-Native Zero-to-GitOps Learning Lab (Project 46). [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
+
 ### 2025–2026 Season Chronicle - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/6e979ab75280bcecbdd211b5be52917f50519707/ML_AI_Season_2025_2026_Review.md)
 This section contains high‑level, chronological, and cross‑project analyses of the ML/AI engineering work conducted between February 2025 and February 2026. 
 These reviews provide scientific, technological, practical, and stakeholder‑oriented insights into the evolution of the portfolio, culminating in the Digital Twin Ecosystem (Projects 21 & 22). [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents)
